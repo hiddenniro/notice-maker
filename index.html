@@ -426,7 +426,7 @@ body[data-view="preview"] .editor{display:none}
 .d-date{text-align:center;font-size:13px;font-weight:700;color:#2b2b27;letter-spacing:.04em}
 .signs{margin-top:14px;display:flex;flex-direction:column;gap:7px;align-items:flex-end;padding-right:6px}
 .sign{display:flex;align-items:flex-end;gap:10px;font-size:12.5px}
-.sign-role{font-size:10.5px;letter-spacing:.1em;color:#6b6b63;width:56px;text-align:right}
+.sign-role{font-size:10.5px;letter-spacing:.08em;color:#6b6b63;width:72px;flex:0 0 auto;text-align:right;white-space:nowrap}
 .sign-name{min-width:130px;border-bottom:1px solid #8d8d84;text-align:center;padding:0 8px 4px;font-weight:600;min-height:21px}
 .sign-seal{font-size:10px;color:#7b7b73}
 .legal{margin-top:12px;font-size:9px;line-height:1.6;color:#8f8f86;border-top:1px dashed #d3d3ca;padding-top:7px;letter-spacing:.01em;word-break:keep-all}
@@ -945,9 +945,9 @@ body[data-view="preview"] .editor{display:none}
    ],
    blocks:[
      {t:'head', text:'정산', right:'STATEMENT'},
-     {t:'title', f:'title'},
+     {t:'title', text:'정산 내역 확인서'},
      {t:'kv', rows:[['정산 주체','org'],['정산 기간','period','작성일','date']]},
-     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'정산 합계'}},
+     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'정산 합계', col:1}},
      {t:'clause', h:'비고', f:'note'},
      {t:'date', f:'date'},
      {t:'sign', items:[['정산 요청자','partyA'],['정산 담당자','partyB']]},
@@ -1648,7 +1648,7 @@ body[data-view="preview"] .editor{display:none}
      {t:'head', f:'org', right:'MAINTENANCE FEE'},
      {t:'title', text:'관리비 정산 내역서'},
      {t:'kv', rows:[['세대','unit'],['정산 기간','period','작성일','date']]},
-     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'합계'}},
+     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'합계', col:1}},
      {t:'clause', h:'비고', f:'note'},
      {t:'date', f:'date'},
      {t:'sign', items:[['관리사무소','org']]}
