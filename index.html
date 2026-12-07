@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>안내문·서식 생성기 — A4 안내문·서식 무료로 만들기</title>
+<title>생활 서식 100종 — A4 서식 무료 미리보기 (차용증·합의서·사직서·동의서)</title>
+<meta name="description" content="차용증, 합의서, 각서, 사직서, 견적서, 동의서, 위임장까지 생활·직장·거래 서식 100종. 내용을 넣으면 A4 미리보기로 바로 확인할 수 있습니다. 정식 출력용 원본(HWP·PDF)은 크몽 '니로'에서.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600&family=Do+Hyeon&family=Hahmlet:wght@200..900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2323211d'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23fdfbf5'/%3E%3Ctext x='32' y='42' font-size='24' text-anchor='middle' fill='%23c0392b' font-family='serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2323211d'/%3E%3Crect x='14' y='10' width='36' height='44' rx='3' fill='%23fdfbf5'/%3E%3Ctext x='32' y='42' font-size='24' text-anchor='middle' fill='%23c0392b' font-family='serif'%3E文%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="안내문·서식 생성기">
-<meta property="og:title" content="안내문·서식 생성기 — A4 안내문·서식을 무료로 만들기">
-<meta property="og:description" content="제목과 내용만 넣으면 병원·매장 안내문, 입원 안내, 서식까지 A4 규격으로 바로 만들고 인쇄·PDF·HTML로 저장할 수 있습니다.">
+<meta property="og:site_name" content="생활서식 인쇄소">
+<meta property="og:title" content="생활 서식 100종 — 차용증·합의서·사직서·동의서 무료 미리보기">
+<meta property="og:description" content="차용증, 합의서, 각서, 사직서, 견적서, 동의서, 위임장까지 생활·직장·거래 서식 100종. 내용을 넣으면 A4 미리보기로 바로 확인할 수 있습니다. 정식 출력용 원본(HWP·PDF)은 크몽 '니로'에서.">
 <meta name="twitter:card" content="summary">
 <style id="pageRule">@page{size:210mm 297mm;margin:0}</style>
 <style id="appCss">
@@ -24,7 +25,6 @@
   --brand:#c0392b; --brand-soft:#f2dfda;
   --btn:#23211d; --btn-text:#fdfbf5;
   --shadow:0 1px 2px rgba(40,30,10,.07),0 14px 34px -16px rgba(40,30,10,.38);
-  --chrome:auto;
 }
 @media (prefers-color-scheme: dark){
   :root{
@@ -64,9 +64,9 @@ button{font-family:inherit}
 .reg::before,.reg::after{content:"";position:absolute;background:var(--brand)}
 .reg::before{left:50%;top:-4px;bottom:-4px;width:1.5px;transform:translateX(-50%)}
 .reg::after{top:50%;left:-4px;right:-4px;height:1.5px;transform:translateY(-50%)}
-.wordmark{font-family:"Do Hyeon",Pretendard,sans-serif;font-size:18px;line-height:1.1;letter-spacing:.01em;white-space:nowrap}
+.wordmark{font-family:"Do Hyeon",Pretendard,sans-serif;font-size:17.5px;line-height:1.1;letter-spacing:.01em;white-space:nowrap}
 .wordmark em{font-style:normal;color:var(--brand)}
-.brand-sub{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:10px;letter-spacing:.26em;color:var(--muted);margin-top:3px;text-transform:uppercase;white-space:nowrap}
+.brand-sub{font-family:"Barlow Condensed","Pretendard",sans-serif;font-size:10px;letter-spacing:.24em;color:var(--muted);margin-top:3px;text-transform:uppercase;white-space:nowrap}
 .actions{display:flex;gap:6px;flex:0 0 auto}
 .btn{
   display:inline-flex;align-items:center;justify-content:center;gap:7px;
@@ -79,26 +79,14 @@ button{font-family:inherit}
 .btn svg{width:17px;height:17px;flex:0 0 auto}
 .btn.primary{background:var(--btn);color:var(--btn-text);border-color:var(--btn)}
 .btn span{display:none}
-
-/* ── 템플릿 탭 ───────────────────────────── */
-.tabs{
-  display:flex;gap:7px;padding:9px 13px;
-  overflow-x:auto;overscroll-behavior-x:contain;
-  background:var(--panel);border-bottom:1px solid var(--line);
-  scrollbar-width:none;
-}
-.tabs::-webkit-scrollbar{display:none}
-.tab{
-  flex:0 0 auto;display:inline-flex;align-items:baseline;gap:6px;
-  padding:7px 12px 8px;border-radius:9px;
-  border:1px solid var(--line);background:transparent;color:var(--muted);
-  font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer;
-  transition:background .15s,color .15s,border-color .15s;
+.cta{
+  display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;
+  border-radius:999px;background:var(--brand);color:#fff;border:1px solid var(--brand);
+  font-size:12.5px;font-weight:800;letter-spacing:.01em;text-decoration:none;white-space:nowrap;
   -webkit-tap-highlight-color:transparent;
 }
-.tab .tnum{font-family:"Barlow Condensed",sans-serif;font-size:11.5px;letter-spacing:.08em;opacity:.85}
-.tab[aria-selected="true"]{background:var(--text);color:var(--panel);border-color:var(--text)}
-.tab[aria-selected="true"] .tnum{color:var(--brand);opacity:1}
+.cta svg{width:16px;height:16px;flex:0 0 auto}
+.cta:active{transform:scale(.97)}
 
 /* ── 본문 2단 ───────────────────────────── */
 .shell{flex:1;min-height:0;display:block}
@@ -107,15 +95,16 @@ button{font-family:inherit}
 .editor{display:block;padding:16px 14px calc(34px + env(safe-area-inset-bottom));background:var(--panel)}
 .wo{
   display:flex;align-items:center;gap:11px;
-  padding:11px 12px;margin-bottom:20px;
+  padding:10px 12px;margin-bottom:12px;
   background:var(--panel-2);
   border:1px solid var(--line);border-left:3px solid var(--brand);
   border-radius:4px;
 }
-.wo-num{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1;color:var(--brand);letter-spacing:.02em}
-.wo-txt{flex:1;min-width:0}
-.wo-name{font-size:13.5px;font-weight:700;letter-spacing:.01em}
-.wo-sub{font-family:"Barlow Condensed",sans-serif;font-size:10.5px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase;margin-top:3px}
+.wo-num{font-family:"Barlow Condensed",sans-serif;font-size:24px;line-height:1;color:var(--brand);letter-spacing:.02em;flex:0 0 auto;min-width:28px}
+.wo-txt{flex:1;min-width:0;text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.wo-name{font-size:13.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wo-sub{font-size:10.5px;letter-spacing:.05em;color:var(--muted);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wo-sub b{color:var(--brand);font-weight:700}
 .wo-btns{display:flex;gap:5px;flex:0 0 auto;align-items:center}
 .wo-reset{
   flex:0 0 auto;background:none;border:1px solid var(--line-2);border-radius:999px;
@@ -123,7 +112,30 @@ button{font-family:inherit}
 }
 .wo-reset[data-armed="1"]{color:var(--brand);border-color:var(--brand)}
 
-.sec{margin-bottom:24px}
+/* ── 서식 찾기 ───────────────────────────── */
+.picker{border:1px solid var(--line);border-radius:10px;background:var(--panel-2);margin-bottom:18px;overflow:hidden}
+.picker[hidden]{display:none}
+.pick-in{padding:10px}
+.searchbox{display:flex;align-items:center;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 10px;height:38px}
+.searchbox svg{width:15px;height:15px;color:var(--muted);flex:0 0 auto}
+.searchbox input{flex:1;min-width:0;border:0;background:none;font-family:inherit;font-size:13.5px;color:var(--text);outline:none;height:36px}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox button{flex:0 0 auto;border:0;background:none;color:var(--muted);font-size:15px;cursor:pointer;padding:2px 4px;line-height:1}
+.cats{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px}
+.cat{padding:5px 8px;border-radius:999px;border:1px solid var(--line-2);background:var(--panel);color:var(--muted);font-size:11px;font-weight:700;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.cat em{font-style:normal;font-family:"Barlow Condensed",sans-serif;font-size:10.5px;opacity:.65;margin-left:3px}
+.cat[aria-pressed="true"]{background:var(--text);color:var(--panel);border-color:var(--text)}
+.cat[aria-pressed="true"] em{opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:9px;max-height:min(44vh,300px);overflow-y:auto;overscroll-behavior:contain}
+.tpl{display:flex;align-items:center;gap:6px;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--panel);color:var(--text);font-size:12px;font-weight:600;cursor:pointer;text-align:left;min-width:0;-webkit-tap-highlight-color:transparent}
+.tpl .tn{font-family:"Barlow Condensed",sans-serif;font-size:10.5px;color:var(--muted);flex:0 0 auto;letter-spacing:.03em}
+.tpl .tt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tpl[aria-pressed="true"]{background:var(--text);color:var(--panel);border-color:var(--text)}
+.tpl[aria-pressed="true"] .tn{color:var(--brand)}
+.grid-h{grid-column:1/-1;font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--muted);padding:6px 2px 0;text-transform:uppercase}
+.empty{grid-column:1/-1;font-size:12px;color:var(--muted);padding:16px 4px;text-align:center;line-height:1.7}
+
+.sec{margin-bottom:22px}
 .sec-h{
   display:flex;align-items:center;gap:7px;
   font-family:"Barlow Condensed",sans-serif;font-size:12px;letter-spacing:.2em;
@@ -146,18 +158,33 @@ button{font-family:inherit}
   padding:10px 12px;font-family:inherit;font-size:14px;line-height:1.6;color:var(--text);
   transition:border-color .15s,box-shadow .15s;
 }
-.field textarea{resize:vertical;min-height:96px}
+.field textarea{resize:vertical;min-height:90px}
 .field input:focus,.field textarea:focus{
   outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);
 }
 .hint{font-size:11px;color:var(--muted);margin-top:6px;letter-spacing:.01em}
-.save-note{font-size:11.5px;color:var(--muted);margin:26px 0 0;letter-spacing:.01em;text-align:center}
+.save-note{font-size:11.5px;color:var(--muted);margin:24px 0 0;letter-spacing:.01em;text-align:center}
+
+/* 표 입력 */
+.rows{border:1px solid var(--line);border-radius:8px;background:var(--panel-2);overflow:hidden}
+.rtable{width:100%;border-collapse:collapse;table-layout:fixed}
+.rtable th{font-size:10px;font-weight:700;color:var(--muted);padding:6px 4px;border-bottom:1px solid var(--line);letter-spacing:.02em;white-space:nowrap;text-align:center}
+.rtable td{padding:0;border-bottom:1px solid var(--line)}
+.rtable input{width:100%;border:0;background:transparent;padding:8px 5px;font-family:inherit;font-size:12px;color:var(--text);outline:none;border-radius:0}
+.rtable input:focus{background:var(--brand-soft)}
+.row-del{border:0;background:none;color:var(--muted);font-size:14px;cursor:pointer;padding:4px 6px;line-height:1}
+.row-del:hover{color:var(--brand)}
+.rows-foot{display:flex;justify-content:space-between;align-items:center;padding:6px 8px;gap:8px}
+.rows-add{border:1px dashed var(--line-2);background:var(--panel);color:var(--muted);font-size:11.5px;font-weight:700;border-radius:6px;padding:5px 10px;cursor:pointer}
+.rows-add:hover{color:var(--brand);border-color:var(--brand)}
+.rows-sum{font-size:11px;color:var(--muted);font-family:"Barlow Condensed",sans-serif;letter-spacing:.04em}
+.rows-sum b{color:var(--text);font-size:13px;font-family:Pretendard,sans-serif}
 
 /* 미리보기 */
 .preview{background:transparent;display:flex;flex-direction:column;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
 .pv-top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px 0}
 .pv-left{display:flex;align-items:center;gap:8px;min-width:0}
-.pv-name{font-family:"Barlow Condensed",sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pv-name{font-family:"Barlow Condensed",sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ghost{
   display:inline-flex;align-items:center;gap:5px;height:31px;padding:0 11px;
   border-radius:999px;border:1px solid var(--line-2);background:var(--panel-2);color:var(--text);
@@ -171,7 +198,7 @@ button{font-family:inherit}
 .live i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block;box-shadow:0 0 0 3px var(--brand-soft)}
 
 .stage{padding:22px 16px 10px;display:flex;justify-content:center;min-width:0}
-.sheet-wrap{position:relative;flex:0 0 auto}
+.sheet-wrap{position:relative;flex:0 0 auto;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .crops{position:absolute;inset:0;pointer-events:none}
 .crops span{position:absolute;width:13px;height:13px;border:0 solid var(--brand);opacity:.5}
 .crops .tl{left:-8px;top:-8px;border-left-width:1.5px;border-top-width:1.5px}
@@ -180,8 +207,10 @@ button{font-family:inherit}
 .crops .br{right:-8px;bottom:-8px;border-right-width:1.5px;border-bottom-width:1.5px}
 .stage-meta{
   text-align:center;font-family:"Barlow Condensed",sans-serif;font-size:11px;letter-spacing:.2em;
-  color:var(--muted);text-transform:uppercase;padding:2px 0 18px;
+  color:var(--muted);text-transform:uppercase;padding:2px 0 6px;
 }
+.stage-note{text-align:center;font-size:11px;color:var(--muted);padding:0 20px 18px;letter-spacing:.01em}
+.stage-note b{color:var(--brand);font-weight:700}
 
 .order{
   max-width:540px;margin:0 auto;width:calc(100% - 28px);
@@ -197,6 +226,7 @@ button{font-family:inherit}
 .order-body{min-width:0}
 .order-eyebrow{font-family:"Barlow Condensed",sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
 .order p{margin:0 0 11px;font-size:12.5px;line-height:1.7;color:var(--text);word-break:keep-all}
+.order p b{color:var(--brand)}
 .order a{
   display:inline-flex;align-items:center;gap:5px;
   font-size:12.5px;font-weight:700;color:var(--brand);text-decoration:none;
@@ -252,7 +282,6 @@ body[data-view="preview"] .editor{display:none}
   .btn{width:auto;padding:0 15px}
   .btn span{display:inline}
   .topbar{padding:10px 18px}
-  .tabs{padding:10px 18px}
 }
 
 /* ── 넓은 화면 ───────────────────────────── */
@@ -263,26 +292,26 @@ body[data-view="preview"] .editor{display:none}
   .wordmark{font-size:20px}
   .btn{width:auto;padding:0 15px}
   .btn span{display:inline}
-  .tabs{padding:10px 22px}
-  .shell{display:grid;grid-template-columns:392px minmax(0,1fr);min-height:0}
+  .shell{display:grid;grid-template-columns:404px minmax(0,1fr);min-height:0}
   .editor{display:block!important;padding:20px 22px 40px;border-right:1px solid var(--line);overflow-y:auto;min-height:0}
   .preview{display:flex!important;overflow-y:auto;min-height:0;padding-bottom:26px}
-  .editor{padding-bottom:40px}
   .pv-top{padding:14px 24px 0}
   .stage{padding:24px 30px 12px}
   .stage-meta{padding-bottom:22px}
   .order{width:auto;margin:0 24px 20px;max-width:640px}
+  .grid{max-height:min(40vh,340px)}
 }
 
-/* ── 인쇄 ───────────────────────────────── */
+/* ── 인쇄 차단 ───────────────────────────── */
+.print-block{display:none}
 @media print{
-  html,body{background:#fff!important;height:auto!important;overflow:visible!important}
-  .app{display:block!important;height:auto!important;min-height:0!important;overflow:visible!important}
-  body *{visibility:hidden!important}
-  #sheetWrap,#sheetWrap *{visibility:visible!important}
-  #sheetWrap{position:absolute!important;left:0!important;top:0!important;width:auto!important;height:auto!important;margin:0!important}
-  #sheet{transform:none!important;box-shadow:none!important;border-radius:0!important}
-  .crops{display:none!important}
+  html,body{background:#fff!important;height:auto!important;overflow:visible!important;margin:0!important;padding:0!important}
+  body>*{display:none!important}
+  #printBlock{display:block!important;padding:40px 28px;font-family:Pretendard,"Malgun Gothic",sans-serif}
+  #printBlock .pb-in{border:2px solid #b3261e;padding:34px 26px;text-align:center}
+  #printBlock .pb-t{font-size:22px;font-weight:800;color:#b3261e;letter-spacing:.02em;margin:0 0 12px}
+  #printBlock .pb-p{font-size:13px;line-height:1.9;color:#333;margin:0 0 8px}
+  #printBlock .pb-u{font-size:14px;font-weight:800;color:#111;letter-spacing:.01em;margin:14px 0 0}
   *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
 }
 </style>
@@ -299,7 +328,7 @@ body[data-view="preview"] .editor{display:none}
 .sheet.sq{width:529px;height:529px;padding:22px}
 
 /* 안내문 */
-.sh-wm{position:absolute;right:46px;bottom:120px;width:186px;height:186px;color:var(--ink);opacity:.12;pointer-events:none}
+.sh-wm{position:absolute;right:46px;bottom:120px;width:186px;height:186px;color:var(--ink);opacity:.11;pointer-events:none}
 .sh-wm svg{width:100%;height:100%;display:block}
 .sh-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:13px;border-bottom:2px solid var(--ink);position:relative;z-index:2}
 .sh-org{font-size:15px;font-weight:700;letter-spacing:.13em;color:var(--ink)}
@@ -312,11 +341,11 @@ body[data-view="preview"] .editor{display:none}
 .sh-rule{width:62px;height:3px;background:var(--ink);border-radius:2px;margin-top:26px;flex:0 0 auto}
 .sh-main.l .sh-rule{margin-left:0}
 .sh-date{
-  margin-top:32px;display:inline-block;padding:13px 28px;
+  margin-top:30px;display:inline-block;padding:13px 28px;
   background:var(--tint);color:var(--deep);border:1px solid var(--edge);
   font-size:17.5px;font-weight:700;letter-spacing:.01em;line-height:1.4;border-radius:2px;
 }
-.sh-body{margin-top:44px;line-height:2.08;color:#3a3a35;word-break:keep-all;max-width:566px}
+.sh-body{margin-top:40px;line-height:2.08;color:#3a3a35;word-break:keep-all;max-width:566px}
 .sh-main.c .sh-body{text-align:center}
 .sh-main.l .sh-body{text-align:left;max-width:604px}
 .sh-foot{margin-top:auto;border-top:1px solid #d9d9d2;padding-top:17px;font-size:13px;color:#6d6d65;letter-spacing:.02em;position:relative;z-index:2}
@@ -338,30 +367,93 @@ body[data-view="preview"] .editor{display:none}
 }
 .sq-foot{position:absolute;bottom:18px;left:0;right:0;font-size:10.5px;color:#6d6d65;letter-spacing:.02em;padding:0 66px}
 
-/* 신청서 */
-.sheet.form{padding:64px 62px 56px}
-.f-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:16px}
-.f-org{font-size:12.5px;letter-spacing:.13em;color:#6d6d65;margin-bottom:9px;font-weight:600}
-.f-title{font-family:Hahmlet,"Nanum Myeongjo",serif;font-size:33px;margin:0;color:var(--ink);letter-spacing:-.01em;line-height:1.2}
+/* 표 양식 */
+.sheet.form{padding:58px 58px 50px}
+.f-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.f-org{font-size:12.5px;letter-spacing:.13em;color:#6d6d65;margin-bottom:8px;font-weight:600}
+.f-title{font-family:Hahmlet,"Nanum Myeongjo",serif;font-size:31px;margin:0;color:var(--ink);letter-spacing:-.01em;line-height:1.2}
 .f-appr{border-collapse:collapse;font-size:10.5px;color:#4a4a44;flex:0 0 auto}
 .f-appr th,.f-appr td{border:1px solid #8d8d84;width:50px;text-align:center;padding:0}
 .f-appr th{height:24px;background:var(--tint);color:var(--deep);font-weight:700}
-.f-appr td{height:46px}
-.f-meta{display:flex;gap:26px;margin-top:18px;font-size:13px;color:#3a3a35}
-.f-table{width:100%;border-collapse:collapse;margin-top:16px;font-size:13px;table-layout:fixed}
-.f-table th{border:1px solid #7c7c73;background:var(--tint);color:var(--deep);font-weight:700;padding:9px 6px;letter-spacing:.04em}
-.f-table td{border:1px solid #b8b8ae;height:42px;padding:6px 8px}
-.f-note{display:flex;flex:1;margin-top:20px;border:1px solid #b8b8ae;min-height:196px}
+.f-appr td{height:44px}
+.f-meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:16px;font-size:12.5px;color:#3a3a35}
+.f-meta b{font-size:10.5px;font-weight:700;letter-spacing:.1em;color:#7b7b73;margin-right:6px}
+.f-kv{width:100%;border-collapse:collapse;margin-top:14px;font-size:12.5px;table-layout:fixed}
+.f-kv th{width:116px;background:var(--tint);color:var(--deep);border:1px solid #b8b8ae;font-weight:700;padding:8px 6px;letter-spacing:.04em;font-size:11.5px;text-align:center}
+.f-kv td{border:1px solid #b8b8ae;padding:7px 11px;height:38px}
+.f-note{display:flex;margin-top:12px;border:1px solid #b8b8ae;min-height:96px}
+.f-note.grow{flex:1;min-height:150px}
 .f-note-l{
-  width:82px;flex:0 0 auto;border-right:1px solid #b8b8ae;background:var(--tint);color:var(--deep);
-  font-size:12px;font-weight:700;letter-spacing:.06em;
+  width:80px;flex:0 0 auto;border-right:1px solid #b8b8ae;background:var(--tint);color:var(--deep);
+  font-size:11.5px;font-weight:700;letter-spacing:.06em;
   display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;
 }
-.f-note-b{flex:1;padding:14px 16px;font-size:13px;line-height:1.95;color:#33332f;word-break:keep-all}
-.f-sign{display:flex;justify-content:flex-end;align-items:flex-end;gap:9px;margin-top:26px;font-size:13px;color:#3a3a35}
-.f-line{display:block;width:168px;border-bottom:1px solid #8d8d84;height:26px}
+.f-note-b{flex:1;padding:11px 15px;font-size:12.5px;line-height:1.9;color:#33332f;word-break:keep-all}
+.f-sign{display:flex;justify-content:flex-end;align-items:flex-end;gap:9px;margin-top:22px;font-size:13px;color:#3a3a35}
+.f-sign b{font-weight:700}
+.f-line{display:block;width:150px;border-bottom:1px solid #8d8d84;height:24px}
 .f-sign-sub{font-size:11.5px;color:#6d6d65}
-.f-foot{margin-top:auto;border-top:1px solid #d9d9d2;padding-top:14px;font-size:11.5px;color:#6d6d65;letter-spacing:.02em}
+.f-foot{margin-top:auto;border-top:1px solid #d9d9d2;padding-top:12px;font-size:11px;color:#6d6d65;letter-spacing:.02em}
+.t-meta{display:flex;flex-wrap:wrap;gap:6px 24px;margin-top:14px;font-size:12px;color:#3a3a35}
+.t-meta div{display:flex;gap:8px;align-items:baseline}
+.t-meta b{font-size:10.5px;font-weight:700;letter-spacing:.1em;color:#7b7b73}
+.q-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:12px;table-layout:fixed}
+.q-table th{border:1px solid #7c7c73;background:var(--tint);color:var(--deep);font-weight:700;padding:8px 6px;letter-spacing:.04em;text-align:center}
+.q-table td{border:1px solid #b8b8ae;padding:6px 8px;height:32px;vertical-align:middle}
+.q-table td.c{text-align:center}
+.q-table td.r{text-align:right;font-variant-numeric:tabular-nums}
+
+/* ── 계약·증빙 문서 ─────────────────────── */
+.sheet.doc{padding:56px 60px 46px}
+.d-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;border-bottom:2.5px solid var(--ink);padding-bottom:11px}
+.d-org{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--ink)}
+.d-tag{font-family:"Barlow Condensed",sans-serif;font-size:12px;letter-spacing:.3em;color:#9c9c95;text-transform:uppercase;white-space:nowrap}
+.d-title{font-family:Hahmlet,"Nanum Myeongjo",serif;font-weight:700;color:var(--ink);font-size:30px;letter-spacing:.14em;text-indent:.14em;line-height:1.4;text-align:center;margin:26px 0 0;word-break:keep-all}
+.d-body{flex:1;display:flex;flex-direction:column;min-height:0;padding-top:2px}
+.d-lead{font-size:12.5px;line-height:1.95;color:#33332e;margin:16px 0 0;word-break:keep-all}
+.kv{width:100%;border-collapse:collapse;font-size:12px;margin-top:12px;table-layout:fixed}
+.kv th,.kv td{border:1px solid #b9b9b0;padding:7px 10px;text-align:left;vertical-align:middle}
+.kv th{background:var(--tint);color:var(--deep);font-weight:700;letter-spacing:.05em;font-size:11px;text-align:center}
+.kv td{height:33px}
+.amt{display:flex;align-items:center;gap:12px;margin-top:12px;border:1.5px solid var(--ink);background:#fff;padding:10px 15px}
+.amt-l{font-size:10.5px;font-weight:800;letter-spacing:.12em;color:var(--deep);background:var(--tint);border:1px solid var(--edge);padding:4px 8px;flex:0 0 auto;white-space:nowrap}
+.amt-v{font-size:19px;font-weight:800;color:var(--ink);letter-spacing:.01em}
+.amt-k{font-size:11px;color:#6b6b63;margin-left:auto;white-space:nowrap}
+.cl{margin-top:13px}
+.cl-h{font-size:11.5px;font-weight:800;letter-spacing:.08em;color:var(--deep);margin-bottom:4px;padding-left:9px;border-left:3px solid var(--ink);line-height:1.3}
+.cl-b{font-size:12px;line-height:1.9;color:#33332e;word-break:keep-all}
+.d-bottom{margin-top:auto;padding-top:20px}
+.d-date{text-align:center;font-size:13px;font-weight:700;color:#2b2b27;letter-spacing:.04em}
+.signs{margin-top:14px;display:flex;flex-direction:column;gap:7px;align-items:flex-end;padding-right:6px}
+.sign{display:flex;align-items:flex-end;gap:10px;font-size:12.5px}
+.sign-role{font-size:10.5px;letter-spacing:.1em;color:#6b6b63;width:56px;text-align:right}
+.sign-name{min-width:130px;border-bottom:1px solid #8d8d84;text-align:center;padding:0 8px 4px;font-weight:600;min-height:21px}
+.sign-seal{font-size:10px;color:#7b7b73}
+.legal{margin-top:12px;font-size:9px;line-height:1.6;color:#8f8f86;border-top:1px dashed #d3d3ca;padding-top:7px;letter-spacing:.01em;word-break:keep-all}
+.d-foot{margin-top:8px;font-size:10px;color:#7b7b73;letter-spacing:.02em;text-align:center}
+.consent{margin-top:14px;border:1px solid var(--edge);background:var(--tint);padding:12px 18px;text-align:center;font-size:13px;font-weight:700;color:var(--deep);letter-spacing:.02em}
+.consent span{font-size:14px;margin-right:8px}
+.letter{margin-top:14px;font-size:12px;line-height:1.9;color:#33332e}
+.letter div{display:flex;gap:12px;margin-bottom:2px}
+.letter b{flex:0 0 56px;font-size:10.5px;font-weight:700;letter-spacing:.1em;color:#7b7b73;padding-top:3px}
+.letter i{font-style:normal;flex:1;border-bottom:1px dotted #d6d6cd;padding-bottom:2px}
+.cl-total{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px;table-layout:fixed}
+.cl-total th,.cl-total td{border:1px solid #b9b9b0;padding:6px 10px}
+.cl-total th{background:var(--tint);color:var(--deep);font-weight:700;text-align:center}
+.cl-total td{text-align:right;font-variant-numeric:tabular-nums}
+.cl-total tr.sum th,.cl-total tr.sum td{border-top:2px solid var(--ink);font-weight:800;font-size:13px;color:var(--ink)}
+.cl-total .lbl{text-align:left;background:#fbfaf6;font-weight:600;color:#4a4a45}
+.seal{width:54px;height:54px;border:1.5px solid #b3261e;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:9px;letter-spacing:.1em;color:#b3261e;opacity:.55;transform:rotate(-7deg);margin-left:8px}
+.cert-sign{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:8px;font-size:13px;color:#2b2b27}
+.cert-sign .nm{font-weight:700;letter-spacing:.05em}
+/* SAMPLE 워터마크 */
+.sh-sample{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;z-index:60;overflow:hidden}
+.sh-sample span{display:block;transform:rotate(-30deg);font-family:"Barlow Condensed",Pretendard,sans-serif;color:#b3261e;opacity:.19;text-align:center;line-height:1.15;white-space:nowrap}
+.sh-sample b{display:block;font-size:74px;font-weight:700;letter-spacing:.24em;text-indent:.24em}
+.sh-sample i{display:block;font-style:normal;font-size:17px;font-weight:600;letter-spacing:.22em;margin-top:8px}
+.sheet.sq .sh-sample b{font-size:38px;letter-spacing:.16em;text-indent:.16em}
+.sheet.sq .sh-sample i{font-size:10px;letter-spacing:.1em;margin-top:4px}
+@media print{.sh-sample span{opacity:.19!important}}
 
 @media print{
   .sheet.a4{width:210mm;height:297mm}
@@ -370,49 +462,51 @@ body[data-view="preview"] .editor{display:none}
 }
 </style>
 </head>
-<body data-view="preview">
+<body data-view="edit">
 <div class="app">
 
   <header class="topbar">
     <div class="brand">
       <span class="reg" aria-hidden="true"></span>
       <div>
-        <div class="wordmark">안내문 <em>인쇄소</em></div>
-        <div class="brand-sub">Notice Print Desk</div>
+        <div class="wordmark">생활서식 <em>인쇄소</em></div>
+        <div class="brand-sub">Form Print Desk · 100</div>
       </div>
     </div>
     <div class="actions">
-      <button class="btn primary" id="btnPrint" type="button" aria-label="인쇄 또는 PDF 저장">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg>
-        <span>인쇄 / PDF</span>
-      </button>
-      <button class="btn" id="btnHtml" type="button" aria-label="HTML 파일로 저장">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 14l2 2 4-4"/></svg>
-        <span>HTML 저장</span>
-      </button>
-      <button class="btn" id="btnCopy" type="button" aria-label="문구 복사">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>
-        <span>문구 복사</span>
-      </button>
+      <a class="cta" href="https://kmong.com/@니로" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span>정식 원본 주문</span>
+      </a>
     </div>
   </header>
-
-  <nav class="tabs" id="tabs" role="tablist" aria-label="템플릿 선택"></nav>
 
   <main class="shell">
 
     <aside class="editor" id="editor" aria-label="편집">
       <div class="wo">
         <span class="wo-num" id="woNum">01</span>
-        <div class="wo-txt">
-          <div class="wo-name" id="woName">휴진 안내</div>
-          <div class="wo-sub" id="woSub">A4 · 세로 · 안내문</div>
-        </div>
+        <button class="wo-txt" id="woOpen" type="button" aria-expanded="true" aria-controls="picker">
+          <div class="wo-name" id="woName">병원 휴진 안내</div>
+          <div class="wo-sub" id="woSub">A4 세로 · 안내문 · <b>서식 100종 ▾</b></div>
+        </button>
         <div class="wo-btns">
           <button class="wo-reset" id="resetBtn" type="button" data-armed="0">기본값</button>
           <button class="ghost solid only-mobile" id="toPreview" type="button">미리보기</button>
         </div>
       </div>
+
+      <section class="picker" id="picker">
+        <div class="pick-in">
+          <div class="searchbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+            <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="서식 이름·용도로 찾기 (차용증, 합의서, 사직서…)">
+            <button id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+          </div>
+          <div class="cats" id="cats" role="group" aria-label="카테고리"></div>
+          <div class="grid" id="tplGrid" role="group" aria-label="서식 선택"></div>
+        </div>
+      </section>
 
       <section class="sec">
         <div class="sec-h"><b>01</b> 강조 색</div>
@@ -420,28 +514,8 @@ body[data-view="preview"] .editor{display:none}
       </section>
 
       <section class="sec">
-        <div class="sec-h"><b>02</b> 문구</div>
-        <div class="field">
-          <label for="f-title">제목</label>
-          <input id="f-title" data-f="title" type="text" autocomplete="off" spellcheck="false">
-        </div>
-        <div class="field">
-          <label for="f-org">기관 / 매장명</label>
-          <input id="f-org" data-f="org" type="text" autocomplete="off" spellcheck="false">
-        </div>
-        <div class="field">
-          <label for="f-date" id="lbl-date">날짜 / 기간</label>
-          <input id="f-date" data-f="date" type="text" autocomplete="off" spellcheck="false">
-        </div>
-        <div class="field">
-          <label for="f-body" id="lbl-body">본문 안내</label>
-          <textarea id="f-body" data-f="body" rows="6"></textarea>
-          <div class="hint">줄바꿈한 그대로 문서에 들어갑니다.</div>
-        </div>
-        <div class="field">
-          <label for="f-foot" id="lbl-foot">연락처 · 담당자</label>
-          <input id="f-foot" data-f="foot" type="text" autocomplete="off" spellcheck="false">
-        </div>
+        <div class="sec-h"><b>02</b> 서식 내용</div>
+        <div id="fields"></div>
       </section>
 
       <p class="save-note">입력한 내용은 이 기기에 자동으로 저장됩니다.</p>
@@ -451,7 +525,7 @@ body[data-view="preview"] .editor{display:none}
       <div class="pv-top">
         <div class="pv-left">
           <button class="ghost only-mobile" id="toEdit" type="button">← 편집</button>
-          <span class="pv-name" id="pvName">01 · 휴진 안내</span>
+          <span class="pv-name" id="pvName">01 · 병원 휴진 안내</span>
         </div>
         <div class="live"><i aria-hidden="true"></i>실시간 미리보기</div>
       </div>
@@ -463,13 +537,14 @@ body[data-view="preview"] .editor{display:none}
         </div>
       </div>
       <div class="stage-meta" id="meta">A4 · 210 × 297 MM</div>
+      <div class="stage-note">미리보기 전용 · <b>인쇄·저장·복사 불가</b> · 원본은 크몽 '니로'</div>
 
       <div class="order">
         <span class="order-mark" aria-hidden="true">의뢰</span>
         <div class="order-body">
           <div class="order-eyebrow">Custom Order</div>
-          <p>로고·도장 삽입, 복잡한 표, 정식 한글(HWP) 파일이나 소방계획서 대행이 필요하신가요?</p>
-          <a href="https://kmong.com/@니로" rel="noopener">크몽 '니로'에게 맞춤 제작 맡기기 →</a>
+          <p>이 문서에는 <b>SAMPLE</b> 워터마크가 들어가며 인쇄·저장이 막혀 있습니다. 원본 한글(HWP)·로고·도장·워터마크 없는 정식 문서는 크몽 '니로'에게 맡기세요.</p>
+          <a href="https://kmong.com/@니로" target="_blank" rel="noopener">📥 정식 원본(HWP·PDF) 주문하기 →</a>
         </div>
       </div>
     </section>
@@ -477,30 +552,43 @@ body[data-view="preview"] .editor{display:none}
   </main>
 </div>
 
-<div class="copy-back" id="copyBack" hidden>
-  <div class="copy-panel" role="dialog" aria-modal="true" aria-labelledby="copyTitle">
-    <div class="copy-head">
-      <span class="t1" id="copyTitle">안내 문구</span>
-      <button class="copy-x" id="copyClose" type="button" aria-label="닫기">✕</button>
-    </div>
-    <p class="copy-hint" id="copyHint">문구를 길게 눌러 전체 선택한 뒤 복사해 주세요. 카톡·문자·게시글에 그대로 붙여넣을 수 있습니다.</p>
-    <textarea id="copyArea" readonly spellcheck="false"></textarea>
-    <div class="copy-actions">
-      <button class="btn" id="copyDone" type="button"><span>닫기</span></button>
-      <button class="btn primary" id="copyAgain" type="button"><span>전체 선택</span></button>
-    </div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="print-block" id="printBlock">
+  <div class="pb-in">
+    <p class="pb-t">이 화면은 미리보기 전용입니다</p>
+    <p class="pb-p">인쇄·PDF 저장·복사는 제공하지 않습니다.<br>문서에는 SAMPLE 워터마크가 들어갑니다.</p>
+    <p class="pb-p">정식 출력용 원본(HWP·PDF)은 크몽 '니로'에게 맞춤 의뢰하세요.</p>
+    <p class="pb-u">https://kmong.com/@니로</p>
   </div>
 </div>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script>
+/* ══════════════════════════════════════════════════════════
+   생활 서식 100종 생성기 — 데이터 레지스트리 + 렌더 엔진
+   ══════════════════════════════════════════════════════════ */
 (function(){
   'use strict';
 
-  /* ── 저장 키 ───────────────────────────── */
+  var NL = String.fromCharCode(10);
+  function L(){ return Array.prototype.slice.call(arguments).join(NL); }
+
   var NS = 'fmt.v1.';
-  var FIELDS = ['title','org','date','body','foot'];
+
+  var TPL = [];
+
+  /* 필드 정의 도우미 */
+  function F(k, label, type, d, o){
+    var f = {k:k, label:label, type:type||'text', d:d};
+    if(o) for(var x in o) if(Object.prototype.hasOwnProperty.call(o,x)) f[x]=o[x];
+    return f;
+  }
+  /* "홍길동 (010-0000-0000)" → "홍길동" */
+  function nm(v){
+    var s = String(v==null?'':v).trim();
+    var m = s.match(/^(.+?)\s*[\(\（][^)\）]*[)\）]\s*$/);
+    return m ? m[1].trim() : s;
+  }
 
   var INKS = {
     navy:  {name:'네이비', ink:'#1f3355', deep:'#16243c', tint:'#eef2f8', edge:'#c9d4e4'},
@@ -511,81 +599,2201 @@ body[data-view="preview"] .editor{display:none}
 
   var WM = {
     clinic:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="5" y="5" width="38" height="38" rx="11"/><path d="M24 14v20M14 24h20"/></svg>',
+    clock:    '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><path d="M24 13v11l8 5"/></svg>',
     store:    '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 19h36"/><path d="M8 19l3-9h26l3 9"/><path d="M10 19v22h28V19"/><path d="M19 41V29h10v12"/></svg>',
     parking:  '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><path d="M19 34V14h6.5a6 6 0 0 1 0 12H19"/></svg>',
     facility: '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M24 7l17 32H7z"/><path d="M24 19v9"/><path d="M24 32.5v1.5"/></svg>',
-    form:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="10" y="8" width="28" height="34" rx="3"/><path d="M18 8V4h12v4"/><path d="M17 19h14M17 26h14M17 33h9"/></svg>',
-    square:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="10" y="10" width="28" height="28"/><path d="M10 18V10h8M38 30v8h-8"/></svg>'
+    water:    '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M24 6c6 8 11 14 11 20a11 11 0 0 1-22 0c0-6 5-12 11-20z"/></svg>',
+    info:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><path d="M14 21a14 14 0 0 1 20 0"/><path d="M18.5 26.5a8 8 0 0 1 11 0"/><circle cx="24" cy="32" r="1.5" fill="currentColor" stroke="none"/></svg>',
+    pet:      '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="17" cy="17" r="4"/><circle cx="31" cy="17" r="4"/><circle cx="10" cy="28" r="3.5"/><circle cx="38" cy="28" r="3.5"/><path d="M24 24c5 0 9 4 9 8s-4 5-9 5-9-1-9-5 4-8 9-8z"/></svg>',
+    square:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="10" y="10" width="28" height="28"/><path d="M10 18V10h8M38 30v8h-8"/></svg>',
+    noise:    '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 18h6l10-8v28L14 30H8z"/><path d="M30 17a10 10 0 0 1 0 14"/><path d="M35 12a17 17 0 0 1 0 24"/></svg>',
+    tool:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M14 34l14-14"/><path d="M30 10a8 8 0 0 0 8 10l-9 9-9-9 10-10z"/><circle cx="12" cy="36" r="4"/></svg>',
+    parcel:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M24 6l16 9v18l-16 9-16-9V15z"/><path d="M8 15l16 9 16-9M24 24v18"/></svg>',
+    move:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 18v12h36V18"/><path d="M14 30V14h20v16"/><path d="M10 38h28"/></svg>',
+    lost:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="22" cy="22" r="12"/><path d="M31 31l10 10"/><path d="M22 16v7M22 27v1"/></svg>',
+    invite:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="7" y="12" width="34" height="24" rx="2"/><path d="M7 14l17 12 17-12"/></svg>',
+    school:   '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 20l18-9 18 9-18 9z"/><path d="M13 25v9c0 2 5 4 11 4s11-2 11-4v-9"/></svg>',
+    warn:     '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="18"/><path d="M24 15v12"/><path d="M24 32v1.5"/></svg>'
   };
+  /* ═══════════ ① 매장·병원·안내문 (10) ═══════════ */
+  TPL.push(
+  {id:'clinic', cat:'n1', kind:'notice', layout:'c', size:'a4', tag:'NOTICE', icon:'clinic',
+   name:'병원 휴진 안내', desc:'병원·약국 휴진', kw:'휴진 진료 휴무 병원 의원 약국',
+   fields:[
+     F('title','제목','text','진료 휴진 안내'),
+     F('org','기관 / 매장명','text','한결내과의원'),
+     F('date','휴진 기간','text','2026년 12월 8일(화) ~ 12월 9일(수)'),
+     F('body','본문 안내','area',L('병원 사정으로 위 기간 동안 진료를 쉬어 갑니다.','12월 10일(목)부터 정상 진료합니다.','응급 상황은 가까운 응급실을 이용해 주세요.','불편을 드려 죄송합니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000 · 원장 홍길동')
+   ]},
 
-  var TPL = {
-    clinic: {
-      id:'clinic', num:'01', name:'휴진 안내', kind:'notice', layout:'c', size:'a4', tag:'NOTICE',
-      dateLabel:'휴진 기간', bodyLabel:'본문 안내', footLabel:'연락처 · 담당자',
-      d:{
-        title:'진료 휴진 안내',
-        org:'한결내과의원',
-        date:'2026년 12월 8일(화) ~ 12월 9일(수)',
-        body:'병원 사정으로 위 기간 동안 진료를 쉬어 갑니다.\n12월 10일(목)부터 정상 진료합니다.\n응급 상황은 가까운 응급실을 이용해 주세요.\n불편을 드려 죄송합니다.',
-        foot:'문의 02-1234-5678 · 원장 김한결'
-      }
-    },
-    store: {
-      id:'store', num:'02', name:'임시 휴무', kind:'notice', layout:'c', size:'a4', tag:'NOTICE',
-      dateLabel:'휴무일', bodyLabel:'본문 안내', footLabel:'연락처 · 담당자',
-      d:{
-        title:'임시 휴무 안내',
-        org:'책방골목 · 동네서점',
-        date:'2026년 12월 10일(목) 하루',
-        body:'매장 정리로 하루 쉽니다.\n온라인 주문은 정상적으로 처리됩니다.\n다음 날부터 정상 영업합니다.\n찾아 주시는 분들께 늘 감사합니다.',
-        foot:'문의 010-2345-6789 · 사장 이서준'
-      }
-    },
-    parking: {
-      id:'parking', num:'03', name:'주차 안내', kind:'notice', layout:'l', size:'a4', tag:'NOTICE',
-      dateLabel:'적용 기간', bodyLabel:'본문 안내', footLabel:'연락처 · 담당자',
-      d:{
-        title:'주차 금지',
-        org:'한결빌딩 관리사무소',
-        date:'2026년 12월 7일부터 상시',
-        body:'이곳은 건물 방문자 주차 구역입니다.\n지정 구역 외 주차 차량은 견인될 수 있습니다.\n방문 차량은 관리사무소에 먼저 등록해 주세요.\n입주민 주차 공간 확보를 위한 안내입니다.',
-        foot:'관리사무소 02-345-6789 · 담당 박지훈'
-      }
-    },
-    facility: {
-      id:'facility', num:'04', name:'시설 점검', kind:'notice', layout:'l', size:'a4', tag:'NOTICE',
-      dateLabel:'점검 일시', bodyLabel:'본문 안내', footLabel:'연락처 · 담당자',
-      d:{
-        title:'엘리베이터 점검 안내',
-        org:'한결 오피스텔 관리사무소',
-        date:'2026년 12월 11일(금) 10:00 ~ 15:00',
-        body:'정기 안전점검으로 엘리베이터 운행을 잠시 멈춥니다.\n점검 시간에는 계단을 이용해 주세요.\n짐을 옮기시는 분은 점검 이후 시간을 이용해 주세요.\n이해와 협조 부탁드립니다.',
-        foot:'관리실 02-345-6789 · 담당 최민수'
-      }
-    },
-    form: {
-      id:'form', num:'05', name:'비품 신청서', kind:'form', layout:'l', size:'a4', tag:'REQUEST',
-      dateLabel:'작성일 / 기준월', bodyLabel:'요청 사항', footLabel:'연락처 · 담당자',
-      d:{
-        title:'비품·소모품 신청서',
-        org:'한결의원 원무팀',
-        date:'2026년 12월분',
-        body:'진료실 소모품과 사무 비품을 아래와 같이 신청합니다.\n재고 확인 후 다음 주 화요일까지 지급 부탁드립니다.',
-        foot:'신청 부서 원무팀 · 담당 김하늘'
-      }
-    },
-    square: {
-      id:'square', num:'06', name:'14×14 안내', kind:'square', layout:'c', size:'sq', tag:'NOTICE',
-      dateLabel:'날짜', bodyLabel:'본문 안내', footLabel:'연락처',
-      d:{
-        title:'오늘 휴진',
-        org:'한결내과의원',
-        date:'12. 8 (화)',
-        body:'사정으로 오늘 하루 진료를 쉽니다.\n내일부터 정상 진료합니다.',
-        foot:'문의 02-1234-5678'
-      }
-    }
-  };
+  {id:'shortclinic', cat:'n1', kind:'notice', layout:'c', size:'a4', tag:'NOTICE', icon:'clock',
+   name:'단축 진료 안내', desc:'오전만·단축 운영', kw:'단축 진료 오전 진료 시간 변경 병원',
+   fields:[
+     F('title','제목','text','단축 진료 안내'),
+     F('org','기관 / 매장명','text','한결내과의원'),
+     F('date','단축 진료 일시','text','2026년 12월 24일(목) 09:00 ~ 13:00'),
+     F('body','본문 안내','area',L('연말 진료 일정에 따라 위 날짜는 오후 진료를 쉬고 단축 운영합니다.','오전 9시부터 오후 1시까지 진료하며, 접수는 12시 30분에 마감합니다.','처방전 수령과 검사 결과 상담은 다음 날부터 가능합니다.','양해해 주셔서 감사합니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000 · 원장 홍길동')
+   ]},
+
+  {id:'store', cat:'n1', kind:'notice', layout:'c', size:'a4', tag:'NOTICE', icon:'store',
+   name:'매장 임시휴무', desc:'가게 하루 쉼', kw:'임시 휴무 매장 가게 휴점',
+   fields:[
+     F('title','제목','text','임시 휴무 안내'),
+     F('org','기관 / 매장명','text','한결상사 · 동네가게'),
+     F('date','휴무일','text','2026년 12월 10일(목) 하루'),
+     F('body','본문 안내','area',L('매장 정리로 하루 쉽니다.','온라인 주문은 정상적으로 처리됩니다.','다음 날부터 정상 영업합니다.','찾아 주시는 분들께 늘 감사합니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','문의 010-0000-0000 · 사장 홍길동')
+   ]},
+
+  {id:'hours', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'clock',
+   name:'영업시간 변경 안내', desc:'영업시간 단축·변경', kw:'영업시간 변경 단축 연장 오픈 시간 가게',
+   fields:[
+     F('title','제목','text','영업시간 변경 안내'),
+     F('org','기관 / 매장명','text','한결상사 · 동네가게'),
+     F('date','시행일','text','2026년 12월 15일(월)부터'),
+     F('body','본문 안내','area',L('겨울철 영업시간이 아래와 같이 변경됩니다.','평일 10:00 ~ 19:00 (기존 20:00)','토요일 10:00 ~ 17:00','일요일 · 공휴일 휴무','온라인 주문과 배송은 기존과 동일합니다.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000')
+   ]},
+
+  {id:'parking', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'parking',
+   name:'주차 금지 안내', desc:'주차 금지·방문자 주차', kw:'주차 금지 방문자 주차장 견인 차량 빌딩',
+   fields:[
+     F('title','제목','text','주차 금지'),
+     F('org','기관 / 매장명','text','한결빌딩 관리사무소'),
+     F('date','적용 기간','text','2026년 12월 7일부터 상시'),
+     F('body','본문 안내','area',L('이곳은 건물 방문자 주차 구역입니다.','지정 구역 외 주차 차량은 견인될 수 있습니다.','방문 차량은 관리사무소에 먼저 등록해 주세요.','입주민 주차 공간 확보를 위한 안내입니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','관리사무소 02-0000-0000 · 담당 홍길동')
+   ]},
+
+  {id:'facility', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'facility',
+   name:'시설 점검 안내', desc:'엘리베이터·설비 점검', kw:'시설 점검 엘리베이터 설비 안전 점검 공사',
+   fields:[
+     F('title','제목','text','엘리베이터 점검 안내'),
+     F('org','기관 / 매장명','text','한결 오피스텔 관리사무소'),
+     F('date','점검 일시','text','2026년 12월 11일(금) 10:00 ~ 15:00'),
+     F('body','본문 안내','area',L('정기 안전점검으로 엘리베이터 운행을 잠시 멈춥니다.','점검 시간에는 계단을 이용해 주세요.','짐을 옮기시는 분은 점검 이후 시간을 이용해 주세요.','이해와 협조 부탁드립니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','관리실 02-0000-0000 · 담당 홍길동')
+   ]},
+
+  {id:'water', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'water',
+   name:'단수·정전 안내', desc:'단수·정전 예고', kw:'단수 정전 전기 수도 공사 예고 아파트',
+   fields:[
+     F('title','제목','text','단수 안내'),
+     F('org','기관 / 매장명','text','한결아파트 관리사무소'),
+     F('date','단수 일시','text','2026년 12월 12일(토) 09:00 ~ 17:00'),
+     F('body','본문 안내','area',L('저수조 청소와 배관 보수로 위 시간 동안 단수가 진행됩니다.','해당 시간 전에 물을 미리 받아 두시기 바랍니다.','작업이 끝난 뒤 10~20분 정도 녹물이 나올 수 있습니다.','양해해 주셔서 감사합니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','관리사무소 02-0000-0000')
+   ]},
+
+  {id:'info', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'GUIDE', icon:'info',
+   name:'와이파이·화장실 안내', desc:'매장 이용 규칙', kw:'와이파이 화장실 이용 안내 매장 규칙 주차 포장',
+   fields:[
+     F('title','제목','text','매장 이용 안내'),
+     F('org','기관 / 매장명','text','한결상사 · 동네가게'),
+     F('date','영업시간 · 기준','text','영업시간 10:00 ~ 20:00 (월~토)'),
+     F('body','본문 안내','area',L('와이파이 · hankyeol_guest / 0000-0000','화장실 · 매장 안쪽 왼편 (비밀번호 0000)','주차 · 건물 뒤편 2대 (1시간 무료)','포장 · 계산대에서 말씀해 주세요','교환·반품 · 구매 후 7일 이내, 영수증 지참'),{rows:7}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000')
+   ]},
+
+  {id:'pet', cat:'n1', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'pet',
+   name:'반려동물 출입 안내', desc:'반려동물 동반·에티켓', kw:'반려동물 애견 산책 목줄 출입 에티켓',
+   fields:[
+     F('title','제목','text','반려동물 출입 안내'),
+     F('org','기관 / 매장명','text','한결상사 · 동네가게'),
+     F('date','적용 기간','text','2026년 12월부터'),
+     F('body','본문 안내','area',L('반려동물과 함께 매장에 오실 수 있습니다.','목줄 또는 이동장을 반드시 사용해 주세요.','매장 안에서는 안아 주시거나 카트를 이용해 주세요.','다른 손님이 불편해하지 않도록 배려 부탁드립니다.','식품 진열 구역에는 출입을 삼가 주세요.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000')
+   ]},
+
+  {id:'square', cat:'n1', kind:'square', layout:'c', size:'sq', tag:'NOTICE', icon:'square',
+   name:'14×14 정사각 안내', desc:'정사각 부착용', kw:'정사각 14x14 부착 스티커 안내문',
+   fields:[
+     F('title','제목','text','오늘 휴진'),
+     F('org','기관 / 매장명','text','한결내과의원'),
+     F('date','날짜','text','12. 8 (화)'),
+     F('body','본문 안내','area',L('사정으로 오늘 하루 진료를 쉽니다.','내일부터 정상 진료합니다.'),{rows:4}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000')
+   ]}
+  );
+
+  /* ═══════════ ② 돈·거래·정산 (10) ═══════════ */
+  TPL.push(
+  {id:'loan', cat:'n2', kind:'doc',
+   name:'차용증', desc:'돈 빌리고 갚는 증서', kw:'차용증 빌린돈 이자 변제 채무 채권 금전 대출',
+   fields:[
+     F('title','제목','text','차용증'),
+     F('amount','차용 금액','text','5,000,000원'),
+     F('amountKr','금액 (한글)','text','금 오백만 원정'),
+     F('interest','이자','text','연 5% · 매월 말일 후불'),
+     F('due','변제일','text','2027년 6월 30일'),
+     F('creditor','채권자','text','홍길동 (010-0000-0000)'),
+     F('debtor','채무자','text','김하늘 (010-1111-1111)'),
+     F('note','특약 사항','area',L('1. 채무자는 변제일에 원금과 이자를 함께 지급한다.','2. 변제를 2회 이상 미룰 경우 기한의 이익을 잃고 즉시 전액을 변제한다.','3. 본 차용증은 2부를 작성하여 채권자와 채무자가 각 1부씩 보관한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'금전소비대차', right:'LOAN AGREEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래 당사자는 다음과 같이 금전을 대여·차용하고, 이를 증명하기 위하여 본 차용증을 작성한다.'},
+     {t:'amount', label:'차용 금액', f:'amount', kor:'amountKr'},
+     {t:'kv', rows:[['채권자','creditor','채무자','debtor'],['이자','interest','변제일','due']]},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['채권자','creditor'],['채무자','debtor']]},
+     {t:'legal'}
+   ]},
+
+  {id:'receipt', cat:'n2', kind:'doc',
+   name:'현금영수증·수령증', desc:'돈 받은 증빙', kw:'영수증 현금 수령증 입금 확인 돈 받은 증빙',
+   fields:[
+     F('title','제목','text','현금 수령증'),
+     F('org','발행인 (상호)','text','한결상사'),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('payer','지급인','text','김하늘'),
+     F('item','품목 · 사유','text','물품 대금 (2026-1201 주문분)'),
+     F('amount','금액','text','1,200,000원'),
+     F('amountKr','금액 (한글)','text','금 일백이십만 원정'),
+     F('method','지급 방법','text','계좌이체 (신한 110-000-000000)'),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000 · 담당 홍길동')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'RECEIPT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래 금액을 정히 영수하였습니다.'},
+     {t:'amount', label:'영수 금액', f:'amount', kor:'amountKr'},
+     {t:'kv', rows:[['품목·사유','item'],['지급인','payer','작성일','date'],['지급 방법','method']]},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['영수인','org']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'lend', cat:'n2', kind:'doc',
+   name:'물품 대여증', desc:'물건 빌려주는 확인', kw:'물품 대여증 빌림 대여 확인 물건 장비',
+   fields:[
+     F('title','제목','text','물품 대여증'),
+     F('lender','대여인','text','홍길동 (010-0000-0000)'),
+     F('borrower','차용인','text','김하늘 (010-1111-1111)'),
+     F('item','물품명','text','전동 드릴 세트 (18V)'),
+     F('qty','수량','text','1세트'),
+     F('state','물품 상태','text','정상 작동 · 구성품 일체'),
+     F('start','대여일','text','2026년 12월 7일'),
+     F('end','반환 예정일','text','2026년 12월 14일'),
+     F('note','유의 사항','area',L('1. 차용인은 물품을 소중히 관리하고 원래 상태로 반환한다.','2. 파손·분실 시 시중가로 변상한다.','3. 반환을 미룰 경우 하루 5,000원의 지연료를 지급한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'물품 대여', right:'LOAN OF GOODS'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래와 같이 물품을 대여하고, 이를 확인하기 위하여 본 대여증을 작성한다.'},
+     {t:'kv', rows:[['대여인','lender','차용인','borrower'],['물품명','item','수량','qty'],['물품 상태','state','',''],['대여일','start','반환 예정일','end']]},
+     {t:'clause', h:'유의 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['대여인','lender'],['차용인','borrower']]},
+     {t:'legal'}
+   ]},
+
+  {id:'keep', cat:'n2', kind:'doc',
+   name:'물품 보관증', desc:'물건 맡긴 확인', kw:'물품 보관증 맡김 임치 보관 확인',
+   fields:[
+     F('title','제목','text','물품 보관증'),
+     F('keeper','보관자','text','홍길동 (010-0000-0000)'),
+     F('owner','맡긴 사람','text','김하늘 (010-1111-1111)'),
+     F('item','물품명','text','노트북 1대 (13인치)'),
+     F('qty','수량','text','1대'),
+     F('state','물품 상태','text','외관 이상 없음 · 전원 정상'),
+     F('start','보관 시작일','text','2026년 12월 7일'),
+     F('end','반환 예정일','text','2026년 12월 21일'),
+     F('note','유의 사항','area',L('1. 보관자는 물품을 안전하게 보관하고, 반환일에 맡긴 사람에게 돌려준다.','2. 천재지변 등 불가항력으로 인한 손실은 보관자가 책임지지 않는다.','3. 보관 기간을 넘길 경우 미리 서로 연락한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'물품 보관', right:'CUSTODY'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래 물품을 맡기고 보관하는 사실을 확인하기 위하여 본 보관증을 작성한다.'},
+     {t:'kv', rows:[['보관자','keeper','맡긴 사람','owner'],['물품명','item','수량','qty'],['물품 상태','state','',''],['보관 시작일','start','반환 예정일','end']]},
+     {t:'clause', h:'유의 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['보관자','keeper'],['맡긴 사람','owner']]},
+     {t:'legal'}
+   ]},
+
+  {id:'quote', cat:'n2', kind:'doc',
+   name:'견적서', desc:'품목·단가 표 견적', kw:'견적서 견적 단가 합계 표 거래 제안',
+   fields:[
+     F('org','발행인 (상호)','text','(주)한결테크'),
+     F('no','견적 번호','text','EST-2026-1207-01'),
+     F('to','수신','text','한결물산 총무팀'),
+     F('date','견적일','text','2026년 12월 7일'),
+     F('valid','유효 기간','text','견적일로부터 30일'),
+     F('items','품목','rows',[
+       ['A4 복사용지 80g','500매 / 1박스','10','35,000','350,000'],
+       ['네임펜 (흑)','12자루 / 1세트','20','12,000','240,000'],
+       ['파일 바인더','A4 / 3공','15','6,000','90,000']
+     ],{cols:[{label:'품명',w:'32%'},{label:'규격',w:'24%'},{label:'수량',w:'12%'},{label:'단가',w:'16%'},{label:'금액',w:'16%'}]}),
+     F('note','결제 조건 · 비고','area',L('1. 부가세 포함 금액입니다.','2. 결제 조건: 납품 후 30일 이내 계좌이체','3. 납기: 발주 후 5일 이내'),{rows:3}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000 · 담당 홍길동')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'ESTIMATE'},
+     {t:'title', text:'견적서'},
+     {t:'kv', rows:[['수신','to'],['견적일','date','유효 기간','valid'],['견적 번호','no','','']]},
+     {t:'table', f:'items', cols:[{l:'품명',w:'32%'},{l:'규격',w:'24%'},{l:'수량',w:'12%',align:'c'},{l:'단가',w:'16%',align:'r'},{l:'금액',w:'16%',align:'r'}], total:{label:'합계 금액'}},
+     {t:'clause', h:'결제 조건 · 비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발행인','org']]},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'invoice', cat:'n2', kind:'doc',
+   name:'거래명세서', desc:'납품·거래 내역 표', kw:'거래명세서 세금계산서 공급가액 부가세 표 납품',
+   fields:[
+     F('org','공급자 (상호)','text','(주)한결테크'),
+     F('bizno','사업자 등록번호','text','000-00-00000'),
+     F('to','받는 곳','text','한결물산'),
+     F('date','거래일','text','2026년 12월 7일'),
+     F('no','문서 번호','text','2026-1207-01'),
+     F('items','품목','rows',[
+       ['A4 복사용지 80g','500매 / 1박스','10','35,000','350,000'],
+       ['네임펜 (흑)','12자루 / 1세트','20','12,000','240,000'],
+       ['파일 바인더','A4 / 3공','15','6,000','90,000']
+     ],{cols:[{label:'품명',w:'32%'},{label:'규격',w:'24%'},{label:'수량',w:'12%'},{label:'단가',w:'16%'},{label:'금액',w:'16%'}]}),
+     F('note','비고','area',L('납품 확인 후 30일 이내 계좌이체'),{rows:2}),
+     F('foot','연락처 · 계좌','text','신한 110-000-000000 · 담당 홍길동')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'INVOICE'},
+     {t:'title', text:'거래명세서'},
+     {t:'kv', rows:[['받는 곳','to'],['거래일','date','문서 번호','no'],['사업자 등록번호','bizno','','']]},
+     {t:'table', f:'items', cols:[{l:'품명',w:'32%'},{l:'규격',w:'24%'},{l:'수량',w:'12%',align:'c'},{l:'단가',w:'16%',align:'r'},{l:'금액',w:'16%',align:'r'}], total:{vat:true}},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['공급자','org']]},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'delivery', cat:'n2', kind:'doc',
+   name:'납품확인서', desc:'납품 받은 확인', kw:'납품확인서 납품 확인 인수 물품 공급',
+   fields:[
+     F('org','공급자','text','(주)한결테크'),
+     F('to','수요자 (받는 곳)','text','한결물산 물류팀'),
+     F('date','납품일','text','2026년 12월 7일'),
+     F('no','납품 번호','text','DLV-2026-1207-01'),
+     F('items','납품 품목','rows',[
+       ['A4 복사용지 80g','500매 / 1박스','10','박스'],
+       ['네임펜 (흑)','12자루 / 1세트','20','세트'],
+       ['파일 바인더','A4 / 3공','15','개']
+     ],{cols:[{label:'품명',w:'34%'},{label:'규격',w:'30%'},{label:'수량',w:'16%'},{label:'단위',w:'20%'}]}),
+     F('note','비고','area',L('납품 물품의 이상 유무를 확인하였습니다.'),{rows:2}),
+     F('foot','연락처','text','문의 02-0000-0000 · 담당 홍길동')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'DELIVERY NOTE'},
+     {t:'title', text:'납품 확인서'},
+     {t:'kv', rows:[['수요자','to'],['납품일','date','납품 번호','no']]},
+     {t:'table', f:'items', cols:[{l:'품명',w:'34%'},{l:'규격',w:'30%'},{l:'수량',w:'16%',align:'c'},{l:'단위',w:'20%',align:'c'}]},
+     {t:'lead', text:'위 물품을 아래와 같이 납품하였으며, 이상 없이 인수하였음을 확인합니다.'},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['공급자','org'],['수요자','']]},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'paid', cat:'n2', kind:'doc',
+   name:'채무변제 완료 확인서', desc:'빚 다 갚았음 확인', kw:'완납증 채무 변제 확인서 빚 갚음 정산 영수',
+   fields:[
+     F('title','제목','text','채무 변제 확인서'),
+     F('creditor','채권자','text','홍길동 (010-0000-0000)'),
+     F('debtor','채무자','text','김하늘 (010-1111-1111)'),
+     F('amount','변제 금액','text','5,000,000원'),
+     F('amountKr','금액 (한글)','text','금 오백만 원정'),
+     F('origin','채무 발생 원인','text','2026년 3월 2일 작성한 차용증에 따른 차용금'),
+     F('method','변제 방법','text','2026년 12월 7일 계좌이체 전액'),
+     F('note','특약 사항','area',L('본 확인서로 위 채무는 모두 소멸되며, 채권자는 이에 대한 추가 청구를 하지 않는다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'채무 정산', right:'PAYMENT IN FULL'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'채권자는 채무자로부터 아래 금액을 전액 변제받았음을 확인한다.'},
+     {t:'amount', label:'변제 금액', f:'amount', kor:'amountKr'},
+     {t:'kv', rows:[['채권자','creditor','채무자','debtor'],['채무 원인','origin'],['변제 방법','method']]},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['채권자','creditor'],['채무자','debtor']]},
+     {t:'legal'}
+   ]},
+
+  {id:'settlement', cat:'n2', kind:'doc',
+   name:'정산 내역 확인서', desc:'비용·수익 정산 확인', kw:'정산 내역 확인서 비용 수익 분배 정산서',
+   fields:[
+     F('org','정산 주체','text','한결상사'),
+     F('period','정산 기간','text','2026년 11월 1일 ~ 11월 30일'),
+     F('partyA','정산 요청자','text','홍길동'),
+     F('partyB','정산 담당자','text','김하늘'),
+     F('items','정산 항목','rows',[
+       ['매출 합계','1,850,000',''],
+       ['재료비','-620,000',''],
+       ['인건비','-450,000',''],
+       ['기타 비용','-80,000','']
+     ],{cols:[{label:'항목',w:'40%'},{label:'금액',w:'30%'},{label:'비고',w:'30%'}]}),
+     F('note','비고','area',L('위와 같이 정산이 완료되었으며, 잔액은 2026년 12월 10일까지 지급한다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'정산', right:'STATEMENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['정산 주체','org'],['정산 기간','period','작성일','date']]},
+     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'정산 합계'}},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['정산 요청자','partyA'],['정산 담당자','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'bill', cat:'n2', kind:'doc',
+   name:'대금 청구서', desc:'거래 대금 청구', kw:'대금 청구서 청구서 지급 요청 입금 계좌',
+   fields:[
+     F('org','청구인 (상호)','text','(주)한결테크'),
+     F('to','수신 (받는 곳)','text','한결물산'),
+     F('no','청구 번호','text','BIL-2026-1207-01'),
+     F('date','청구일','text','2026년 12월 7일'),
+     F('due','납부 기한','text','2026년 12월 21일'),
+     F('items','청구 항목','rows',[
+       ['11월 정기 납품 대금','1','1,850,000','1,850,000'],
+       ['긴급 추가 납품','1','420,000','420,000']
+     ],{cols:[{label:'항목',w:'40%'},{label:'수량',w:'12%'},{label:'단가',w:'22%'},{label:'금액',w:'26%'}]}),
+     F('note','입금 계좌 · 비고','area',L('입금 계좌: 신한 110-000-000000 (예금주 (주)한결테크)','위 기한 내 입금 부탁드립니다.'),{rows:3}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000 · 담당 홍길동')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'BILL'},
+     {t:'title', text:'대금 청구서'},
+     {t:'kv', rows:[['수신','to'],['청구일','date','납부 기한','due'],['청구 번호','no','','']]},
+     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'수량',w:'12%',align:'c'},{l:'단가',w:'22%',align:'r'},{l:'금액',w:'26%',align:'r'}], total:{label:'청구 금액'}},
+     {t:'clause', h:'입금 계좌 · 비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['청구인','org']]},
+     {t:'foot', f:'foot'}
+   ]}
+  );
+  /* ═══════════ ③ 각서·서약서 (10) ═══════════ */
+  TPL.push(
+  {id:'paynote', cat:'n3', kind:'doc',
+   name:'지불각서', desc:'분할·일시 변제 약정', kw:'지불각서 변제 분할 지연이자 돈 갚겠다 약정',
+   fields:[
+     F('title','제목','text','지불각서'),
+     F('debtor','채무자','text','김하늘 (010-1111-1111)'),
+     F('creditor','채권자','text','홍길동 (010-0000-0000)'),
+     F('amount','지불 금액','text','5,000,000원'),
+     F('amountKr','금액 (한글)','text','금 오백만 원정'),
+     F('method','지불 방법','text','2026년 12월부터 매월 말일 1,000,000원씩 5회 분할'),
+     F('due','최종 지불 기한','text','2027년 5월 31일'),
+     F('late','지연이자','text','연 12%'),
+     F('note','지급 조건','area',L('1. 채무자는 2026년 12월 31일부터 2027년 5월 31일까지 매월 말일 1,000,000원씩 5회에 걸쳐 지급한다.','2. 1회라도 지급을 미룰 경우 기한의 이익을 잃고 잔액을 즉시 지급한다.','3. 지급이 늦어질 경우 연 12%의 지연이자를 가산한다.','4. 본 각서는 자발적인 의사에 따라 작성하였으며, 이의를 제기하지 않는다.'),{rows:6}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'지불 확약', right:'PROMISSORY NOTE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래와 같이 금전을 지급할 것을 각서합니다.'},
+     {t:'amount', label:'지불 금액', f:'amount', kor:'amountKr'},
+     {t:'kv', rows:[['채무자','debtor','채권자','creditor'],['지불 방법','method'],['최종 지불 기한','due','지연이자','late']]},
+     {t:'clause', h:'지급 조건', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['채무자','debtor'],['채권자','creditor']]},
+     {t:'legal'}
+   ]},
+
+  {id:'pledge', cat:'n3', kind:'doc',
+   name:'이행각서', desc:'약속·기한·책임 확약', kw:'이행각서 각서 서약 확약 다짐 약속 미이행 책임',
+   fields:[
+     F('title','제목','text','이행 각서'),
+     F('org','소속 · 회사','text','한결상사'),
+     F('to','수신','text','한결상사 대표'),
+     F('writer','작성자','text','홍길동 (010-0000-0000)'),
+     F('due','이행 기한','text','2026년 12월 31일'),
+     F('body','약속 사항','area',L('1. 본인은 2026년 12월 31일까지 회사 비품을 원상태로 반납하겠습니다.','2. 본인은 업무 중 알게 된 거래처 정보를 외부에 누설하지 않겠습니다.','3. 향후 동일한 문제가 발생하지 않도록 각별히 주의하겠습니다.'),{rows:5}),
+     F('fail','미이행 시 책임','area',L('위 사항을 이행하지 않을 경우 발생하는 모든 책임은 본인에게 있으며, 회사의 조치에 이의를 제기하지 않겠습니다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'서약 · 확약', right:'MEMORANDUM'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['수 신','to'],['작성자','writer']]},
+     {t:'lead', text:'본인은 귀사에 대하여 아래와 같이 서약하며, 이를 이행할 것을 확약합니다.'},
+     {t:'clause', h:'약속 사항', f:'body'},
+     {t:'kv', rows:[['이행 기한','due','','']]},
+     {t:'clause', h:'미이행 시 책임', f:'fail'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'waiver', cat:'n3', kind:'doc',
+   name:'포기각서', desc:'권리·청구 포기 확인', kw:'포기각서 권리 포기 청구 포기 손해배상 포기',
+   fields:[
+     F('title','제목','text','포기각서'),
+     F('writer','작성자','text','홍길동 (010-0000-0000)'),
+     F('to','수신','text','(주)한결테크'),
+     F('target','포기 대상','text','2026년 11월 21일 발생한 사고에 관한 일체의 청구권'),
+     F('body','포기 내용','area',L('1. 본인은 위 사건과 관련하여 회사에 대한 일체의 손해배상 청구권을 포기합니다.','2. 향후 위 사건에 대해 민·형사상 이의를 제기하지 않습니다.','3. 본 각서는 자발적인 의사에 따라 작성하였으며, 강요나 착오가 없음을 확인합니다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'권리 포기', right:'WAIVER'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['작성자','writer'],['수신','to'],['포기 대상','target']]},
+     {t:'lead', text:'본인은 아래 내용과 같이 권리를 포기할 것을 확인합니다.'},
+     {t:'clause', h:'포기 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'loannote', cat:'n3', kind:'doc',
+   name:'금전차용 각서', desc:'차용 사실 각서', kw:'금전차용 각서 차용 확인 빌린 돈 각서',
+   fields:[
+     F('title','제목','text','금전 차용 각서'),
+     F('debtor','차용인 (채무자)','text','김하늘 (010-1111-1111)'),
+     F('creditor','대여인 (채권자)','text','홍길동 (010-0000-0000)'),
+     F('amount','차용 금액','text','3,000,000원'),
+     F('amountKr','금액 (한글)','text','금 삼백만 원정'),
+     F('reason','차용 사유','text','생활비 및 병원비'),
+     F('interest','이자','text','무이자'),
+     F('due','변제일','text','2027년 3월 31일'),
+     F('note','각서 내용','area',L('1. 본인은 위 금액을 차용하였으며, 변제일에 전액 상환할 것을 각서합니다.','2. 변제일 이전이라도 채권자가 요청하면 상환 일정을 협의합니다.','3. 본 각서는 2부를 작성하여 각 1부씩 보관합니다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'금전 차용', right:'LOAN NOTE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래와 같이 금전을 차용하였음을 각서합니다.'},
+     {t:'amount', label:'차용 금액', f:'amount', kor:'amountKr'},
+     {t:'kv', rows:[['차용인','debtor'],['대여인','creditor'],['차용 사유','reason'],['이자','interest','변제일','due']]},
+     {t:'clause', h:'각서 내용', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['차용인','debtor'],['대여인','creditor']]},
+     {t:'legal'}
+   ]},
+
+  {id:'nda', cat:'n3', kind:'doc',
+   name:'비밀유지(NDA) 서약서', desc:'기밀 유지 서약', kw:'NDA 비밀유지 서약서 기밀 보안 비밀 유지',
+   fields:[
+     F('title','제목','text','비밀유지 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('person','서약자','text','김하늘 (010-1111-1111)'),
+     F('project','대상 업무 · 프로젝트','text','신제품 개발 프로젝트'),
+     F('period','비밀 유지 기간','text','계약 종료 후 3년'),
+     F('scope','비밀 정보 범위','area',L('1. 제품 사양·설계도·소스코드','2. 고객 명단과 거래 조건','3. 영업 전략·가격 정책·재무 정보'),{rows:3}),
+     F('body','서약 내용','area',L('1. 서약자는 위 비밀 정보를 제3자에게 누설하거나 목적 외로 사용하지 않는다.','2. 서약자는 비밀 정보를 회사의 승인 없이 복제·반출하지 않는다.','3. 위반 시 발생하는 손해를 배상하고, 회사의 조치에 이의를 제기하지 않는다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'비밀 유지', right:'NON-DISCLOSURE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 위 업무를 수행하며 알게 된 아래 정보를 비밀로 유지할 것을 서약합니다.'},
+     {t:'kv', rows:[['회사명','company'],['서약자','person'],['대상 업무','project','유지 기간','period']]},
+     {t:'clause', h:'비밀 정보 범위', f:'scope'},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['서약자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'secjoin', cat:'n3', kind:'doc',
+   name:'입사 보안서약서', desc:'입사 시 보안 서약', kw:'입사 보안서약서 보안 서약 입사 기밀 정보보호',
+   fields:[
+     F('title','제목','text','입사 보안 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('person','성명','text','김하늘'),
+     F('dept','부서 · 직위','text','생산기술팀 · 사원'),
+     F('joined','입사일','text','2026년 12월 8일'),
+     F('body','서약 내용','area',L('1. 본인은 입사와 동시에 회사의 보안 규정을 준수한다.','2. 업무상 알게 된 기밀 정보를 재직 중은 물론 퇴사 후에도 외부에 누설하지 않는다.','3. 회사의 정보 시스템을 업무 목적 외로 사용하지 않는다.','4. 보안 위반 시 관계 법령과 회사 규정에 따른 책임을 감수한다.','5. 개인 정보보호 및 정보보안 교육을 성실히 이수한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'입사 보안', right:'SECURITY OATH'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['회사명','company'],['성 명','person','부서·직위','dept'],['입사일','joined','','']]},
+     {t:'lead', text:'본인은 위 회사에 입사함에 있어 아래 사항을 준수할 것을 서약합니다.'},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['서약자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'secout', cat:'n3', kind:'doc',
+   name:'퇴사 보안서약서', desc:'퇴사 시 자료 반납·비밀유지', kw:'퇴사 보안서약서 퇴사 자료 반납 비밀유지 보안',
+   fields:[
+     F('title','제목','text','퇴사 보안 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('person','성명','text','김하늘'),
+     F('dept','부서 · 직위','text','생산기술팀 · 사원'),
+     F('left','퇴사일','text','2026년 12월 31일'),
+     F('items','반납 물품','area',L('노트북 1대, 사원증, 출입카드, 업무 관련 문서 및 저장매체 일체'),{rows:3}),
+     F('body','서약 내용','area',L('1. 본인은 퇴사 시 회사의 모든 자료와 물품을 반납한다.','2. 퇴사 후에도 재직 중 알게 된 기밀 정보를 외부에 누설하지 않는다.','3. 회사의 자료를 개인 저장매체나 클라우드에 보관하지 않았음을 확인한다.','4. 위 사항을 위반할 경우 관계 법령에 따른 책임을 감수한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'퇴사 보안', right:'EXIT SECURITY'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['회사명','company'],['성 명','person','부서·직위','dept'],['퇴사일','left','','']]},
+     {t:'clause', h:'반납 물품', f:'items'},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['서약자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'moonlight', cat:'n3', kind:'doc',
+   name:'겸업금지 서약서', desc:'겸업·이중취업 금지', kw:'겸업금지 서약서 겸업 금지 이중취업 부업',
+   fields:[
+     F('title','제목','text','겸업 금지 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('person','성명','text','김하늘'),
+     F('dept','부서 · 직위','text','생산기술팀 · 사원'),
+     F('period','적용 기간','text','재직 기간 중'),
+     F('body','서약 내용','area',L('1. 본인은 회사의 사전 승인 없이 다른 회사에 취업하거나 겸업하지 않는다.','2. 회사의 업무와 경쟁 관계에 있는 사업을 직접 운영하거나 관여하지 않는다.','3. 겸업이 필요할 경우 사전에 회사에 서면으로 신청하고 승인을 받는다.','4. 위반 시 회사의 인사 조치에 따르며 손해가 발생하면 배상한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'겸업 금지', right:'NON-COMPETE'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['회사명','company'],['성 명','person','부서·직위','dept'],['적용 기간','period','','']]},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date'},
+     {t:'sign', items:[['서약자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'safety', cat:'n3', kind:'doc',
+   name:'안전수칙 준수 서약서', desc:'현장·작업 안전 서약', kw:'안전수칙 서약서 안전 서약 현장 작업 산업안전',
+   fields:[
+     F('title','제목','text','안전수칙 준수 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('site','현장 · 사업장','text','한결물산 물류센터 신축 현장'),
+     F('person','성명','text','김하늘 (010-1111-1111)'),
+     F('job','업무 내용','text','자재 운반 및 정리'),
+     F('body','서약 내용','area',L('1. 본인은 현장의 안전수칙과 작업 절차를 반드시 준수한다.','2. 안전모·안전화 등 보호구를 항상 착용한다.','3. 위험 요소를 발견하면 즉시 작업을 멈추고 관리자에게 알린다.','4. 음주 상태나 건강이 좋지 않을 때는 작업하지 않는다.','5. 안전 교육을 성실히 이수하고 지시에 따른다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'안전 준수', right:'SAFETY OATH'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['회사명','company'],['사업장','site'],['성 명','person','업무','job']]},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['서약자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'drive', cat:'n3', kind:'doc',
+   name:'운전·차량 운행 서약서', desc:'차량 운행 안전 서약', kw:'운전 서약서 차량 운행 안전운전 법인차 서약',
+   fields:[
+     F('title','제목','text','차량 운행 서약서'),
+     F('company','회사명','text','(주)한결테크'),
+     F('person','운전자','text','김하늘 (010-1111-1111)'),
+     F('vehicle','차량 정보','text','12가 3456 · 아반떼 (법인 소유)'),
+     F('period','운행 기간','text','2026년 12월 8일 ~ 2027년 12월 7일'),
+     F('body','서약 내용','area',L('1. 본인은 교통법규를 준수하고 안전 운전한다.','2. 음주·과속·휴대전화 사용 등 위험 운전을 하지 않는다.','3. 차량은 회사 업무 목적에만 사용하며, 무단 사용하지 않는다.','4. 사고 발생 시 즉시 회사에 보고하고 정해진 절차에 따른다.','5. 교통 위반 과태료·범칙금은 본인이 부담한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'차량 운행', right:'VEHICLE OATH'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['회사명','company'],['운전자','person'],['차량 정보','vehicle'],['운행 기간','period','','']]},
+     {t:'clause', h:'서약 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['운전자','person']]},
+     {t:'legal'}
+   ]}
+  );
+
+  /* ═══════════ ④ 계약서·합의서 (10) ═══════════ */
+  TPL.push(
+  {id:'labor', cat:'n4', kind:'doc',
+   name:'표준 근로계약서', desc:'정규직 근로계약', kw:'근로계약서 표준 정규직 근로 계약 채용',
+   fields:[
+     F('title','제목','text','표준 근로계약서'),
+     F('company','사업주 (회사명)','text','(주)한결테크'),
+     F('employer','사업주 대표','text','대표 홍길동'),
+     F('worker','근로자','text','김하늘 (010-1111-1111)'),
+     F('place','근무 장소','text','서울시 마포구 성미산로 12, 3층'),
+     F('job','업무 내용','text','매장 판매 및 고객 응대'),
+     F('period','계약 기간','text','2026년 12월 8일 ~ 2027년 12월 7일'),
+     F('hours','근무 시간','text','주 5일 · 1일 8시간 (09:00~18:00, 휴게 1시간)'),
+     F('wage','임금','text','월 2,400,000원 (주휴수당 포함)'),
+     F('payday','임금 지급일','text','매월 10일 · 근로자 명의 계좌이체'),
+     F('holiday','휴일 · 휴가','text','주휴일 매주 일요일 · 근로기준법에 따른 연차휴가'),
+     F('etc','기타 특약','area',L('1. 근로자는 사업주의 취업규칙과 관계 법령을 준수한다.','2. 계약 기간 중 어느 일방이 해지하려면 30일 전에 서면으로 통지한다.','3. 본 계약서에 정하지 않은 사항은 근로기준법 및 관계 법령에 따른다.','4. 본 계약서는 2부를 작성하여 사업주와 근로자가 각 1부씩 보관한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'근로 계약', right:'EMPLOYMENT AGREEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'사업주와 근로자는 다음과 같이 근로계약을 체결한다.'},
+     {t:'kv', rows:[['사업주','company'],['근로자','worker'],['근무 장소','place','업무 내용','job'],['계약 기간','period'],['근무 시간','hours'],['임금','wage','지급일','payday'],['휴일·휴가','holiday','','']]},
+     {t:'clause', h:'기타 특약', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['사업주','employer'],['근로자','worker']]},
+     {t:'legal'}
+   ]},
+
+  {id:'parttime', cat:'n4', kind:'doc',
+   name:'단시간(알바) 근로계약서', desc:'알바·단시간 근로', kw:'알바 근로계약서 단시간 아르바이트 시급 계약서',
+   fields:[
+     F('title','제목','text','단시간 근로계약서'),
+     F('company','사업주 (회사명)','text','한결상사 · 동네가게'),
+     F('employer','사업주 대표','text','대표 홍길동'),
+     F('worker','근로자','text','김하늘 (010-1111-1111)'),
+     F('place','근무 장소','text','서울시 마포구 성미산로 12, 1층 매장'),
+     F('job','업무 내용','text','매장 정리, 계산, 고객 응대'),
+     F('period','계약 기간','text','2026년 12월 8일 ~ 2027년 6월 7일 (6개월)'),
+     F('hours','근무 시간','text','주 3일 · 1일 5시간 (18:00~23:00) · 주 15시간'),
+     F('wage','임금','text','시급 12,000원 · 월 780,000원'),
+     F('payday','임금 지급일','text','매월 10일 · 근로자 명의 계좌이체'),
+     F('etc','기타 특약','area',L('1. 근로자는 근무 시간을 성실히 지킨다.','2. 사업주는 근로계약서를 서면으로 작성하여 근로자에게 교부한다.','3. 주 15시간 이상 근무로 주휴수당과 연차휴가가 적용된다.','4. 계약 갱신은 기간 만료 14일 전에 서로 협의한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'단시간 근로', right:'PART-TIME AGREEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'사업주와 근로자는 다음과 같이 단시간 근로계약을 체결한다.'},
+     {t:'kv', rows:[['사업주','company'],['근로자','worker'],['근무 장소','place','업무 내용','job'],['계약 기간','period'],['근무 시간','hours'],['임금','wage','지급일','payday']]},
+     {t:'clause', h:'기타 특약', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['사업주','employer'],['근로자','worker']]},
+     {t:'legal'}
+   ]},
+
+  {id:'freelance', cat:'n4', kind:'doc',
+   name:'프리랜서 용역계약서', desc:'외주·용역 계약', kw:'프리랜서 용역계약서 외주 도급 계약 프리랜서',
+   fields:[
+     F('title','제목','text','프리랜서 용역계약서'),
+     F('client','발주자 (갑)','text','(주)한결테크'),
+     F('worker','수급자 (을)','text','김하늘 (010-1111-1111)'),
+     F('job','용역 내용','text','브랜드 로고 및 홈페이지 디자인'),
+     F('period','용역 기간','text','2026년 12월 8일 ~ 2027년 1월 31일'),
+     F('amount','용역 대금','text','4,000,000원 (부가세 별도)'),
+     F('pay','대금 지급','text','중도금 1,500,000원 / 잔금 2,500,000원 (검수 후 14일 이내)'),
+     F('ip','지식재산권','text','완성된 결과물의 저작권은 대금 완납 후 발주자에게 귀속된다.'),
+     F('etc','기타 약정','area',L('1. 수급자는 업무를 성실히 수행하고, 기한 내 결과물을 제출한다.','2. 발주자는 중간 검토 의견을 서면으로 전달하고, 수급자는 합리적인 범위에서 반영한다.','3. 수급자는 업무 중 알게 된 기밀을 제3자에게 누설하지 않는다.','4. 수급자는 독립된 사업자로서 4대보험 및 세무 처리를 스스로 부담한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'용역 계약', right:'SERVICE AGREEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'발주자(이하 "갑")와 수급자(이하 "을")는 아래와 같이 용역계약을 체결한다.'},
+     {t:'kv', rows:[['갑','client'],['을','worker'],['용역 내용','job'],['용역 기간','period'],['용역 대금','amount'],['대금 지급','pay'],['지식재산권','ip']]},
+     {t:'clause', h:'기타 약정', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발주자','client'],['수급자','worker']]},
+     {t:'legal'}
+   ]},
+
+  {id:'partner', cat:'n4', kind:'doc',
+   name:'업무제휴 계약서', desc:'제휴·협업 계약', kw:'업무제휴 계약서 제휴 협업 MOU 협약',
+   fields:[
+     F('title','제목','text','업무제휴 계약서'),
+     F('partyA','갑 (회사명)','text','(주)한결테크'),
+     F('partyB','을 (회사명)','text','한결물산'),
+     F('content','제휴 내용','text','제품 공동 판매 및 마케팅 협력'),
+     F('share','수익 배분','text','공동 판매 수익의 50:50 배분'),
+     F('period','제휴 기간','text','2027년 1월 1일 ~ 2027년 12월 31일 (1년, 자동 갱신)'),
+     F('etc','세부 약정','area',L('1. 갑과 을은 상호 협력하여 제품을 공동 판매하고 마케팅을 진행한다.','2. 수익과 비용은 월 단위로 정산하며, 다음 달 10일까지 지급한다.','3. 상대방의 승인 없이 제3자에게 권리를 양도하거나 재위임할 수 없다.','4. 계약을 중도 해지하려면 60일 전에 서면으로 통지한다.','5. 상대방의 영업 비밀을 제3자에게 누설하지 않는다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'업무 제휴', right:'PARTNERSHIP'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'갑과 을은 상호 협력하여 아래와 같이 업무제휴 계약을 체결한다.'},
+     {t:'kv', rows:[['갑','partyA'],['을','partyB'],['제휴 내용','content'],['수익 배분','share'],['제휴 기간','period']]},
+     {t:'clause', h:'세부 약정', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['갑','partyA'],['을','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'joint', cat:'n4', kind:'doc',
+   name:'동업계약서', desc:'공동사업 동업 계약', kw:'동업계약서 동업 공동사업 출자 손익배분',
+   fields:[
+     F('title','제목','text','동업계약서'),
+     F('partyA','동업자 갑','text','홍길동 (010-0000-0000)'),
+     F('partyB','동업자 을','text','김하늘 (010-1111-1111)'),
+     F('biz','사업 내용','text','한결분식 매장 운영 (서울시 마포구 성미산로 12, 1층)'),
+     F('capital','출자금','text','갑 30,000,000원 · 을 20,000,000원 (총 50,000,000원)'),
+     F('share','손익 배분','text','출자 비율에 따라 갑 60% · 을 40%'),
+     F('role','업무 분담','text','갑: 매장 운영 총괄 / 을: 주방 및 재료 관리'),
+     F('period','동업 기간','text','2027년 1월 1일 ~ 2029년 12월 31일'),
+     F('etc','세부 약정','area',L('1. 동업자는 출자 비율에 따라 손익을 배분한다.','2. 중요한 계약과 지출은 두 동업자의 합의로 결정한다.','3. 동업자는 상대방의 동의 없이 지분을 제3자에게 양도할 수 없다.','4. 탈퇴 시 지분은 상대방이 우선 매수하며, 가액은 협의로 정한다.','5. 장부와 회계 자료는 언제든 열람할 수 있도록 보관한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'동업 계약', right:'PARTNERSHIP AGREEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'갑과 을은 아래와 같이 공동사업을 위한 동업계약을 체결한다.'},
+     {t:'kv', rows:[['동업자 갑','partyA'],['동업자 을','partyB'],['사업 내용','biz'],['출자금','capital'],['손익 배분','share'],['업무 분담','role'],['동업 기간','period']]},
+     {t:'clause', h:'세부 약정', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['동업자 갑','partyA'],['동업자 을','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'goods', cat:'n4', kind:'doc',
+   name:'물품 매매계약서', desc:'물품 사고팔기 계약', kw:'물품 매매계약서 매매 계약 매도 매수 납품',
+   fields:[
+     F('title','제목','text','물품 매매계약서'),
+     F('seller','매도인','text','(주)한결테크'),
+     F('buyer','매수인','text','한결물산'),
+     F('item','물품 내용','text','A4 복사용지 80g 500박스, 네임펜 1,000세트'),
+     F('amount','매매 대금','text','23,500,000원 (부가세 포함)'),
+     F('delivery','인도 방법','text','2026년 12월 20일까지 매수인 지정 창고로 납품'),
+     F('payment','대금 지급','text','납품 확인 후 30일 이내 계좌이체'),
+     F('etc','세부 약정','area',L('1. 매도인은 계약 물품을 기한 내 인도한다.','2. 물품의 소유권은 대금 완납 시 매수인에게 이전된다.','3. 인도 전 하자에 대해서는 매도인이 책임지고, 인도 후 발견된 하자는 7일 내 통지 시 교환한다.','4. 천재지변 등 불가항력으로 이행이 어려운 경우 상호 협의하여 기한을 조정한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'물품 매매', right:'SALES CONTRACT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'매도인과 매수인은 아래 물품의 매매에 관하여 다음과 같이 계약한다.'},
+     {t:'kv', rows:[['매도인','seller'],['매수인','buyer'],['물품 내용','item'],['매매 대금','amount'],['인도 방법','delivery'],['대금 지급','payment']]},
+     {t:'clause', h:'세부 약정', f:'etc'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['매도인','seller'],['매수인','buyer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'traffic', cat:'n4', kind:'doc',
+   name:'교통사고 합의서', desc:'접촉사고 보상 합의', kw:'교통사고 합의서 접촉사고 보상 합의 원만',
+   fields:[
+     F('title','제목','text','교통사고 합의서'),
+     F('partyA','갑 (피해자)','text','홍길동 (010-0000-0000)'),
+     F('partyB','을 (가해자)','text','김하늘 (010-1111-1111)'),
+     F('case','사고 개요','text','2026년 11월 21일 14:30경 ○○사거리에서 발생한 경미한 접촉 사고'),
+     F('amount','합의 금액','text','1,500,000원'),
+     F('payDate','지급 기한','text','2026년 12월 14일'),
+     F('items','합의 내용','area',L('1. 을은 갑에게 위 사고에 대한 치료비 및 차량 수리비 명목으로 금 1,500,000원을 2026년 12월 14일까지 지급한다.','2. 갑은 위 금액을 수령한 후 민·형사상 이의를 제기하지 않는다.','3. 쌍방은 본 합의로 위 사고에 관한 모든 분쟁을 종결한다.','4. 본 합의서는 2부를 작성하여 각 1부씩 보관한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'교통사고 합의', right:'SETTLEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'갑과 을은 아래 사고에 관하여 다음과 같이 합의하고, 이를 증명하기 위하여 본 합의서를 작성한다.'},
+     {t:'kv', rows:[['갑','partyA'],['을','partyB'],['사고 개요','case'],['지급 기한','payDate','','']]},
+     {t:'amount', label:'합의 금액', f:'amount'},
+     {t:'clause', h:'합의 내용', f:'items'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['갑','partyA'],['을','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'dispute', cat:'n4', kind:'doc',
+   name:'일반 분쟁 합의서', desc:'분쟁 원만 해결', kw:'합의서 분쟁 합의 원만 해결 갈등 종결',
+   fields:[
+     F('title','제목','text','합의서'),
+     F('partyA','갑','text','홍길동 (010-0000-0000)'),
+     F('partyB','을','text','김하늘 (010-1111-1111)'),
+     F('case','분쟁 개요','text','2026년 10월 공사 대금 정산과 관련하여 발생한 분쟁'),
+     F('items','합의 내용','area',L('1. 갑과 을은 위 분쟁에 대해 상호 이해하고 다음과 같이 합의한다.','2. 을은 갑에게 미지급 대금 2,000,000원을 2026년 12월 20일까지 지급한다.','3. 갑은 위 금액을 수령한 후 추가 청구를 하지 않는다.','4. 쌍방은 본 합의로 위 분쟁에 관한 모든 이의를 종결하고, 향후 민·형사상 문제를 제기하지 않는다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'분쟁 합의', right:'SETTLEMENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'갑과 을은 아래 분쟁에 관하여 다음과 같이 합의하고, 본 합의서 2부를 작성하여 각 1부씩 보관한다.'},
+     {t:'kv', rows:[['갑','partyA'],['을','partyB'],['분쟁 개요','case']]},
+     {t:'clause', h:'합의 내용', f:'items'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['갑','partyA'],['을','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'premium', cat:'n4', kind:'doc',
+   name:'권리금·매장 양도양수 계약서', desc:'가게 인수·권리금', kw:'권리금 매장 양도양수 계약서 가게 인수 점포',
+   fields:[
+     F('title','제목','text','매장 양도·양수 계약서'),
+     F('seller','양도인','text','홍길동 (010-0000-0000)'),
+     F('buyer','양수인','text','김하늘 (010-1111-1111)'),
+     F('shop','매장명 · 주소','text','한결분식 · 서울시 마포구 성미산로 12, 1층'),
+     F('premium','권리금','text','30,000,000원'),
+     F('amountKr','금액 (한글)','text','금 삼천만 원정'),
+     F('facility','시설 · 집기','text','주방 기기 일체, 테이블 8개, 간판'),
+     F('deposit','보증금 · 월세 승계','text','보증금 20,000,000원 · 월세 1,500,000원 (임대인 승낙 완료)'),
+     F('handover','인도일','text','2027년 1월 5일'),
+     F('note','특약 사항','area',L('1. 양도인은 양수인에게 영업에 필요한 시설·집기와 거래처 정보를 인도한다.','2. 양도일 이전에 발생한 채무와 세금은 양도인이 부담한다.','3. 양수인은 잔금 지급과 동시에 임대차 계약을 승계한다.','4. 양도인은 같은 장소에서 동종 영업을 3년간 하지 않는다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'영업 양도', right:'BUSINESS TRANSFER'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'양도인과 양수인은 아래 매장의 영업과 시설을 양도·양수하고, 다음과 같이 계약한다.'},
+     {t:'amount', label:'권리금', f:'premium', kor:'amountKr'},
+     {t:'kv', rows:[['양도인','seller'],['양수인','buyer'],['매장','shop'],['시설·집기','facility'],['승계 조건','deposit'],['인도일','handover','','']]},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['양도인','seller'],['양수인','buyer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'damage', cat:'n4', kind:'doc',
+   name:'손해배상 합의서', desc:'손해 배상 합의', kw:'손해배상 합의서 배상 합의 손해 보상',
+   fields:[
+     F('title','제목','text','손해배상 합의서'),
+     F('offender','갑 (가해자)','text','홍길동 (010-0000-0000)'),
+     F('victim','을 (피해자)','text','김하늘 (010-1111-1111)'),
+     F('damage','손해 내용','text','2026년 11월 5일 작업 중 설비 파손 및 납기 지연으로 발생한 손해'),
+     F('amount','배상 금액','text','2,800,000원'),
+     F('method','지급 방법','text','2026년 12월 20일까지 계좌이체'),
+     F('items','합의 내용','area',L('1. 갑은 위 손해에 대하여 을에게 금 2,800,000원을 배상한다.','2. 을은 위 금액을 수령한 후 이 사건에 대한 추가 청구를 하지 않는다.','3. 쌍방은 본 합의로 위 사건에 관한 모든 분쟁을 종결한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'손해 배상', right:'INDEMNITY'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'갑과 을은 아래 손해에 관하여 다음과 같이 합의한다.'},
+     {t:'kv', rows:[['갑','offender'],['을','victim'],['손해 내용','damage'],['지급 방법','method']]},
+     {t:'amount', label:'배상 금액', f:'amount'},
+     {t:'clause', h:'합의 내용', f:'items'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['갑','offender'],['을','victim']]},
+     {t:'legal'}
+   ]}
+  );
+  /* ═══════════ ⑤ 부동산·임대차 (10) ═══════════ */
+  TPL.push(
+  {id:'leaseterm', cat:'n5', kind:'doc',
+   name:'임대차 계약 해지 통보서', desc:'계약 해지·퇴거 요청', kw:'임대차 해지 퇴거 통보서 계약 종료 월세 보증금',
+   fields:[
+     F('title','제목','text','임대차 계약 해지 통보서'),
+     F('sender','발신인 (임대인)','text','홍길동 (010-0000-0000)'),
+     F('receiver','수신인 (임차인)','text','김하늘'),
+     F('addr','목적물 주소','text','서울시 마포구 성미산로 12, 301호'),
+     F('contract','계약 내용','text','보증금 10,000,000원 · 월세 700,000원 · 2025. 3. 1. ~ 2027. 2. 28.'),
+     F('leave','퇴거 예정일','text','2027년 1월 31일'),
+     F('reason','해지 사유','area',L('1. 귀하는 위 목적물에 관하여 임대차 계약을 체결하고 거주하고 있습니다.','2. 그러나 귀하는 2기 이상의 월세를 연체하였고, 원상복구 요청에도 응하지 않고 있습니다.','3. 이에 본인은 위 임대차 계약을 해지하며, 귀하께 아래 기일까지 목적물을 인도할 것을 통보합니다.'),{rows:5}),
+     F('date','통보일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'임대차', right:'TERMINATION NOTICE'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['수 신','receiver'],['발 신','sender'],['목적물','addr'],['계약 내용','contract']]},
+     {t:'clause', h:'해지 사유', f:'reason'},
+     {t:'lead', text:'따라서 귀하는 위 기일까지 목적물을 인도하고, 보증금 정산에 협조해 주시기 바랍니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발신인','sender']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'rentreceipt', cat:'n5', kind:'doc',
+   name:'월세·보증금 영수증', desc:'임대료 받은 증빙', kw:'월세 영수증 보증금 임대료 영수 임대인',
+   fields:[
+     F('title','제목','text','임대료 영수증'),
+     F('landlord','임대인','text','홍길동 (010-0000-0000)'),
+     F('tenant','임차인','text','김하늘'),
+     F('property','목적물','text','서울시 마포구 성미산로 12, 301호'),
+     F('period','해당 기간','text','2026년 12월분'),
+     F('amount','금액','text','700,000원'),
+     F('amountKr','금액 (한글)','text','금 칠십만 원정'),
+     F('method','납부 방법','text','계좌이체 (신한 110-000-000000)'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'임대료', right:'RENT RECEIPT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['임대인','landlord'],['임차인','tenant'],['목적물','property'],['해당 기간','period','납부 방법','method']]},
+     {t:'amount', label:'영수 금액', f:'amount', kor:'amountKr'},
+     {t:'lead', text:'위 금액을 위 기간의 임대료로 정히 영수하였습니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['임대인','landlord']]},
+     {t:'legal'}
+   ]},
+
+  {id:'restore', cat:'n5', kind:'doc',
+   name:'원상복구 확인서', desc:'퇴거 시 원상복구 확인', kw:'원상복구 확인서 퇴거 임대 보증금 반환 점검',
+   fields:[
+     F('title','제목','text','원상복구 확인서'),
+     F('landlord','임대인','text','홍길동 (010-0000-0000)'),
+     F('tenant','임차인','text','김하늘'),
+     F('property','목적물','text','서울시 마포구 성미산로 12, 301호'),
+     F('checkDate','점검일','text','2026년 12월 28일'),
+     F('items','점검 항목','area',L('1. 도배·장판 상태: 이상 없음','2. 주방 기기 및 수전: 정상 작동','3. 욕실 타일·배수: 이상 없음','4. 붙박이장·문짝: 파손 없음','5. 벽면 못자국 및 곰팡이: 없음'),{rows:5}),
+     F('note','특이 사항','area',L('위 목적물은 임차인의 원상복구가 완료되었음을 확인하며, 보증금 반환에 이의가 없습니다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 28일')
+   ],
+   blocks:[
+     {t:'head', text:'원상복구', right:'RESTORATION'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['임대인','landlord'],['임차인','tenant'],['목적물','property'],['점검일','checkDate','','']]},
+     {t:'clause', h:'점검 항목', f:'items'},
+     {t:'clause', h:'특이 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['임대인','landlord'],['임차인','tenant']]},
+     {t:'legal'}
+   ]},
+
+  {id:'moveout', cat:'n5', kind:'doc',
+   name:'임차인 퇴거 확인서', desc:'퇴거·보증금 정산 확인', kw:'퇴거 확인서 임차인 보증금 정산 이사',
+   fields:[
+     F('title','제목','text','임차인 퇴거 확인서'),
+     F('landlord','임대인','text','홍길동 (010-0000-0000)'),
+     F('tenant','임차인','text','김하늘'),
+     F('property','목적물','text','서울시 마포구 성미산로 12, 301호'),
+     F('leave','퇴거일','text','2026년 12월 31일'),
+     F('deposit','보증금 정산','text','보증금 10,000,000원 중 300,000원 공제 후 9,700,000원 반환'),
+     F('note','확인 사항','area',L('1. 임차인은 위 목적물을 인도하고 열쇠와 출입카드를 반납하였다.','2. 임대인은 보증금을 위와 같이 정산하여 반환하였다.','3. 쌍방은 위 임대차와 관련한 모든 정산이 완료되었음을 확인한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 31일')
+   ],
+   blocks:[
+     {t:'head', text:'퇴거 확인', right:'MOVE-OUT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['임대인','landlord'],['임차인','tenant'],['목적물','property'],['퇴거일','leave','',''],['보증금 정산','deposit']]},
+     {t:'clause', h:'확인 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['임대인','landlord'],['임차인','tenant']]},
+     {t:'legal'}
+   ]},
+
+  {id:'sublease', cat:'n5', kind:'doc',
+   name:'전대차 동의서', desc:'전대(재임대) 동의', kw:'전대차 동의서 재임대 전대 임대인 동의',
+   fields:[
+     F('title','제목','text','전대차 동의서'),
+     F('landlord','임대인','text','홍길동 (010-0000-0000)'),
+     F('tenant','임차인','text','김하늘'),
+     F('subtenant','전차인','text','이서준 (010-2222-2222)'),
+     F('property','목적물','text','서울시 마포구 성미산로 12, 301호'),
+     F('period','전대 기간','text','2027년 1월 1일 ~ 2027년 12월 31일'),
+     F('terms','전대 조건','text','보증금 5,000,000원 · 월세 500,000원'),
+     F('note','동의 조건','area',L('1. 임대인은 임차인이 위 목적물을 전차인에게 전대하는 것을 동의한다.','2. 전대 기간이 끝나면 전차인은 목적물을 임차인에게 인도한다.','3. 원래 임대차 계약상 임차인의 의무는 전대 후에도 임차인이 부담한다.','4. 전대와 관련한 분쟁은 임차인과 전차인 사이에서 해결한다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'전대차', right:'SUBLET CONSENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'임대인은 아래와 같이 임차인의 전대차에 동의합니다.'},
+     {t:'kv', rows:[['임대인','landlord'],['임차인','tenant'],['전차인','subtenant'],['목적물','property'],['전대 기간','period'],['전대 조건','terms']]},
+     {t:'clause', h:'동의 조건', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['임대인','landlord'],['임차인','tenant']]},
+     {t:'legal'}
+   ]},
+
+  {id:'brokerage', cat:'n5', kind:'doc',
+   name:'부동산 중개 확인서', desc:'중개 사실·보수 확인', kw:'부동산 중개 확인서 중개사 중개보수 거래 확인',
+   fields:[
+     F('title','제목','text','부동산 중개 확인서'),
+     F('agency','중개업소','text','한결공인중개사사무소'),
+     F('broker','중개사','text','홍길동 (등록번호 00000)'),
+     F('client','의뢰인','text','김하늘'),
+     F('property','중개 대상','text','서울시 마포구 성미산로 12, 301호 (전용 59㎡)'),
+     F('deal','거래 종류','text','전세 (임대차)'),
+     F('amount','거래 금액','text','보증금 200,000,000원'),
+     F('fee','중개 보수','text','1,200,000원 (부가세 포함)'),
+     F('date','확인일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', f:'agency', right:'BROKERAGE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래와 같이 중개가 이루어졌음을 확인합니다.'},
+     {t:'kv', rows:[['중개업소','agency'],['중개사','broker'],['의뢰인','client'],['중개 대상','property'],['거래 종류','deal','거래 금액','amount'],['중개 보수','fee','확인일','date']]},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['중개사','broker']]},
+     {t:'legal'}
+   ]},
+
+  {id:'noise', cat:'n5', kind:'notice', layout:'c', size:'a4', tag:'NOTICE', icon:'noise',
+   name:'층간소음 배려 안내문', desc:'이웃 소음 배려', kw:'층간소음 이웃 배려 소음 아파트 안내문',
+   fields:[
+     F('title','제목','text','층간소음 배려 안내'),
+     F('org','기관 / 매장명','text','한결아파트 관리사무소'),
+     F('date','날짜','text','2026년 12월 7일'),
+     F('body','본문 안내','area',L('이웃 간 소음으로 불편을 겪는 세대가 늘고 있습니다.','늦은 저녁과 이른 아침에는 발걸음 소리와 가구 소리,','TV·음악 소리를 조금만 낮춰 주시면 큰 도움이 됩니다.','층간소음은 서로 조금씩 양보할 때 가장 빨리 줄어듭니다.','협조해 주셔서 감사합니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','관리사무소 02-0000-0000')
+   ]},
+
+  {id:'construction', cat:'n5', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'tool',
+   name:'공사·인테리어 사전 안내문', desc:'공사 소음·일정 예고', kw:'공사 안내 인테리어 소음 사전 안내 리모델링',
+   fields:[
+     F('title','제목','text','공사 사전 안내'),
+     F('org','기관 / 매장명','text','한결아파트 101동 1001호'),
+     F('date','공사 기간','text','2026년 12월 15일(월) ~ 12월 27일(토)'),
+     F('body','본문 안내','area',L('아래와 같이 실내 인테리어 공사를 진행합니다.','공사 기간: 2026년 12월 15일 ~ 12월 27일 (평일 09:00~18:00)','소음이 큰 작업은 10:00~17:00 사이에 진행합니다.','엘리베이터 사용과 주차에 불편이 있을 수 있습니다.','양해해 주시면 감사하겠습니다.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','세대주 010-0000-0000 · 관리사무소 02-0000-0000')
+   ]},
+
+  {id:'maintfee', cat:'n5', kind:'doc',
+   name:'관리비 정산 내역서', desc:'관리비 항목별 정산', kw:'관리비 정산 내역서 아파트 관리비 부과 내역',
+   fields:[
+     F('org','관리사무소','text','한결아파트 관리사무소'),
+     F('unit','세대','text','101동 1001호'),
+     F('period','정산 기간','text','2026년 11월분'),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('items','부과 내역','rows',[
+       ['일반관리비','85,000',''],
+       ['청소비','32,000',''],
+       ['경비비','48,000',''],
+       ['수도료','26,500',''],
+       ['난방비','64,000','']
+     ],{cols:[{label:'항목',w:'40%'},{label:'금액 (원)',w:'30%'},{label:'비고',w:'30%'}]}),
+     F('note','비고','area',L('납부 기한: 2026년 12월 25일까지','납부 계좌: 신한 110-000-000000 (예금주 한결아파트)'),{rows:3})
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'MAINTENANCE FEE'},
+     {t:'title', text:'관리비 정산 내역서'},
+     {t:'kv', rows:[['세대','unit'],['정산 기간','period','작성일','date']]},
+     {t:'table', f:'items', cols:[{l:'항목',w:'40%'},{l:'금액 (원)',w:'30%',align:'r'},{l:'비고',w:'30%'}], total:{label:'합계'}},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['관리사무소','org']]}
+   ]},
+
+  {id:'parkreg', cat:'n5', kind:'formdoc', cls:'form',
+   name:'주차 등록 신청서', desc:'입주민·방문 차량 등록', kw:'주차 등록 신청서 차량 등록 입주민 주차증',
+   orgKey:'org',
+   rowsList:[['동 · 호수','unit'],['성명','name'],['연락처','phone'],['차량 번호','carNo'],['차종 · 색상','carType'],['희망 주차 구역','zone']],
+   notes:[['신청 사유 · 비고','note']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','주차 등록 신청서'),
+     F('org','관리사무소','text','한결아파트 관리사무소'),
+     F('unit','동 · 호수','text','101동 1001호'),
+     F('name','성명','text','홍길동'),
+     F('phone','연락처','text','010-0000-0000'),
+     F('carNo','차량 번호','text','12가 3456'),
+     F('carType','차종 · 색상','text','아반떼 · 흰색'),
+     F('zone','희망 주차 구역','text','지하 2층 B-12'),
+     F('note','신청 사유 · 비고','area',L('신규 입주에 따라 주차 등록을 신청합니다.'),{rows:3}),
+     F('date','신청일','text','2026년 12월 7일'),
+     F('foot','담당자','text','관리사무소 02-0000-0000')
+   ]},
+
+  /* ═══════════ ⑥ 직장·인사·총무 (10) ═══════════ */
+  {id:'resign', cat:'n6', kind:'formdoc', cls:'form',
+   name:'사직서', desc:'퇴사 의사 표시', kw:'사직서 퇴사 그만둠 의원 사표',
+   orgKey:'org',
+   rowsList:[['소속','org'],['성명','name'],['직위','position'],['입사일','joined'],['사직 예정일','leave']],
+   notes:[['사직 사유','reason']],
+   signLabel:'제출인', signKey:'name',
+   fields:[
+     F('title','제목','text','사직서'),
+     F('org','소속','text','한결물산 물류팀'),
+     F('name','성명','text','홍길동'),
+     F('position','직위','text','주임'),
+     F('joined','입사일','text','2023년 3월 2일'),
+     F('leave','사직 예정일','text','2026년 12월 31일'),
+     F('reason','사직 사유','area',L('개인 사정'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'employ', cat:'n6', kind:'doc',
+   name:'재직증명서', desc:'재직 사실 증명', kw:'재직증명서 재직 확인 회사 다님 증명 발급',
+   fields:[
+     F('title','제목','text','재직 증명서'),
+     F('org','회사명','text','(주)한결테크'),
+     F('name','성명','text','홍길동'),
+     F('birth','생년월일','text','1985년 4월 12일'),
+     F('dept','부서','text','생산기술팀'),
+     F('position','직위','text','대리'),
+     F('joined','입사일','text','2021년 5월 3일'),
+     F('period','재직 기간','text','2021년 5월 3일 ~ 현재 (4년 7개월)'),
+     F('purpose','용도','text','관공서 제출용'),
+     F('date','발행일','text','2026년 12월 7일'),
+     F('issuer','발행인','text','대표 홍길동'),
+     F('foot','연락처','text','문의 02-0000-0000')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'CERTIFICATE'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['성 명','name'],['생년월일','birth'],['부 서','dept','직 위','position'],['입사일','joined'],['재직 기간','period'],['용 도','purpose']]},
+     {t:'lead', text:'위 사람은 위와 같이 본 회사에 재직하고 있음을 증명합니다.'},
+     {t:'cert', date:'date', org:'org', issuer:'issuer'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'career', cat:'n6', kind:'doc',
+   name:'경력증명서', desc:'경력·담당업무 증명', kw:'경력증명서 경력 확인 담당업무 이력 증명',
+   fields:[
+     F('title','제목','text','경력 증명서'),
+     F('org','회사명','text','(주)한결테크'),
+     F('name','성명','text','홍길동'),
+     F('birth','생년월일','text','1985년 4월 12일'),
+     F('joined','입사일','text','2021년 5월 3일'),
+     F('left','퇴사일','text','2026년 12월 31일'),
+     F('dept','부서','text','생산기술팀'),
+     F('position','직위','text','대리'),
+     F('duties','담당 업무','area',L('1. 생산 설비 유지보수 및 고장 대응','2. 설비 개선 프로젝트 수행 (2023~2025)','3. 신규 장비 도입 검토 및 설치 지원'),{rows:4}),
+     F('purpose','용도','text','이직 제출용'),
+     F('date','발행일','text','2026년 12월 7일'),
+     F('issuer','발행인','text','대표 홍길동'),
+     F('foot','연락처','text','문의 02-0000-0000')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'CAREER CERTIFICATE'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['성 명','name'],['생년월일','birth'],['부 서','dept','직 위','position'],['입사일','joined','퇴사일','left'],['용 도','purpose','','']]},
+     {t:'lead', text:'위 사람의 경력 사항을 아래와 같이 증명합니다.'},
+     {t:'clause', h:'담당 업무', f:'duties'},
+     {t:'cert', date:'date', org:'org', issuer:'issuer'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'leave', cat:'n6', kind:'formdoc', cls:'form',
+   name:'연차·휴가 신청서', desc:'연차·휴가 신청', kw:'연차 휴가 신청서 반차 휴무 신청',
+   rowsList:[['소속','org'],['성명','name'],['휴가 종류','kind'],['휴가 기간','period'],['일수','days']],
+   notes:[['사유','reason']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','연차 휴가 신청서'),
+     F('org','소속','text','한결물산 물류팀'),
+     F('name','성명','text','홍길동'),
+     F('kind','휴가 종류','text','연차휴가'),
+     F('period','휴가 기간','text','2026년 12월 15일(월) ~ 12월 16일(화)'),
+     F('days','일수','text','2일'),
+     F('reason','사유','area',L('개인 사정'),{rows:3}),
+     F('date','신청일','text','2026년 12월 7일'),
+     F('foot','비상 연락처','text','비상 연락처 010-0000-0000')
+   ]},
+
+  {id:'sick', cat:'n6', kind:'formdoc', cls:'form',
+   name:'병가 신청서', desc:'질병·병원 진료 휴가', kw:'병가 신청서 질병 휴가 진단서 병원 입원',
+   rowsList:[['소속','org'],['성명','name'],['진단명','disease'],['병가 기간','period'],['진단서 제출','doc']],
+   notes:[['상세 사유','reason']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','병가 신청서'),
+     F('org','소속','text','한결물산 물류팀'),
+     F('name','성명','text','홍길동'),
+     F('disease','진단명','text','급성 위염'),
+     F('period','병가 기간','text','2026년 12월 8일(화) ~ 12월 10일(목), 3일'),
+     F('doc','진단서 제출','text','제출 (2026년 12월 8일)'),
+     F('reason','상세 사유','area',L('복통과 발열로 병원 진료를 받았으며, 3일간 안정이 필요하다는 진단을 받았습니다.'),{rows:3}),
+     F('date','신청일','text','2026년 12월 8일'),
+     F('foot','비상 연락처','text','비상 연락처 010-0000-0000')
+   ]},
+
+  {id:'trip', cat:'n6', kind:'formdoc', cls:'form',
+   name:'출장 신청서', desc:'출장 계획·경비 신청', kw:'출장 신청서 출장비 여비 계획 출장 승인',
+   rowsList:[['소속','org'],['성명','name'],['출장지','dest'],['출장 기간','period']],
+   notes:[['출장 목적','purpose'],['주요 일정','plan']],
+   extra:[['예상 경비','cost']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','출장 신청서'),
+     F('org','소속','text','한결물산 영업팀'),
+     F('name','성명','text','홍길동'),
+     F('dest','출장지','text','부산 · 협력사 2곳'),
+     F('period','출장 기간','text','2026년 12월 15일(화) ~ 12월 16일(수), 1박 2일'),
+     F('purpose','출장 목적','area',L('신규 거래처 계약 조건 협의 및 기존 거래처 현장 점검'),{rows:3}),
+     F('plan','주요 일정','area',L('12/15 10:00 협력사 A 방문 · 계약 조건 협의','12/15 15:00 협력사 B 현장 점검','12/16 11:00 결과 정리 및 복귀'),{rows:3}),
+     F('cost','예상 경비','text','교통비 180,000원 · 숙박비 90,000원 · 식비 60,000원 (합계 330,000원)'),
+     F('date','신청일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'tripreport', cat:'n6', kind:'formdoc', cls:'form',
+   name:'출장 결과보고서', desc:'출장 다녀온 결과 보고', kw:'출장 결과보고서 보고서 출장 결과 경비 정산',
+   rowsList:[['소속','org'],['성명','name'],['출장지','dest'],['출장 기간','period']],
+   notes:[['출장 결과','result'],['향후 계획','plan']],
+   extra:[['사용 경비','cost']],
+   signLabel:'보고자', signKey:'name',
+   fields:[
+     F('title','제목','text','출장 결과보고서'),
+     F('org','소속','text','한결물산 영업팀'),
+     F('name','성명','text','홍길동'),
+     F('dest','출장지','text','부산 · 협력사 2곳'),
+     F('period','출장 기간','text','2026년 12월 15일(화) ~ 12월 16일(수), 1박 2일'),
+     F('result','출장 결과','area',L('1. 협력사 A와 납품 단가 3% 인하 및 월 2회 정기 납품 조건에 합의했습니다.','2. 협력사 B의 현장 설비 상태를 점검하였고, 2월 중 보수 일정을 확정했습니다.','3. 두 곳 모두 추가 발주 의향을 확인했습니다.'),{rows:5}),
+     F('plan','향후 계획','area',L('1. 12월 20일까지 협력사 A와 계약서를 교환합니다.','2. 협력사 B 보수 일정을 1월 첫 주에 재확인합니다.'),{rows:3}),
+     F('cost','사용 경비','text','교통비 172,000원 · 숙박비 90,000원 · 식비 54,000원 (합계 316,000원)'),
+     F('date','작성일','text','2026년 12월 17일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'incident', cat:'n6', kind:'formdoc', cls:'form',
+   name:'경위서', desc:'사고·문제 경위 보고', kw:'경위서 시말서 사고 보고서 문제 상황 설명',
+   rowsList:[['소속','org'],['성명','name'],['직위','position'],['발생 일시','when'],['발생 장소','where']],
+   notes:[['발생 내용','what'],['재발 방지 대책','fix']],
+   signLabel:'작성자', signKey:'name',
+   fields:[
+     F('title','제목','text','경위서'),
+     F('org','소속','text','한결물산 물류팀'),
+     F('name','성명','text','홍길동'),
+     F('position','직위','text','사원'),
+     F('when','발생 일시','text','2026년 12월 5일(토) 14:20경'),
+     F('where','발생 장소','text','2층 창고 입구'),
+     F('what','발생 내용','area',L('입고 예정 물품을 지게차로 옮기던 중, 후진하는 차량의 적재물이 창고 출입문을 충격하여 문틀 일부가 파손되었습니다.','인명 피해는 없었으며, 즉시 현장을 정리하고 안전 관리자에게 보고했습니다.'),{rows:4}),
+     F('fix','재발 방지 대책','area',L('1. 후진 작업 시 유도자를 반드시 배치한다.','2. 창고 입구에 후방 확인 표지와 거울을 설치한다.','3. 작업 전 안전 교육을 월 1회 실시한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'handover', cat:'n6', kind:'doc',
+   name:'업무 인수인계서', desc:'업무·물품 인수인계', kw:'인수인계서 업무 인계 물품 인수 퇴사 이직',
+   fields:[
+     F('title','제목','text','업무 인수인계서'),
+     F('org','부서','text','한결물산 물류팀'),
+     F('from','인계자','text','홍길동'),
+     F('to','인수자','text','김하늘'),
+     F('when','인수인계일','text','2026년 12월 31일'),
+     F('items','인수인계 항목','rows',[
+       ['발주·납기 관리','진행 중 발주 2건, 1월 첫 주 납기 확인 필요','2건'],
+       ['창고 열쇠·법인카드','직접 전달 완료','2점'],
+       ['거래처 연락처','공유 드라이브 "물류/거래처" 폴더','파일 1식']
+     ],{cols:[{label:'항목',w:'30%'},{label:'내용',w:'48%'},{label:'수량·상태',w:'22%'}]}),
+     F('note','특이 사항 · 당부 사항','area',L('1. 진행 중인 발주 건 2건은 1월 첫 주에 납기 확인이 필요합니다.','2. 창고 열쇠와 법인카드는 인수자에게 직접 전달했습니다.','3. 거래처 연락처는 공유 드라이브 "물류/거래처" 폴더에 정리되어 있습니다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'업무 인계', right:'HANDOVER'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['부서','org','인수인계일','when'],['인계자','from','인수자','to']]},
+     {t:'table', f:'items', cols:[{l:'항목',w:'30%'},{l:'내용',w:'48%'},{l:'수량·상태',w:'22%',align:'c'}]},
+     {t:'clause', h:'특이 사항 · 당부 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['인계자','from'],['인수자','to']]}
+   ]},
+
+  {id:'form', cat:'n6', kind:'formdoc', cls:'form',
+   name:'비품·소모품 신청서', desc:'비품·소모품 요청', kw:'비품 소모품 신청서 구매 요청 물품 지급',
+   orgKey:'org',
+   rowsList:[['신청 부서','org'],['담당자','name'],['기준월','month']],
+   table:{f:'items', minRows:4, cols:[{l:'품명',w:'34%'},{l:'규격',w:'24%'},{l:'수량',w:'14%',align:'c'},{l:'비고',w:'28%'}]},
+   notes:[['요청 사항','body']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','비품·소모품 신청서'),
+     F('org','신청 부서','text','한결의원 원무팀'),
+     F('name','담당자','text','홍길동'),
+     F('month','기준월','text','2026년 12월분'),
+     F('items','품목','rows',[
+       ['A4 복사용지','80g / 500매','5박스',''],
+       ['네임펜','흑·청 12자루','2세트',''],
+       ['진료기록 봉투','A5','10묶음',''],
+       ['','','','']
+     ],{cols:[{label:'품명',w:'34%'},{label:'규격',w:'24%'},{label:'수량',w:'14%'},{label:'비고',w:'28%'}]}),
+     F('body','요청 사항','area',L('진료실 소모품과 사무 비품을 아래와 같이 신청합니다.','재고 확인 후 다음 주 화요일까지 지급 부탁드립니다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('foot','연락처 · 담당자','text','신청 부서 원무팀 · 담당 홍길동')
+   ]}
+  );
+  /* ═══════════ ⑦ 동의서·위임장 (10) ═══════════ */
+  TPL.push(
+  {id:'poa', cat:'n7', kind:'doc',
+   name:'일반 위임장', desc:'권한 위임', kw:'위임장 위임 대리 권한 수임인 위임인 대리인',
+   fields:[
+     F('title','제목','text','위임장'),
+     F('delegator','위임인','text','홍길동'),
+     F('dAddr','위임인 주소','text','서울시 마포구 성미산로 12, 3층'),
+     F('dBirth','위임인 생년월일','text','1980년 3월 4일'),
+     F('agent','수임인','text','김하늘'),
+     F('aAddr','수임인 주소','text','서울시 서대문구 연희로 45, 202호'),
+     F('relation','관계','text','배우자'),
+     F('period','위임 기간','text','2026년 12월 7일 ~ 2027년 3월 31일'),
+     F('matter','위임 내용','area',L('1. ○○아파트 101동 1001호 임대차 계약의 체결 및 해지에 관한 일체의 행위','2. 위 계약과 관련한 보증금·월세 수령 및 관리','3. 관공서·은행 등에 제출할 서류의 작성 및 열람'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'권한 위임', right:'POWER OF ATTORNEY'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래 수임인에게 다음 사항에 관한 권한을 위임합니다.'},
+     {t:'kv', rows:[['위임인','delegator'],['주소','dAddr'],['생년월일','dBirth','관계','relation'],['수임인','agent'],['주소','aAddr'],['위임 기간','period']]},
+     {t:'clause', h:'위임 사항', f:'matter'},
+     {t:'lead', text:'본인은 위와 같이 위임하였음을 확인합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['위임인','delegator']]},
+     {t:'legal'}
+   ]},
+
+  {id:'poaseal', cat:'n7', kind:'doc',
+   name:'인감·서류 대리수령 위임장', desc:'서류 대리 수령 위임', kw:'인감 위임장 서류 대리수령 등기 우편 수령 위임',
+   fields:[
+     F('title','제목','text','서류 대리수령 위임장'),
+     F('delegator','위임인','text','홍길동'),
+     F('dBirth','위임인 생년월일','text','1980년 3월 4일'),
+     F('dAddr','위임인 주소','text','서울시 마포구 성미산로 12, 3층'),
+     F('agent','수임인','text','김하늘 (010-1111-1111)'),
+     F('aAddr','수임인 주소','text','서울시 서대문구 연희로 45, 202호'),
+     F('doc','대리 수령 서류','text','주민등록등본, 인감증명서, 등기사항증명서'),
+     F('purpose','수령 용도','text','은행 대출 서류 제출'),
+     F('period','위임 기간','text','2026년 12월 7일 ~ 2026년 12월 31일'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'서류 대리수령', right:'AUTHORIZATION'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래 수임인에게 다음 서류의 발급 및 수령 권한을 위임합니다.'},
+     {t:'kv', rows:[['위임인','delegator'],['생년월일','dBirth'],['주소','dAddr'],['수임인','agent'],['주소','aAddr'],['위임 기간','period']]},
+     {t:'kv', rows:[['대리 수령 서류','doc'],['수령 용도','purpose','','']]},
+     {t:'lead', text:'위 수임인이 수령한 서류는 본인이 직접 수령한 것과 동일하게 처리하며, 이에 이의를 제기하지 않습니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['위임인','delegator']]},
+     {t:'legal'}
+   ]},
+
+  {id:'privacy', cat:'n7', kind:'doc',
+   name:'개인정보 수집·이용 동의서', desc:'개인정보 수집 동의', kw:'개인정보 수집 이용 동의서 동의 개인정보보호',
+   fields:[
+     F('title','제목','text','개인정보 수집·이용 동의서'),
+     F('org','기관 · 회사명','text','(주)한결테크'),
+     F('purpose','수집·이용 목적','text','회원 가입 및 서비스 제공, 본인 확인, 고지사항 전달'),
+     F('items','수집 항목','text','성명, 휴대전화 번호, 이메일 주소'),
+     F('period','보유·이용 기간','text','회원 탈퇴 시까지 (단, 법령이 정한 기간은 별도 보관)'),
+     F('third','제3자 제공 (선택)','text','없음'),
+     F('rights','동의 거부 안내','text','동의를 거부할 수 있으며, 이 경우 서비스 이용이 제한될 수 있습니다.'),
+     F('name','동의자','text','김하늘'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'개인정보', right:'CONSENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래와 같이 개인정보를 수집·이용하는 데 동의를 받고자 합니다.'},
+     {t:'kv', rows:[['수집·이용 목적','purpose'],['수집 항목','items'],['보유·이용 기간','period'],['제3자 제공','third'],['동의 거부 안내','rights']]},
+     {t:'consent', text:'위 내용을 확인하였으며, 개인정보 수집·이용에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['동의자','name']]},
+     {t:'legal'}
+   ]},
+
+  {id:'thirdparty', cat:'n7', kind:'doc',
+   name:'제3자 정보제공 동의서', desc:'개인정보 제3자 제공', kw:'제3자 제공 동의서 개인정보 제공 동의',
+   fields:[
+     F('title','제목','text','개인정보 제3자 제공 동의서'),
+     F('org','제공 기관','text','(주)한결테크'),
+     F('receiver','제공받는 자','text','한결물산 (물류 위탁사)'),
+     F('purpose','이용 목적','text','배송 위탁 및 고객 응대'),
+     F('items','제공 항목','text','성명, 휴대전화 번호, 배송지 주소'),
+     F('period','보유 기간','text','위탁 계약 종료 시까지'),
+     F('rights','동의 거부 안내','text','동의를 거부할 수 있으며, 이 경우 배송 서비스 이용이 제한될 수 있습니다.'),
+     F('name','동의자','text','김하늘'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'제3자 제공', right:'THIRD PARTY'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['제공 기관','org'],['제공받는 자','receiver'],['이용 목적','purpose'],['제공 항목','items'],['보유 기간','period'],['동의 거부 안내','rights']]},
+     {t:'consent', text:'위 내용을 확인하였으며, 개인정보 제3자 제공에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['동의자','name']]},
+     {t:'legal'}
+   ]},
+
+  {id:'portrait', cat:'n7', kind:'doc',
+   name:'초상권·촬영 동의서', desc:'사진·영상 촬영 동의', kw:'초상권 촬영 동의서 사진 영상 사용 동의',
+   fields:[
+     F('title','제목','text','초상권 및 촬영 동의서'),
+     F('org','촬영 기관','text','(주)한결테크'),
+     F('person','촬영 대상자','text','김하늘'),
+     F('purpose','촬영 목적','text','제품 홍보 및 홈페이지 게시'),
+     F('scope','사용 범위','text','홈페이지, 인스타그램, 유튜브, 인쇄물'),
+     F('period','사용 기간','text','촬영일로부터 2년'),
+     F('consent','동의 내용','area',L('1. 본인은 위 목적에 따라 사진 및 영상 촬영에 동의합니다.','2. 촬영물을 위 사용 범위 내에서 사용하는 것에 동의합니다.','3. 2차 편집 및 재사용에 동의합니다.','4. 위 사용 범위를 벗어난 사용은 별도 동의를 받습니다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'초상권', right:'PORTRAIT CONSENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['촬영 기관','org'],['촬영 대상자','person'],['촬영 목적','purpose'],['사용 범위','scope'],['사용 기간','period','','']]},
+     {t:'clause', h:'동의 내용', f:'consent'},
+     {t:'consent', text:'위 내용을 확인하였으며, 촬영 및 초상권 사용에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['동의자','person']]},
+     {t:'legal'}
+   ]},
+
+  {id:'minor', cat:'n7', kind:'doc',
+   name:'미성년자 보호자 동의서', desc:'미성년자 활동 동의', kw:'미성년자 보호자 동의서 체험 동의 보호자',
+   fields:[
+     F('title','제목','text','보호자 동의서'),
+     F('program','프로그램명','text','2027 겨울 체험학습'),
+     F('org','주최 · 기관','text','한결교육문화센터'),
+     F('child','참가자 성명','text','김하늘'),
+     F('childBirth','참가자 생년월일','text','2010년 5월 3일'),
+     F('guard','보호자 성명','text','홍길동'),
+     F('relation','관계','text','부'),
+     F('phone','보호자 연락처','text','010-0000-0000'),
+     F('period','기간','text','2027년 1월 5일 ~ 1월 7일 (2박 3일)'),
+     F('place','장소','text','강원도 평창 일대'),
+     F('consent','동의 내용','area',L('1. 위 프로그램 참가 및 단체 활동에 동의합니다.','2. 프로그램 중 발생할 수 있는 경미한 사고에 대한 응급처치 및 병원 진료에 동의합니다.','3. 참가자의 건강상 특이사항: 없음'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'보호자 동의', right:'PARENTAL CONSENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 위 프로그램 참가자의 보호자로서 아래 내용에 동의합니다.'},
+     {t:'kv', rows:[['프로그램','program'],['주최·기관','org','기간','period'],['참가자','child','생년월일','childBirth'],['보호자','guard','관계','relation'],['연락처','phone','장소','place']]},
+     {t:'clause', h:'동의 내용', f:'consent'},
+     {t:'consent', text:'위 내용을 확인하였으며, 프로그램 참가에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['보호자','guard']]},
+     {t:'legal'}
+   ]},
+
+  {id:'overtime', cat:'n7', kind:'doc',
+   name:'야근·휴일근무 동의서', desc:'연장·휴일 근로 동의', kw:'야근 동의서 휴일근무 연장근로 동의 시간외',
+   fields:[
+     F('title','제목','text','야근·휴일근무 동의서'),
+     F('org','회사명','text','(주)한결테크'),
+     F('name','성명','text','김하늘'),
+     F('dept','부서 · 직위','text','생산기술팀 · 사원'),
+     F('period','해당 기간','text','2026년 12월 1일 ~ 12월 31일'),
+     F('hours','근무 일시','text','매주 화·목 18:00~21:00 (주 6시간), 토요일 격주 09:00~15:00'),
+     F('reason','사유','text','연말 생산 일정 대응 및 설비 점검'),
+     F('pay','수당 지급','text','근로기준법에 따른 연장·휴일근로 수당 지급 (시급의 1.5배)'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'연장 근로', right:'OVERTIME CONSENT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래와 같이 연장·휴일근로를 하는 것에 동의합니다.'},
+     {t:'kv', rows:[['회사명','org'],['성 명','name','부서·직위','dept'],['해당 기간','period'],['근무 일시','hours'],['사유','reason'],['수당 지급','pay']]},
+     {t:'consent', text:'위 근무 일시와 수당 지급 조건을 확인하고 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['근로자','name']]},
+     {t:'legal'}
+   ]},
+
+  {id:'payroll', cat:'n7', kind:'doc',
+   name:'급여 공제 동의서', desc:'급여에서 공제 동의', kw:'급여 공제 동의서 월급 공제 급여이체 동의',
+   fields:[
+     F('title','제목','text','급여 공제 동의서'),
+     F('org','회사명','text','(주)한결테크'),
+     F('name','성명','text','김하늘'),
+     F('dept','부서 · 직위','text','생산기술팀 · 사원'),
+     F('bank','급여 계좌','text','신한은행 110-000-000000 (예금주 김하늘)'),
+     F('items','공제 항목','area',L('1. 국민연금, 건강보험, 고용보험, 산재보험 (법정 부담분)','2. 소득세 및 지방소득세','3. 사내 대출 상환금 (해당 시)','4. 기타 노동조합비 등 본인이 동의한 항목'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'급여 공제', right:'PAYROLL DEDUCTION'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 매월 급여에서 아래 항목을 공제하는 것에 동의합니다.'},
+     {t:'kv', rows:[['회사명','org'],['성 명','name','부서·직위','dept'],['급여 계좌','bank','','']]},
+     {t:'clause', h:'공제 항목', f:'items'},
+     {t:'consent', text:'위 공제 항목과 금액 산정 방식을 확인하고 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['근로자','name']]},
+     {t:'legal'}
+   ]},
+
+  {id:'fieldtrip', cat:'n7', kind:'doc',
+   name:'현장체험·여행 보호자 동의서', desc:'수학여행·체험 동의', kw:'현장체험 동의서 수학여행 보호자 동의 체험학습',
+   fields:[
+     F('title','제목','text','현장체험학습 보호자 동의서'),
+     F('program','프로그램명','text','2027학년도 1학기 현장체험학습'),
+     F('org','학교 · 기관','text','한결고등학교 2학년'),
+     F('child','참가자 성명','text','김하늘'),
+     F('childBirth','참가자 생년월일','text','2010년 5월 3일'),
+     F('guard','보호자 성명','text','홍길동'),
+     F('relation','관계','text','부'),
+     F('phone','보호자 연락처','text','010-0000-0000'),
+     F('period','기간','text','2027년 4월 12일 ~ 4월 14일 (2박 3일)'),
+     F('place','장소','text','경주 · 포항 일대'),
+     F('consent','동의 내용','area',L('1. 위 현장체험학습 참가에 동의합니다.','2. 체험 중 발생할 수 있는 안전사고에 대비한 응급처치 및 병원 진료에 동의합니다.','3. 차량 탑승 및 숙박 프로그램 참여에 동의합니다.','4. 참가자의 건강상 특이사항: 없음'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'현장체험', right:'FIELD TRIP CONSENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['프로그램','program'],['학교·기관','org','기간','period'],['참가자','child','생년월일','childBirth'],['보호자','guard','관계','relation'],['연락처','phone','장소','place']]},
+     {t:'clause', h:'동의 내용', f:'consent'},
+     {t:'consent', text:'위 내용을 확인하였으며, 현장체험학습 참가에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['보호자','guard']]},
+     {t:'legal'}
+   ]},
+
+  {id:'medical', cat:'n7', kind:'doc',
+   name:'치료·시술 안내 및 동의서', desc:'병원 시술 동의', kw:'시술 동의서 치료 동의 수술 안내 병원 동의',
+   fields:[
+     F('title','제목','text','치료·시술 안내 및 동의서'),
+     F('org','의료기관','text','한결의원'),
+     F('patient','환자 성명','text','김하늘'),
+     F('birth','생년월일','text','1985년 4월 12일'),
+     F('procedure','시술 · 치료명','text','위 내시경 검사'),
+     F('reason','시술 목적','text','만성 위염 및 역류성 식도염 확인'),
+     F('risks','예상 부작용 · 위험','area',L('1. 검사 후 목의 이물감, 복부 팽만감이 있을 수 있습니다.','2. 드물게 출혈이나 천공이 발생할 수 있으며, 이 경우 추가 치료가 필요합니다.','3. 진정제 사용 시 일시적인 졸음과 어지러움이 있을 수 있습니다.'),{rows:4}),
+     F('consent','동의 내용','area',L('1. 위 시술의 목적과 방법, 예상되는 부작용에 대해 설명을 들었습니다.','2. 담당 의료진의 판단에 따른 응급처치에 동의합니다.','3. 위 내용을 이해하고 시술에 동의합니다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'MEDICAL CONSENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['환자','patient'],['생년월일','birth','시술일','date'],['시술·치료명','procedure'],['시술 목적','reason']]},
+     {t:'clause', h:'예상 부작용 · 위험', f:'risks'},
+     {t:'clause', h:'동의 내용', f:'consent'},
+     {t:'consent', text:'위 설명을 이해하였으며, 시술에 동의합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['환자 (또는 보호자)','patient']]},
+     {t:'legal'}
+   ]},
+
+  /* ═══════════ ⑧ 학교·가정·생활 (10) ═══════════ */
+  {id:'absence', cat:'n8', kind:'formdoc', cls:'form',
+   name:'결석·조퇴 사유서', desc:'학교 결석·조퇴 사유', kw:'결석 조퇴 외출 사유서 학교 학생 지각 병결',
+   rowsList:[['소속 · 학교','org'],['성명','name'],['구분','kind'],['기간 · 시간','period']],
+   notes:[['사유','reason']],
+   signLabel:'작성자', signKey:'name',
+   appr:['담임','학년부장','교장'],
+   fields:[
+     F('title','제목','text','결석 · 조퇴 사유서'),
+     F('org','소속 / 학교','text','한결고등학교 2학년 3반'),
+     F('name','성명','text','김하늘'),
+     F('kind','구분','text','결석 (질병)'),
+     F('period','기간 · 시간','text','2026년 12월 8일(화) 1~4교시'),
+     F('reason','사유','area',L('독감으로 인한 병원 진료 및 휴식'),{rows:3}),
+     F('date','작성일','text','2026년 12월 8일'),
+     F('foot','보호자 연락처','text','보호자 연락처 010-0000-0000')
+   ]},
+
+  {id:'overnight', cat:'n8', kind:'formdoc', cls:'form',
+   name:'외출·외박 확인서', desc:'학생 외출·외박 확인', kw:'외출 외박 확인서 학생 숙박 학원',
+   rowsList:[['소속 · 학교','org'],['성명','name'],['외출 · 외박 기간','period'],['목적지','place']],
+   notes:[['사유','reason']],
+   signLabel:'보호자', signKey:'guard',
+   appr:['담임','학년부장','교장'],
+   fields:[
+     F('title','제목','text','외출 · 외박 확인서'),
+     F('org','소속 / 학교','text','한결고등학교 2학년 3반'),
+     F('name','성명','text','김하늘'),
+     F('period','외출 · 외박 기간','text','2026년 12월 12일(토) 09:00 ~ 12월 13일(일) 18:00'),
+     F('place','목적지','text','서울시 강남구 학원 (자택 귀가)'),
+     F('reason','사유','area',L('주말 보충 수업 및 가족 행사 참석'),{rows:3}),
+     F('guard','보호자 성명','text','홍길동'),
+     F('date','작성일','text','2026년 12월 8일'),
+     F('foot','보호자 연락처','text','보호자 연락처 010-0000-0000')
+   ]},
+
+  {id:'schoolletter', cat:'n8', kind:'notice', layout:'l', size:'a4', tag:'LETTER', icon:'school',
+   name:'가정통신문', desc:'학교·학원 안내문', kw:'가정통신문 안내문 학교 학부모 학원',
+   fields:[
+     F('title','제목','text','12월 학사 일정 안내'),
+     F('org','기관 / 매장명','text','한결고등학교'),
+     F('date','날짜','text','2026년 12월 7일'),
+     F('body','본문 안내','area',L('학부모님께 안내드립니다.','1. 12월 15일(화) ~ 12월 19일(금): 2학기 기말고사','2. 12월 24일(목): 겨울 축제 (오후 수업 없음)','3. 12월 31일(목): 겨울방학 시작','4. 1월 5일(월): 방학 중 보충수업 시작','자세한 일정은 학교 홈페이지를 확인해 주세요.'),{rows:8}),
+     F('foot','연락처 · 담당자','text','교무실 02-0000-0000 · 담임 홍길동')
+   ]},
+
+  {id:'club', cat:'n8', kind:'formdoc', cls:'form',
+   name:'동아리·모임 가입신청서', desc:'동아리 가입 신청', kw:'동아리 가입신청서 모임 신청 동호회',
+   rowsList:[['소속 · 학교','org'],['성명','name'],['연락처','phone'],['희망 동아리','club'],['지원 동기','motive']],
+   notes:[['자기소개 · 각오','intro']],
+   signLabel:'신청인', signKey:'name',
+   fields:[
+     F('title','제목','text','동아리 가입 신청서'),
+     F('org','소속 / 학교','text','한결고등학교 2학년'),
+     F('name','성명','text','김하늘'),
+     F('phone','연락처','text','010-0000-0000'),
+     F('club','희망 동아리','text','사진 동아리 "한컷"'),
+     F('motive','지원 동기','text','사진 촬영을 배우고 학교 행사 기록을 맡고 싶습니다.'),
+     F('intro','자기소개 · 각오','area',L('평소 사진 찍는 것을 좋아해 휴대폰으로 풍경 사진을 많이 찍었습니다.','동아리 활동에 성실히 참여하고, 학교 행사 사진 기록도 맡고 싶습니다.'),{rows:4}),
+     F('date','신청일','text','2026년 12월 7일'),
+     F('foot','연락처','text','동아리 담당 02-0000-0000')
+   ]},
+
+  {id:'invite', cat:'n8', kind:'notice', layout:'c', size:'a4', tag:'INVITATION', icon:'invite',
+   name:'행사·모임 초대장', desc:'행사·모임 초대', kw:'초대장 행사 모임 청첩장 초대 invite',
+   fields:[
+     F('title','제목','text','송년 모임에 초대합니다'),
+     F('org','기관 / 매장명','text','한결상사'),
+     F('date','일시','text','2026년 12월 30일(수) 18:00'),
+     F('body','본문 안내','area',L('한 해를 함께 마무리하는 자리에 초대합니다.','일시: 2026년 12월 30일(수) 18:00','장소: 한결정원 (서울시 마포구 성미산로 12, 2층)','회비: 30,000원','참석 여부를 12월 20일까지 알려 주세요.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','문의 010-0000-0000 · 총무 홍길동')
+   ]},
+
+  {id:'parcel', cat:'n8', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'parcel',
+   name:'택배 문 앞 보관 요청문', desc:'택배 보관 요청', kw:'택배 보관 문앞 경비실 배송 요청 부재',
+   fields:[
+     F('title','제목','text','택배 문 앞 보관 요청'),
+     F('org','기관 / 매장명','text','한결아파트 101동 1001호'),
+     F('date','적용 기간','text','2026년 12월 7일 ~ 별도 요청 시까지'),
+     F('body','본문 안내','area',L('부재 시 택배는 문 앞에 놓아 주세요.','경비실 보관을 원하시면 아래 번호로 연락 주세요.','귀중품·냉장 보관이 필요한 물품은 경비실에 맡겨 주세요.','문 앞 분실 방지를 위해 배송 후 문자를 보내 주시면 감사하겠습니다.'),{rows:6}),
+     F('foot','연락처 · 담당자','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'moving', cat:'n8', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'move',
+   name:'이사·부재중 안내문', desc:'이사·부재 알림', kw:'이사 안내문 부재중 이사 알림 이웃',
+   fields:[
+     F('title','제목','text','이사 안내'),
+     F('org','기관 / 매장명','text','한결아파트 101동 1001호'),
+     F('date','이사 일정','text','2026년 12월 20일(일)'),
+     F('body','본문 안내','area',L('그동안 이웃으로 지내 주셔서 감사했습니다.','12월 20일(일) 이사를 갑니다.','이사 당일 오전에는 엘리베이터 사용과 주차에 불편이 있을 수 있습니다.','소음이 발생하지 않도록 최대한 조심하겠습니다.','새로 오시는 분과도 잘 지내 주시기 바랍니다.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','연락처 010-0000-0000')
+   ]},
+
+  {id:'lost', cat:'n8', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'lost',
+   name:'분실물·습득물 안내문', desc:'분실물·습득물 안내', kw:'분실물 습득물 안내문 지갑 찾습니다',
+   fields:[
+     F('title','제목','text','분실물 안내'),
+     F('org','기관 / 매장명','text','한결상사 · 동네가게'),
+     F('date','습득 일시','text','2026년 12월 7일 오후 3시경'),
+     F('body','본문 안내','area',L('매장 안에서 아래 물품을 보관하고 있습니다.','- 검정색 지갑 (카드 2매, 현금 일부)','- 흰색 무선 이어폰 케이스','찾아가실 분은 계산대에서 특징을 말씀해 주세요.','7일이 지나면 경찰서 유실물 센터에 맡깁니다.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','문의 02-0000-0000')
+   ]},
+
+  {id:'reflect', cat:'n8', kind:'doc',
+   name:'반성문', desc:'잘못에 대한 반성문', kw:'반성문 잘못 반성 학교 회사 사과',
+   fields:[
+     F('title','제목','text','반성문'),
+     F('writer','작성자','text','김하늘'),
+     F('to','수신','text','한결고등학교 2학년 3반 담임 선생님'),
+     F('when','일시','text','2026년 12월 5일(토)'),
+     F('what','잘못한 일','area',L('수업 시간에 친구와 떠들어 다른 학생들의 수업을 방해했습니다.','선생님의 주의를 여러 번 받았는데도 계속 말을 멈추지 않았습니다.'),{rows:3}),
+     F('feel','반성하는 점','area',L('제 행동 때문에 수업 분위기가 흐트러졌고, 친구들이 집중하지 못했다는 것을 알게 되었습니다.','장난이라고 생각했지만 다른 사람에게 피해를 주는 행동이었음을 깨달았습니다.'),{rows:4}),
+     F('promise','앞으로의 다짐','area',L('1. 수업 시간에는 친구와 이야기하지 않겠습니다.','2. 선생님의 지도에 바로 따르겠습니다.','3. 같은 일이 반복되지 않도록 스스로 행동을 점검하겠습니다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'반성문', right:'LETTER OF REFLECTION'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['수 신','to'],['작성자','writer']]},
+     {t:'lead', text:'위와 같은 일로 물의를 일으킨 점 진심으로 사과드립니다.'},
+     {t:'kv', rows:[['일시','when','','']]},
+     {t:'clause', h:'잘못한 일', f:'what'},
+     {t:'clause', h:'반성하는 점', f:'feel'},
+     {t:'clause', h:'앞으로의 다짐', f:'promise'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]}
+   ]},
+
+  {id:'petition', cat:'n8', kind:'doc',
+   name:'탄원서', desc:'선처를 구하는 탄원', kw:'탄원서 선처 탄원 부탁 청원',
+   fields:[
+     F('title','제목','text','탄원서'),
+     F('to','수신','text','한결고등학교 학교장 귀하'),
+     F('target','대상자','text','2학년 3반 김하늘'),
+     F('writer','탄원인','text','학부모 홍길동 외 12명'),
+     F('case','사건 개요','text','2026년 12월 5일 발생한 수업 방해 및 교칙 위반 건'),
+     F('body','탄원 내용','area',L('1. 위 학생은 평소 성실하고 친구들과 잘 어울리는 학생입니다.','2. 이번 일은 성장 과정에서의 일시적인 실수이며, 깊이 반성하고 있습니다.','3. 학부모와 학생 모두 재발하지 않도록 지도하고 있습니다.','4. 선처를 베풀어 주시기를 간곡히 부탁드립니다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'탄원', right:'PETITION'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['수 신','to'],['대상자','target'],['탄원인','writer']]},
+     {t:'kv', rows:[['사건 개요','case','','']]},
+     {t:'lead', text:'아래와 같은 사정을 살펴보시어 선처를 베풀어 주시기를 탄원합니다.'},
+     {t:'clause', h:'탄원 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['탄원인','writer']]}
+   ]}
+  );
+  /* ═══════════ ⑨ 자동차·중고거래 (10) ═══════════ */
+  TPL.push(
+  {id:'carsale', cat:'n9', kind:'doc',
+   name:'차량 매매·양도 확인서', desc:'중고차 사고팔기', kw:'차량 매매 양도 확인서 자동차 중고차 이전등록',
+   fields:[
+     F('title','제목','text','차량 매매·양도 확인서'),
+     F('seller','매도인','text','홍길동 (010-0000-0000)'),
+     F('buyer','매수인','text','김하늘 (010-1111-1111)'),
+     F('vehicle','차량 정보','text','아반떼 CN7 · 12가 3456 · 2021년식'),
+     F('vin','차대 번호','text','KMHLM41CAML000000'),
+     F('mileage','주행 거리','text','42,500 km'),
+     F('amount','매매 금액','text','13,500,000원'),
+     F('pay','대금 지급','text','2026년 12월 7일 계좌이체 완료'),
+     F('place','인도 장소','text','서울시 마포구 성미산로 12 앞'),
+     F('date','매매일','text','2026년 12월 7일'),
+     F('note','특약 사항','area',L('1. 매도인은 위 차량에 설정된 저당·압류가 없음을 확인한다.','2. 차량의 상태는 매수인이 직접 확인하였으며, 인도 후 단순 변심 반환은 없다.','3. 명의이전 등록에 필요한 서류는 매도인이 협조한다.','4. 매매일 이전에 발생한 과태료·범칙금은 매도인이 부담한다.'),{rows:5})
+   ],
+   blocks:[
+     {t:'head', text:'차량 매매', right:'VEHICLE SALE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'매도인과 매수인은 아래 차량을 정히 매매하고, 이를 확인하기 위하여 본 확인서를 작성한다.'},
+     {t:'amount', label:'매매 금액', f:'amount'},
+     {t:'kv', rows:[['매도인','seller'],['매수인','buyer'],['차량 정보','vehicle'],['차대 번호','vin','주행 거리','mileage'],['대금 지급','pay','매매일','date'],['인도 장소','place','','']]},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['매도인','seller'],['매수인','buyer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'carrent', cat:'n9', kind:'doc',
+   name:'차량 대여 확인서', desc:'차량 빌려주는 확인', kw:'차량 대여 확인서 렌트 빌림 자동차 대여',
+   fields:[
+     F('title','제목','text','차량 대여 확인서'),
+     F('owner','대여인 (차주)','text','홍길동 (010-0000-0000)'),
+     F('renter','차용인','text','김하늘 (010-1111-1111)'),
+     F('vehicle','차량 정보','text','아반떼 CN7 · 12가 3456'),
+     F('period','대여 기간','text','2026년 12월 8일 09:00 ~ 12월 10일 18:00'),
+     F('fee','대여료','text','일 50,000원 × 3일 = 150,000원'),
+     F('fuel','주유 상태','text','출고 시 반납 시 모두 만충'),
+     F('note','유의 사항','area',L('1. 차용인은 교통법규를 준수하고 안전하게 운전한다.','2. 대여 기간 중 발생한 과태료·범칙금은 차용인이 부담한다.','3. 사고 발생 시 즉시 대여인에게 알리고, 보험 처리 절차에 따른다.','4. 반환 시 주유를 만충 상태로 돌려놓는다.'),{rows:5}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'차량 대여', right:'VEHICLE RENTAL'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['대여인','owner'],['차용인','renter'],['차량 정보','vehicle'],['대여 기간','period'],['대여료','fee'],['주유 상태','fuel','','']]},
+     {t:'clause', h:'유의 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['대여인','owner'],['차용인','renter']]},
+     {t:'legal'}
+   ]},
+
+  {id:'caraccident', cat:'n9', kind:'doc',
+   name:'자동차 사고 사실 확인서', desc:'사고 사실 확인', kw:'자동차 사고 사실 확인서 교통사고 확인 사고 경위',
+   fields:[
+     F('title','제목','text','자동차 사고 사실 확인서'),
+     F('writer','작성자','text','홍길동 (010-0000-0000)'),
+     F('vehicle','차량 정보','text','아반떼 CN7 · 12가 3456'),
+     F('when','사고 일시','text','2026년 12월 5일(토) 14:20경'),
+     F('place','사고 장소','text','서울시 마포구 성미산로 ○○사거리'),
+     F('detail','사고 내용','area',L('신호 대기 중 뒤차가 접촉하여 후면 범퍼와 트렁크에 경미한 손상이 발생했습니다.','현장에서 상대 운전자와 인적 사항을 교환하고 보험사에 접수했습니다.','인명 피해는 없었습니다.'),{rows:4}),
+     F('action','조치 사항','text','보험사 접수 완료 (2026년 12월 5일) · 수리 견적 850,000원'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'사고 확인', right:'ACCIDENT REPORT'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'아래와 같이 자동차 사고가 있었음을 확인합니다.'},
+     {t:'kv', rows:[['작성자','writer'],['차량 정보','vehicle'],['사고 일시','when','사고 장소','place'],['조치 사항','action','','']]},
+     {t:'clause', h:'사고 내용', f:'detail'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'touch', cat:'n9', kind:'doc',
+   name:'접촉사고 원만 합의서', desc:'경미한 접촉사고 합의', kw:'접촉사고 합의서 원만 합의 경미 사고 보상',
+   fields:[
+     F('title','제목','text','접촉사고 합의서'),
+     F('partyA','갑 (피해 차량)','text','홍길동 (010-0000-0000)'),
+     F('partyB','을 (가해 차량)','text','김하늘 (010-1111-1111)'),
+     F('carA','갑 차량','text','아반떼 CN7 · 12가 3456'),
+     F('carB','을 차량','text','쏘나타 · 34나 5678'),
+     F('case','사고 개요','text','2026년 12월 3일 09:10경 주차장에서 후진 중 접촉'),
+     F('amount','합의 금액','text','300,000원'),
+     F('payDate','지급 기한','text','2026년 12월 10일'),
+     F('items','합의 내용','area',L('1. 을은 갑의 차량 수리비 명목으로 금 300,000원을 2026년 12월 10일까지 지급한다.','2. 갑은 위 금액을 수령한 후 보험 접수 및 추가 청구를 하지 않는다.','3. 쌍방은 본 합의로 위 사고에 관한 모든 분쟁을 종결한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'접촉사고 합의', right:'SETTLEMENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['갑','partyA'],['을','partyB'],['갑 차량','carA','을 차량','carB'],['사고 개요','case'],['지급 기한','payDate','','']]},
+     {t:'amount', label:'합의 금액', f:'amount'},
+     {t:'clause', h:'합의 내용', f:'items'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['갑','partyA'],['을','partyB']]},
+     {t:'legal'}
+   ]},
+
+  {id:'used', cat:'n9', kind:'doc',
+   name:'중고물품 직거래 확인서', desc:'중고 직거래 확인', kw:'중고거래 직거래 확인서 당근 물품 판매',
+   fields:[
+     F('title','제목','text','중고물품 직거래 확인서'),
+     F('seller','매도인','text','홍길동 (010-0000-0000)'),
+     F('buyer','매수인','text','김하늘 (010-1111-1111)'),
+     F('item','물품명','text','아이폰 14 128GB (자급제)'),
+     F('ident','식별 정보','text','시리얼 F2LX0000 · 기기 상태 A급'),
+     F('amount','거래 금액','text','450,000원'),
+     F('place','거래 장소','text','서울시 마포구 ○○역 2번 출구'),
+     F('date','거래일','text','2026년 12월 7일'),
+     F('note','특약 사항','area',L('1. 물품의 상태는 매수인이 직접 확인하였으며, 거래 후 단순 변심 반품은 없다.','2. 매도인은 물품에 대한 소유권과 처분 권한이 있음을 확인한다.','3. 거래 이후 발생하는 고장·파손은 매수인이 부담한다.'),{rows:4})
+   ],
+   blocks:[
+     {t:'head', text:'직거래', right:'BILL OF SALE'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'매도인과 매수인은 아래 물품을 직거래하고, 이를 확인하기 위하여 본 확인서를 작성한다.'},
+     {t:'amount', label:'거래 금액', f:'amount'},
+     {t:'kv', rows:[['매도인','seller'],['매수인','buyer'],['물품명','item'],['식별 정보','ident'],['거래 장소','place','거래일','date']]},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['매도인','seller'],['매수인','buyer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'useddevice', cat:'n9', kind:'doc',
+   name:'중고전자기기 하자 없음 확인서', desc:'전자기기 상태 확인', kw:'중고 전자기기 하자 확인서 핸드폰 노트북 상태',
+   fields:[
+     F('title','제목','text','중고 전자기기 하자 없음 확인서'),
+     F('seller','매도인','text','홍길동 (010-0000-0000)'),
+     F('buyer','매수인','text','김하늘 (010-1111-1111)'),
+     F('device','기기명','text','갤럭시 S23 256GB'),
+     F('serial','시리얼 · IMEI','text','R3CT000000 · 350000000000000'),
+     F('check','점검 항목','area',L('1. 액정·터치: 정상','2. 배터리 성능: 92%','3. 카메라·스피커·마이크: 정상','4. 충전 단자·무선충전: 정상','5. 메인보드 수리 이력: 없음'),{rows:5}),
+     F('amount','거래 금액','text','620,000원'),
+     F('date','거래일','text','2026년 12월 7일'),
+     F('note','특약 사항','area',L('매수인은 위 점검 항목을 직접 확인하였으며, 거래 이후 하자에 대한 이의를 제기하지 않는다.'),{rows:3})
+   ],
+   blocks:[
+     {t:'head', text:'기기 확인', right:'DEVICE CHECK'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['매도인','seller'],['매수인','buyer'],['기기명','device'],['시리얼·IMEI','serial','거래일','date']]},
+     {t:'clause', h:'점검 항목', f:'check'},
+     {t:'amount', label:'거래 금액', f:'amount'},
+     {t:'clause', h:'특약 사항', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['매도인','seller'],['매수인','buyer']]},
+     {t:'legal'}
+   ]},
+
+  {id:'carpoa', cat:'n9', kind:'doc',
+   name:'차량 명의이전 위임장', desc:'차량 이전 등록 위임', kw:'차량 명의이전 위임장 이전등록 자동차 위임',
+   fields:[
+     F('title','제목','text','차량 명의이전 위임장'),
+     F('owner','위임인 (차주)','text','홍길동'),
+     F('ownerBirth','생년월일','text','1980년 3월 4일'),
+     F('ownerAddr','주소','text','서울시 마포구 성미산로 12, 3층'),
+     F('agent','수임인','text','김하늘 (010-1111-1111)'),
+     F('vehicle','차량 정보','text','아반떼 CN7 · 12가 3456'),
+     F('vin','차대 번호','text','KMHLM41CAML000000'),
+     F('purpose','위임 사항','text','차량 명의이전 등록 신청 및 관련 서류 제출'),
+     F('period','위임 기간','text','2026년 12월 7일 ~ 2026년 12월 31일'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'명의이전', right:'AUTHORIZATION'},
+     {t:'title', f:'title'},
+     {t:'lead', text:'본인은 아래 수임인에게 위 차량의 명의이전 등록에 관한 권한을 위임합니다.'},
+     {t:'kv', rows:[['위임인','owner'],['생년월일','ownerBirth','주소','ownerAddr'],['수임인','agent'],['차량 정보','vehicle'],['차대 번호','vin','위임 기간','period']]},
+     {t:'kv', rows:[['위임 사항','purpose','','']]},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['위임인','owner']]},
+     {t:'legal'}
+   ]},
+
+  {id:'parkwarn', cat:'n9', kind:'notice', layout:'l', size:'a4', tag:'NOTICE', icon:'warn',
+   name:'주차 위반 주의·이동 요청문', desc:'불법 주차 이동 요청', kw:'주차 위반 주의 이동 요청 불법주차 견인 경고',
+   fields:[
+     F('title','제목','text','주차 이동 요청'),
+     F('org','기관 / 매장명','text','한결빌딩 관리사무소'),
+     F('date','확인 일시','text','2026년 12월 7일 09:30'),
+     F('body','본문 안내','area',L('아래 차량이 지정 주차 구역이 아닌 곳에 주차되어 있습니다.','차량 번호: 12가 3456 (흰색 아반떼)','위치: 건물 정문 앞 소방 통로','통행과 안전에 지장이 있어 이동을 요청드립니다.','12월 7일 18시까지 이동이 없으면 견인 조치될 수 있습니다.'),{rows:7}),
+     F('foot','연락처 · 담당자','text','관리사무소 02-0000-0000')
+   ]},
+
+  {id:'tow', cat:'n9', kind:'doc',
+   name:'대리운전·탁송 인수증', desc:'차량 인수·인계 확인', kw:'대리운전 탁송 인수증 차량 인수 인계 운전',
+   fields:[
+     F('title','제목','text','차량 인수증'),
+     F('driver','인계자 (기사)','text','홍길동 (010-0000-0000)'),
+     F('owner','인수자 (차주)','text','김하늘'),
+     F('vehicle','차량 정보','text','아반떼 CN7 · 12가 3456'),
+     F('from','출발지','text','서울시 강남구 ○○로 12'),
+     F('to','도착지','text','서울시 마포구 성미산로 12'),
+     F('when','인수 일시','text','2026년 12월 7일 23:40'),
+     F('fee','요금','text','35,000원 (카드 결제)'),
+     F('state','차량 상태','text','외관 이상 없음 · 주유 1/2 · 실내 깨끗함'),
+     F('note','비고','area',L('차량을 이상 없이 인수하였으며, 인수 이후 발생하는 문제에 대해서는 차주가 책임집니다.'),{rows:3}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'차량 인수', right:'HANDOVER'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['인계자','driver'],['인수자','owner'],['차량 정보','vehicle'],['출발지','from','도착지','to'],['인수 일시','when','요금','fee'],['차량 상태','state','','']]},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['인계자','driver'],['인수자','owner']]}
+   ]},
+
+  {id:'blackbox', cat:'n9', kind:'doc',
+   name:'블랙박스 영상 열람 요청서', desc:'블랙박스 영상 요청', kw:'블랙박스 영상 열람 요청서 사고 영상 요청',
+   fields:[
+     F('title','제목','text','블랙박스 영상 열람 요청서'),
+     F('requester','요청인','text','홍길동 (010-0000-0000)'),
+     F('owner','영상 보유자','text','한결물산 (차량 관리자)'),
+     F('vehicle','차량 정보','text','한결물산 1호차 · 34나 5678'),
+     F('when','사고 일시','text','2026년 12월 5일(토) 14:20경'),
+     F('place','사고 장소','text','서울시 마포구 성미산로 ○○사거리'),
+     F('purpose','요청 사유','text','접촉사고의 과실 판단을 위한 영상 확인'),
+     F('body','요청 내용','area',L('1. 위 차량의 블랙박스 영상 중 2026년 12월 5일 14:10~14:30 구간의 열람을 요청합니다.','2. 영상은 사고 처리 목적으로만 사용하며, 목적 외 사용이나 외부 유포는 하지 않습니다.','3. 열람 또는 사본 제공이 어려운 경우 그 사유를 알려 주시기 바랍니다.'),{rows:4}),
+     F('date','요청일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'영상 열람', right:'REQUEST'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['요청인','requester'],['영상 보유자','owner'],['차량 정보','vehicle'],['사고 일시','when','사고 장소','place'],['요청 사유','purpose','','']]},
+     {t:'clause', h:'요청 내용', f:'body'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['요청인','requester']]},
+     {t:'legal'}
+   ]},
+
+  /* ═══════════ ⑩ 민원·내용증명·행정 (10) ═══════════ */
+  {id:'demand', cat:'n10', kind:'doc',
+   name:'내용증명 최고서', desc:'대금·보증금 반환 최고', kw:'내용증명 최고서 대금 지급 촉구 보증금 반환 독촉',
+   fields:[
+     F('title','제목','text','최고서'),
+     F('no','문서 번호','text','2026-1207-01'),
+     F('receiver','수신인','text','(주)한결물산 대표 김하늘'),
+     F('sender','발신인','text','홍길동 (서울시 마포구 성미산로 12, 3층)'),
+     F('subject','제목 (요지)','text','물품 대금 지급 최고의 건'),
+     F('amount','청구 금액','text','3,200,000원'),
+     F('deadline','이행 기한','text','2026년 12월 21일'),
+     F('body','본문','area',L('1. 귀사는 2026년 10월 3일 본인과 물품 공급 계약을 체결하고, 본인으로부터 물품을 공급받았습니다.','2. 그러나 귀사는 납품 후 60일이 지난 현재까지 물품 대금 3,200,000원을 지급하지 않고 있습니다.','3. 본인은 여러 차례 지급을 요청하였으나 귀사는 이에 응하지 않았습니다.','4. 이에 본인은 본 최고서를 통해 위 금액의 지급을 최고합니다.'),{rows:6}),
+     F('date','발신일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'내용증명', right:'DEMAND LETTER'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['문서번호','no'],['수 신','receiver'],['발 신','sender'],['제 목','subject']]},
+     {t:'clause', h:'본문', f:'body'},
+     {t:'lead', text:'위 금액을 기한까지 지급해 주시기 바랍니다. 기한 내 이행이 없을 경우 법적 절차를 진행할 수밖에 없음을 알려드립니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발신인','sender']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'demandterm', cat:'n10', kind:'doc',
+   name:'계약 해지 내용증명', desc:'계약 해지 통지', kw:'계약 해지 내용증명 해지 통지 계약 종료',
+   fields:[
+     F('title','제목','text','계약 해지 통지서'),
+     F('no','문서 번호','text','2026-1207-02'),
+     F('receiver','수신인','text','한결테크 대표 홍길동'),
+     F('sender','발신인','text','김하늘 (서울시 서대문구 연희로 45, 202호)'),
+     F('contract','계약 내용','text','2026년 9월 1일 체결한 물품 공급 계약'),
+     F('deadline','해지 발효일','text','2026년 12월 21일'),
+     F('body','해지 사유','area',L('1. 귀사는 위 계약에 따라 2026년 10월부터 매월 물품을 공급하기로 하였습니다.','2. 그러나 귀사는 11월분 물품을 공급하지 않았고, 납기 지연에 대한 안내도 없었습니다.','3. 본인은 여러 차례 이행을 요청하였으나 귀사는 이에 응하지 않았습니다.','4. 이에 본인은 위 계약을 해지하며, 계약금 반환을 요청합니다.'),{rows:6}),
+     F('amount','반환 요청 금액','text','2,000,000원'),
+     F('date','발신일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-1111-1111')
+   ],
+   blocks:[
+     {t:'head', text:'계약 해지', right:'NOTICE OF TERMINATION'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['문서번호','no'],['수 신','receiver'],['발 신','sender'],['계약 내용','contract']]},
+     {t:'clause', h:'해지 사유', f:'body'},
+     {t:'amount', label:'반환 요청 금액', f:'amount'},
+     {t:'lead', text:'위 계약은 해지 발효일에 종료되며, 계약금은 7일 이내에 반환해 주시기 바랍니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발신인','sender']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'repair', cat:'n10', kind:'doc',
+   name:'하자 보수 요청서', desc:'하자·고장 보수 요청', kw:'하자 보수 요청서 수리 AS 고장 보수 요청',
+   fields:[
+     F('title','제목','text','하자 보수 요청서'),
+     F('requester','요청인','text','홍길동 (010-0000-0000)'),
+     F('builder','시공사 · 판매처','text','(주)한결건설'),
+     F('place','대상 · 위치','text','한결아파트 101동 1001호 욕실'),
+     F('when','하자 발생','text','2026년 11월 28일'),
+     F('defect','하자 내용','area',L('욕실 바닥 타일 3장이 들뜨고, 줄눈 사이로 물이 새어 나옵니다.','화장실 옆 벽면에 물얼룩이 생기고 곰팡이가 피기 시작했습니다.','시공 후 1년이 지나지 않은 하자로 보입니다.'),{rows:4}),
+     F('request','요구 사항','area',L('1. 들뜬 타일과 줄눈을 보수해 주시기 바랍니다.','2. 누수로 생긴 벽면 물얼룩과 곰팡이 제거 및 재도장을 요청합니다.','3. 2026년 12월 20일까지 보수 일정을 알려 주시기 바랍니다.'),{rows:4}),
+     F('date','요청일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'하자 보수', right:'REPAIR REQUEST'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['요청인','requester'],['시공사·판매처','builder'],['대상·위치','place'],['하자 발생','when','','']]},
+     {t:'clause', h:'하자 내용', f:'defect'},
+     {t:'clause', h:'요구 사항', f:'request'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['요청인','requester']]},
+     {t:'foot', text:'회신 기한: 2026년 12월 14일까지'}
+   ]},
+
+  {id:'refund', cat:'n10', kind:'doc',
+   name:'환불·교환 요청서', desc:'환불·교환 요구', kw:'환불 교환 요청서 반품 환불 요구 소비자',
+   fields:[
+     F('title','제목','text','환불·교환 요청서'),
+     F('requester','요청인','text','홍길동 (010-0000-0000)'),
+     F('seller','판매처','text','한결상사 온라인몰'),
+     F('item','상품명','text','무선 청소기 HC-200'),
+     F('orderNo','주문 번호','text','2026-1201-0001'),
+     F('orderDate','구매일','text','2026년 12월 1일'),
+     F('reason','사유','area',L('1. 수령 후 충전이 되지 않아 사용할 수 없습니다.','2. 제품 설명과 달리 흡입력이 현저히 떨어집니다.','3. 개봉 후 3일 이내에 문의하였으며, 제품은 사용하지 않았습니다.'),{rows:4}),
+     F('request','요구 사항','text','환불 (결제 수단으로 환급) 또는 동일 제품 교환'),
+     F('date','요청일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'환불 요청', right:'REFUND REQUEST'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['요청인','requester'],['판매처','seller'],['상품명','item'],['주문 번호','orderNo','구매일','orderDate'],['요구 사항','request','요청일','date']]},
+     {t:'clause', h:'사유', f:'reason'},
+     {t:'lead', text:'위 사유로 환불 또는 교환을 요청합니다. 7일 이내에 회신해 주시기 바랍니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['요청인','requester']]},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'factcheck', cat:'n10', kind:'doc',
+   name:'사실확인서', desc:'사실관계 확인 문서', kw:'사실확인서 사실 확인 내용 증명 확인서',
+   fields:[
+     F('title','제목','text','사실 확인서'),
+     F('writer','작성자','text','홍길동 (010-0000-0000)'),
+     F('relation','작성자 지위','text','현장 관리자'),
+     F('subject','확인 대상','text','2026년 11월 21일 ○○공사 현장 작업 상황'),
+     F('content','확인 내용','area',L('1. 작성자는 2026년 11월 21일 ○○공사 현장에서 작업을 관리하였습니다.','2. 당일 오후 2시경 자재 반입이 예정보다 3시간 늦게 도착하였습니다.','3. 이로 인해 오후 작업이 17시 30분까지 연장되었습니다.','4. 위 내용은 작성자가 직접 확인한 사실입니다.'),{rows:5}),
+     F('purpose','용도','text','공사 지연 사유 확인용'),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'사실 확인', right:'CONFIRMATION'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['작성자','writer'],['지위','relation'],['확인 대상','subject'],['용도','purpose','작성일','date']]},
+     {t:'clause', h:'확인 내용', f:'content'},
+     {t:'lead', text:'위 내용이 사실임을 확인합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]}
+   ]},
+
+  {id:'statement', cat:'n10', kind:'doc',
+   name:'진술서', desc:'사건 경위 진술', kw:'진술서 사건 진술 내용 진술 확인',
+   fields:[
+     F('title','제목','text','진술서'),
+     F('writer','진술인','text','홍길동 (010-0000-0000)'),
+     F('case','사건 개요','text','2026년 12월 5일 ○○사거리 접촉사고'),
+     F('content','진술 내용','area',L('1. 저는 2026년 12월 5일 14시 20분경 ○○사거리에서 신호 대기 중이었습니다.','2. 뒤에서 오던 차량이 정지선을 넘어 제 차량 뒷부분을 접촉하였습니다.','3. 사고 직후 상대 운전자와 차에서 내려 상태를 확인하였고, 인명 피해는 없었습니다.','4. 상대 운전자는 자신의 과실을 인정하였습니다.'),{rows:6}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'진술', right:'STATEMENT'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['진술인','writer'],['사건 개요','case']]},
+     {t:'lead', text:'본인은 위 사건에 관하여 다음과 같이 진술합니다.'},
+     {t:'clause', h:'진술 내용', f:'content'},
+     {t:'lead', text:'위 진술이 사실과 다름이 없음을 확인합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['진술인','writer']]}
+   ]},
+
+  {id:'finalnotice', cat:'n10', kind:'doc',
+   name:'고소·진정 전 최종 통고서', desc:'법적 조치 전 최종 통고', kw:'최종 통고서 고소 진정 법적 조치 최고 마지막',
+   fields:[
+     F('title','제목','text','최종 통고서'),
+     F('no','문서 번호','text','2026-1207-03'),
+     F('receiver','수신인','text','김하늘 (서울시 서대문구 연희로 45)'),
+     F('sender','발신인','text','홍길동 (010-0000-0000)'),
+     F('subject','제목 (요지)','text','미지급 대금 지급 및 손해배상 최종 통고'),
+     F('deadline','최종 이행 기한','text','2026년 12월 20일'),
+     F('body','통고 내용','area',L('1. 귀하는 2026년 9월부터 본인에게 물품 대금 3,200,000원을 지급하지 않고 있습니다.','2. 본인은 2026년 11월 20일과 12월 1일 두 차례 최고서를 발송하였으나, 귀하는 응답하지 않았습니다.','3. 본 통고서는 법적 조치 전 마지막 안내입니다.','4. 기한 내 지급이 없을 경우 민사소송 및 형사 고소 등 가능한 모든 법적 절차를 진행하겠습니다.'),{rows:6}),
+     F('date','발신일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'최종 통고', right:'FINAL NOTICE'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['문서번호','no'],['수 신','receiver'],['발 신','sender'],['제 목','subject']]},
+     {t:'clause', h:'통고 내용', f:'body'},
+     {t:'lead', text:'위 기한 내에 이행하지 않을 경우 법적 절차를 진행할 수밖에 없음을 최종 통고합니다.'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['발신인','sender']]},
+     {t:'legal'},
+     {t:'foot', f:'foot'}
+   ]},
+
+  {id:'handoverdoc', cat:'n10', kind:'doc',
+   name:'물품·서류 인수증', desc:'물품·서류 받은 확인', kw:'인수증 물품 서류 받음 확인 인도 인수',
+   fields:[
+     F('title','제목','text','물품·서류 인수증'),
+     F('from','인도자','text','한결물산 물류팀 홍길동'),
+     F('to','인수자','text','한결테크 구매팀 김하늘'),
+     F('when','인수 일시','text','2026년 12월 7일 15:00'),
+     F('items','인수 항목','rows',[
+       ['A4 복사용지 80g','5박스','포장 정상',''],
+       ['납품 확인서 원본','1부','날인 완료',''],
+       ['거래명세서','1부','-','']
+     ],{cols:[{label:'품명',w:'40%'},{label:'수량',w:'20%'},{label:'상태',w:'22%'},{label:'비고',w:'18%'}]}),
+     F('note','비고','area',L('이상 없이 인수하였습니다.'),{rows:2}),
+     F('date','작성일','text','2026년 12월 7일')
+   ],
+   blocks:[
+     {t:'head', text:'인수 확인', right:'RECEIPT OF GOODS'},
+     {t:'title', f:'title'},
+     {t:'kv', rows:[['인도자','from','인수자','to'],['인수 일시','when','','']]},
+     {t:'lead', text:'아래 물품·서류를 정히 인수하였습니다.'},
+     {t:'table', f:'items', cols:[{l:'품명',w:'40%'},{l:'수량',w:'20%',align:'c'},{l:'상태',w:'22%',align:'c'},{l:'비고',w:'18%'}]},
+     {t:'clause', h:'비고', f:'note'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['인도자','from'],['인수자','to']]}
+   ]},
+
+  {id:'minutes', cat:'n10', kind:'doc',
+   name:'회의록', desc:'회의 안건·결정 기록', kw:'회의록 회의 기록 안건 결정 회의 내용',
+   fields:[
+     F('org','회의명 · 부서','text','한결물산 12월 정기 회의'),
+     F('when','일시','text','2026년 12월 7일(월) 10:00 ~ 11:30'),
+     F('place','장소','text','본사 3층 대회의실'),
+     F('attendees','참석자','text','홍길동, 김하늘, 이서준, 박지훈 (4명)'),
+     F('items','안건','rows',[
+       ['12월 물류 일정','연말 물량 증가에 따른 배송 일정 조정','김하늘','12/12'],
+       ['거래처 계약','협력사 A 단가 인하 조건 합의','홍길동','12/20'],
+       ['안전 교육','월 1회 안전 교육 실시','박지훈','12/31']
+     ],{cols:[{label:'안건',w:'24%'},{label:'논의 내용',w:'46%'},{label:'담당',w:'15%'},{label:'기한',w:'15%'}]}),
+     F('decision','결정 사항','area',L('1. 12월 15일부터 주 1회 추가 배송 차량을 운영한다.','2. 협력사 A와 12월 20일 계약서를 교환한다.','3. 안전 교육은 매월 첫째 주 월요일 오전에 실시한다.','4. 다음 회의는 2027년 1월 11일 10시에 진행한다.'),{rows:4}),
+     F('date','작성일','text','2026년 12월 7일'),
+     F('writer','작성자','text','김하늘')
+   ],
+   blocks:[
+     {t:'head', f:'org', right:'MINUTES'},
+     {t:'title', text:'회 의 록'},
+     {t:'kv', rows:[['일시','when'],['장소','place'],['참석자','attendees'],['작성자','writer','작성일','date']]},
+     {t:'table', f:'items', cols:[{l:'안건',w:'24%'},{l:'논의 내용',w:'46%'},{l:'담당',w:'15%',align:'c'},{l:'기한',w:'15%',align:'c'}]},
+     {t:'clause', h:'결정 사항', f:'decision'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['작성자','writer']]}
+   ]},
+
+  {id:'request', cat:'n10', kind:'doc',
+   name:'건의서·요청서', desc:'개선 건의·요청', kw:'건의서 요청서 건의 개선 요청 제안',
+   fields:[
+     F('title','제목','text','건의서'),
+     F('writer','건의인','text','한결아파트 101동 입주민 홍길동'),
+     F('to','수신','text','한결아파트 관리사무소'),
+     F('subject','건의 제목','text','지하 주차장 조명 개선 건의'),
+     F('content','건의 내용','area',L('1. 지하 2층 주차장 조명이 어두워 야간 주차 시 불편이 큽니다.','2. 특히 12번 기둥 주변과 출입구 쪽이 특히 어둡습니다.','3. 조명 교체 또는 추가 설치를 건의드립니다.'),{rows:4}),
+     F('expect','기대 효과','area',L('1. 야간 주차 시 안전사고 예방','2. 주차 공간 이용 편의 향상','3. 절전형 LED로 교체 시 관리비 절감 효과'),{rows:3}),
+     F('date','건의일','text','2026년 12월 7일'),
+     F('foot','연락처','text','연락처 010-0000-0000')
+   ],
+   blocks:[
+     {t:'head', text:'건의', right:'REQUEST'},
+     {t:'title', f:'title'},
+     {t:'letter', rows:[['수 신','to'],['건의인','writer']]},
+     {t:'kv', rows:[['건의 제목','subject','','']]},
+     {t:'clause', h:'건의 내용', f:'content'},
+     {t:'clause', h:'기대 효과', f:'expect'},
+     {t:'date', f:'date'},
+     {t:'sign', items:[['건의인','writer']]},
+     {t:'foot', f:'foot'}
+   ]}
+  );
+  /* ── 번호 매기기 ─────────────────────── */
+  for(var _i=0; _i<TPL.length; _i++){
+    TPL[_i].num = (_i<9?'0':'')+(_i+1);
+    if(!TPL[_i].size) TPL[_i].size = 'a4';
+  }
+
+  var T = {};
+  for(var _j=0; _j<TPL.length; _j++) T[TPL[_j].id] = TPL[_j];
+
+  var CATS = [
+    {k:'n1',  name:'매장·병원·안내문', short:'안내문'},
+    {k:'n2',  name:'돈·거래·정산',     short:'돈·거래'},
+    {k:'n3',  name:'각서·서약서',      short:'각서·서약'},
+    {k:'n4',  name:'계약서·합의서',    short:'계약·합의'},
+    {k:'n5',  name:'부동산·임대차',    short:'부동산'},
+    {k:'n6',  name:'직장·인사·총무',   short:'직장·인사'},
+    {k:'n7',  name:'동의서·위임장',    short:'동의·위임'},
+    {k:'n8',  name:'학교·가정·생활',   short:'학교·가정'},
+    {k:'n9',  name:'자동차·중고거래',  short:'자동차'},
+    {k:'n10', name:'민원·내용증명·행정', short:'민원·행정'}
+  ];
+  function catName(k){
+    for(var i=0;i<CATS.length;i++) if(CATS[i].k===k) return CATS[i].name;
+    return '';
+  }
+  function catShort(k){
+    for(var i=0;i<CATS.length;i++) if(CATS[i].k===k) return CATS[i].short;
+    return '';
+  }
+  function catCount(k){
+    var n=0; for(var i=0;i<TPL.length;i++) if(TPL[i].cat===k) n++;
+    return n;
+  }
 
   var SIZE = {
     a4:{w:794, h:1123, label:'A4 · 210 × 297 mm'},
@@ -593,25 +2801,41 @@ body[data-view="preview"] .editor{display:none}
   };
 
   /* ── 상태 ─────────────────────────────── */
-  var cur = 'clinic';
+  var cur = TPL[0].id;
   var inkKey = 'navy';
   var data = {};
+  var cat = 'all';
+  var q = '';
   var resetTimer = null;
 
   function lsGet(k){ try{ return localStorage.getItem(NS+k); }catch(e){ return null; } }
   function lsSet(k,v){ try{ localStorage.setItem(NS+k,v); }catch(e){} }
 
+  function cloneVal(v){
+    if(Object.prototype.toString.call(v)==='[object Array]'){
+      var a=[]; for(var i=0;i<v.length;i++) a.push(Object.prototype.toString.call(v[i])==='[object Array]' ? v[i].slice() : v[i]);
+      return a;
+    }
+    return v;
+  }
+
   function load(){
-    var t = lsGet('tpl'); if(t && TPL[t]) cur = t;
+    var t = lsGet('tpl'); if(t && T[t]) cur = t;
     var i = lsGet('ink'); if(i && INKS[i]) inkKey = i;
-    for(var id in TPL){
-      if(!Object.prototype.hasOwnProperty.call(TPL,id)) continue;
-      data[id] = {};
-      for(var n=0;n<FIELDS.length;n++){
-        var f = FIELDS[n];
-        var v = lsGet('d.'+id+'.'+f);
-        data[id][f] = (v === null) ? TPL[id].d[f] : v;
+    for(var id in T){
+      if(!Object.prototype.hasOwnProperty.call(T,id)) continue;
+      var tpl = T[id], s = {};
+      for(var n=0;n<tpl.fields.length;n++){
+        var f = tpl.fields[n], v = lsGet('d.'+id+'.'+f.k);
+        if(v === null){ s[f.k] = cloneVal(f.d); }
+        else if(f.type === 'rows'){
+          try{ var arr = JSON.parse(v); s[f.k] = Object.prototype.toString.call(arr)==='[object Array]' ? arr : cloneVal(f.d); }
+          catch(e){ s[f.k] = cloneVal(f.d); }
+        } else {
+          s[f.k] = v;
+        }
       }
+      data[id] = s;
     }
   }
 
@@ -621,10 +2845,17 @@ body[data-view="preview"] .editor{display:none}
       .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
       .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
   }
-  function nl(s){
-    return esc(s).replace(/\r\n/g,'\n').replace(/\n/g,'<br>');
-  }
+  function nl(s){ return esc(s).split(NL).join('<br>'); }
   function $(id){ return document.getElementById(id); }
+  function val(s,k){ return s[k]==null ? '' : String(s[k]); }
+  function nz(s,k){ return val(s,k).trim() !== ''; }
+  function num(v){ var n = parseFloat(String(v==null?'':v).replace(/[^0-9.\-]/g,'')); return isNaN(n)?0:n; }
+  function comma(n){
+    n = Math.round(n);
+    var s = String(Math.abs(n)), out = '';
+    while(s.length > 3){ out = ',' + s.slice(-3) + out; s = s.slice(0,-3); }
+    return (n<0?'-':'') + s + out;
+  }
 
   var toastTimer = null;
   function toast(msg){
@@ -632,20 +2863,154 @@ body[data-view="preview"] .editor{display:none}
     el.textContent = msg;
     el.classList.add('on');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function(){ el.classList.remove('on'); }, 2200);
+    toastTimer = setTimeout(function(){ el.classList.remove('on'); }, 2400);
   }
 
-  /* ── 렌더 ─────────────────────────────── */
+  /* ── 문서 조각 ─────────────────────────── */
+  function head(l,r){
+    return '<div class="d-head"><span class="d-org">' + esc(l) + '</span><span class="d-tag">' + esc(r) + '</span></div>';
+  }
+  function dtitle(t){ return '<h1 class="d-title">' + nl(t) + '</h1>'; }
+  function lead(t){ return String(t||'').trim() ? '<p class="d-lead">' + nl(t) + '</p>' : ''; }
+  function kvTable(rows){
+    var h = '';
+    for(var i=0;i<rows.length;i++){
+      var r = rows[i]; if(!r || !r.length) continue;
+      if(r.length >= 4 && String(r[2]||'').trim() !== ''){
+        h += '<tr><th>' + esc(r[0]) + '</th><td>' + nl(r[1]) + '</td><th>' + esc(r[2]) + '</th><td>' + nl(r[3]) + '</td></tr>';
+      } else {
+        h += '<tr><th>' + esc(r[0]) + '</th><td colspan="3">' + nl(r[1]) + '</td></tr>';
+      }
+    }
+    return '<table class="kv"><colgroup><col style="width:92px"><col><col style="width:92px"><col></colgroup>' + h + '</table>';
+  }
+  function kvFrom(rows, s){
+    var out = [];
+    for(var i=0;i<rows.length;i++){
+      var r = rows[i];
+      if(r.length >= 4) out.push([r[0], val(s,r[1]), r[2], val(s,r[3])]);
+      else out.push([r[0], val(s,r[1])]);
+    }
+    return kvTable(out);
+  }
+  function amountBox(label, v, kor){
+    if(!String(v||'').trim()) return '';
+    return '<div class="amt"><span class="amt-l">' + esc(label) + '</span><span class="amt-v">' + esc(v) + '</span>' +
+           (String(kor||'').trim() ? '<span class="amt-k">' + esc(kor) + '</span>' : '') + '</div>';
+  }
+  function clauseBlock(h, body){
+    if(!String(body||'').trim()) return '';
+    return '<div class="cl">' + (h ? '<div class="cl-h">' + esc(h) + '</div>' : '') + '<div class="cl-b">' + nl(body) + '</div></div>';
+  }
+  function dateLine(d){ return String(d||'').trim() ? '<div class="d-date">' + nl(d) + '</div>' : ''; }
+  function signBlock(items){
+    var h = '<div class="signs">';
+    for(var i=0;i<items.length;i++){
+      h += '<div class="sign"><span class="sign-role">' + esc(items[i][0]) + '</span><span class="sign-name">' + esc(items[i][1]||'') + '</span><span class="sign-seal">(인)</span></div>';
+    }
+    return h + '</div>';
+  }
+  function legalNote(){ return '<div class="legal">본 서식은 참고용 기본 양식이며, 법적 효력이 필요한 경우 전문가 확인을 권장합니다.</div>'; }
+  function footLine(f){ return String(f||'').trim() ? '<div class="d-foot">' + nl(f) + '</div>' : ''; }
+  function tableHTML(cols, items, opt){
+    opt = opt || {};
+    var min = opt.minRows || 3;
+    var n = Math.max(items.length, min);
+    var cg = '<colgroup>';
+    for(var a=0;a<cols.length;a++) cg += '<col style="width:' + (cols[a].w||'') + '">';
+    cg += '</colgroup>';
+    var ths = '';
+    for(var b=0;b<cols.length;b++) ths += '<th>' + esc(cols[b].l) + '</th>';
+    var body = '';
+    for(var i=0;i<n;i++){
+      var r = items[i] || [];
+      body += '<tr>';
+      for(var c=0;c<cols.length;c++) body += '<td class="' + (cols[c].align||'') + '">' + esc(r[c]||'') + '</td>';
+      body += '</tr>';
+    }
+    var h = '<table class="q-table">' + cg + '<thead><tr>' + ths + '</tr></thead><tbody>' + body + '</tbody></table>';
+    if(opt.total){
+      var sum = 0, tc = opt.total.col == null ? cols.length-1 : opt.total.col;
+      for(var k=0;k<items.length;k++) sum += num(items[k][tc]);
+      if(opt.total.vat){
+        var vat = Math.round(sum*0.1);
+        h += '<table class="cl-total"><colgroup><col style="width:72%"><col></colgroup>' +
+             '<tr><th class="lbl">공급가액</th><td>' + comma(sum) + '원</td></tr>' +
+             '<tr><th class="lbl">부가세 (10%)</th><td>' + comma(vat) + '원</td></tr>' +
+             '<tr class="sum"><th class="lbl">합계 금액</th><td>' + comma(sum+vat) + '원</td></tr></table>';
+      } else {
+        h += '<table class="cl-total"><colgroup><col style="width:72%"><col></colgroup>' +
+             '<tr class="sum"><th class="lbl">' + esc(opt.total.label||'합계 금액') + '</th><td>' + comma(sum) + '원</td></tr></table>';
+      }
+    }
+    return h;
+  }
+
+  function blockHTML(b, s){
+    switch(b.t){
+      case 'head':
+        return head(b.text != null ? b.text : val(s, b.f), b.right || '');
+      case 'title':
+        return dtitle(b.text != null ? b.text : val(s, b.f || 'title'));
+      case 'lead':
+        return lead(b.text != null ? b.text : val(s, b.f || 'lead'));
+      case 'kv':
+        return kvFrom(b.rows, s);
+      case 'amount':
+        return amountBox(b.label || '금액', val(s, b.f || 'amount'), b.kor ? val(s, b.kor) : '');
+      case 'clause':
+        return clauseBlock(b.h || '', b.text != null ? b.text : val(s, b.f));
+      case 'table':
+        return tableHTML(b.cols, s[b.f] || [], {total:b.total, minRows:b.minRows});
+      case 'letter':
+        var lh = '<div class="letter">';
+        for(var i=0;i<b.rows.length;i++){
+          lh += '<div><b>' + esc(b.rows[i][0]) + '</b><i>' + nl(val(s, b.rows[i][1])) + '</i></div>';
+        }
+        return lh + '</div>';
+      case 'consent':
+        return '<div class="consent"><span>☑</span>' + esc(b.text) + '</div>';
+      case 'cert':
+        return '<div class="cert-sign">' + esc(val(s, b.date || 'date')) + '</div>' +
+               '<div class="cert-sign"><span class="nm">' + esc(val(s, b.org || 'org')) + '</span><span>' + esc(nm(val(s, b.issuer || 'issuer'))) + '</span><span class="seal">(직인)</span></div>';
+      case 'date':
+        return dateLine(b.text != null ? b.text : val(s, b.f || 'date'));
+      case 'sign':
+        var items = [];
+        for(var j=0;j<b.items.length;j++){
+          items.push([b.items[j][0], b.items[j][1] ? (b.raw ? val(s,b.items[j][1]) : nm(val(s,b.items[j][1]))) : '']);
+        }
+        return signBlock(items);
+      case 'legal':
+        return legalNote();
+      case 'foot':
+        return footLine(b.text != null ? b.text : val(s, b.f || 'foot'));
+      case 'gap':
+        return '<div style="height:' + (b.h||14) + 'px"></div>';
+    }
+    return '';
+  }
+
+  function docHTML(t, s){
+    var blocks = t.blocks || [], main = '', bot = '', bottom = false;
+    for(var i=0;i<blocks.length;i++){
+      var b = blocks[i];
+      if(!bottom && (b.t==='date' || b.t==='sign' || b.t==='legal' || b.t==='foot')) bottom = true;
+      var h = blockHTML(b, s);
+      if(bottom) bot += h; else main += h;
+    }
+    return main + (bot ? '<div class="d-bottom">' + bot + '</div>' : '');
+  }
+
   function noticeHTML(t, s){
     var tlen = (s.title || '').replace(/\s/g,'').length;
     var ts = tlen <= 4 ? 76 : tlen <= 6 ? 64 : tlen <= 8 ? 54 : tlen <= 12 ? 44 : tlen <= 16 ? 37 : 31;
     var blen = (s.body || '').length;
-    var bs = blen > 520 ? 13 : blen > 340 ? 14 : blen > 210 ? 15.5 : blen > 130 ? 16.5 : 17.5;
+    var bs = blen > 620 ? 12.5 : blen > 460 ? 13.5 : blen > 300 ? 15 : blen > 190 ? 16 : 17;
     var dateOk = (s.date || '').trim() !== '';
     var footOk = (s.foot || '').trim() !== '';
-
     return '' +
-      '<div class="sh-wm" aria-hidden="true">' + (WM[t.id] || '') + '</div>' +
+      '<div class="sh-wm" aria-hidden="true">' + (WM[t.icon] || '') + '</div>' +
       '<div class="sh-head">' +
         '<span class="sh-org">' + esc(s.org) + '</span>' +
         '<span class="sh-tag">' + t.tag + '</span>' +
@@ -677,63 +3042,65 @@ body[data-view="preview"] .editor{display:none}
       '</div>';
   }
 
-  function formHTML(t, s){
-    var rows = '';
-    for(var i=0;i<6;i++){
-      rows += '<tr><td></td><td></td><td></td><td></td></tr>';
-    }
-    var footOk = (s.foot || '').trim() !== '';
-    return '' +
-      '<div class="f-top">' +
-        '<div>' +
-          '<div class="f-org">' + esc(s.org) + '</div>' +
-          '<h1 class="f-title">' + esc(s.title) + '</h1>' +
-        '</div>' +
-        '<table class="f-appr" aria-hidden="true">' +
-          '<tr><th>담당</th><th>팀장</th><th>원장</th></tr>' +
-          '<tr><td></td><td></td><td></td></tr>' +
-        '</table>' +
-      '</div>' +
-      '<div class="f-meta"><span>작성일 · ' + esc(s.date) + '</span></div>' +
-      '<table class="f-table">' +
-        '<thead><tr>' +
-          '<th style="width:34%">품명</th>' +
-          '<th style="width:24%">규격</th>' +
-          '<th style="width:13%">수량</th>' +
-          '<th style="width:29%">비고</th>' +
-        '</tr></thead>' +
-        '<tbody>' + rows + '</tbody>' +
-      '</table>' +
-      '<div class="f-note">' +
-        '<div class="f-note-l">요청 사항</div>' +
-        '<div class="f-note-b">' + nl(s.body) + '</div>' +
-      '</div>' +
-      '<div class="f-sign"><span>신청인</span><span class="f-line"></span><span class="f-sign-sub">(서명)</span></div>' +
-      (footOk ? '<div class="f-foot">' + nl(s.foot) + '</div>' : '');
+  function approvalHTML(labels){
+    var l = labels || ['담당','팀장','대표'];
+    var h = '<table class="f-appr" aria-hidden="true"><tr>';
+    for(var i=0;i<l.length;i++) h += '<th>' + esc(l[i]) + '</th>';
+    h += '</tr><tr>';
+    for(var j=0;j<l.length;j++) h += '<td></td>';
+    return h + '</tr></table>';
   }
 
+  function formDocHTML(t, s){
+    var h = '<div class="f-top"><div><div class="f-org">' + esc(val(s, t.orgKey || 'org')) + '</div>' +
+            '<h1 class="f-title">' + esc(s.title) + '</h1></div>' + approvalHTML(t.appr) + '</div>';
+    h += '<div class="f-meta"><span><b>작성일</b>' + esc(s.date) + '</span></div>';
+    h += '<table class="f-kv">';
+    for(var i=0;i<t.rowsList.length;i++){
+      var r = t.rowsList[i];
+      if(r[1] === (t.orgKey || 'org')) continue;
+      h += '<tr><th>' + esc(r[0]) + '</th><td>' + (nz(s,r[1]) ? nl(s[r[1]]) : '&nbsp;') + '</td></tr>';
+    }
+    if(t.extra){
+      for(var e=0;e<t.extra.length;e++) h += '<tr><th>' + esc(t.extra[e][0]) + '</th><td>' + (nz(s,t.extra[e][1]) ? nl(s[t.extra[e][1]]) : '&nbsp;') + '</td></tr>';
+    }
+    h += '</table>';
+    if(t.table){
+      h += tableHTML(t.table.cols, s[t.table.f] || [], {minRows:t.table.minRows||3});
+    }
+    for(var j=0;j<t.notes.length;j++){
+      h += '<div class="f-note' + (j===t.notes.length-1 && !t.table ? ' grow' : '') + '"><div class="f-note-l">' + esc(t.notes[j][0]) + '</div><div class="f-note-b">' + nl(s[t.notes[j][1]]) + '</div></div>';
+    }
+    h += '<div class="f-sign"><span>' + esc(t.signLabel || '작성자') + ' <b>' + esc(s[t.signKey || 'name']||'') + '</b></span><span class="f-line"></span><span class="f-sign-sub">(서명)</span></div>';
+    if(nz(s,'foot')) h += '<div class="f-foot">' + nl(s.foot) + '</div>';
+    return h;
+  }
+
+  var SAMPLE = '<div class="sh-sample" aria-hidden="true"><span><b>SAMPLE</b><i>크몽 \'니로\' 맞춤제작</i></span></div>';
+
   function render(){
-    var t = TPL[cur], s = data[cur], ink = INKS[inkKey];
+    var t = T[cur], s = data[cur], ink = INKS[inkKey];
     var sheet = $('sheet');
 
-    var cls = 'sheet ' + t.size;
-    if(t.kind === 'form') cls += ' form';
-    sheet.className = cls;
+    sheet.className = 'sheet ' + t.size + (t.cls ? ' ' + t.cls : '');
     sheet.style.setProperty('--ink', ink.ink);
     sheet.style.setProperty('--deep', ink.deep);
     sheet.style.setProperty('--tint', ink.tint);
     sheet.style.setProperty('--edge', ink.edge);
 
-    sheet.innerHTML = t.kind === 'form' ? formHTML(t, s)
-                    : t.kind === 'square' ? squareHTML(t, s)
-                    : noticeHTML(t, s);
+    var body;
+    if(t.kind === 'notice') body = noticeHTML(t, s);
+    else if(t.kind === 'square') body = squareHTML(t, s);
+    else if(t.kind === 'formdoc') body = formDocHTML(t, s);
+    else body = docHTML(t, s);
 
+    sheet.innerHTML = body + SAMPLE;
     $('pageRule').textContent = '@page{size:' + (t.size === 'sq' ? '140mm 140mm' : '210mm 297mm') + ';margin:0}';
     fit();
   }
 
   function fit(){
-    var t = TPL[cur], sz = SIZE[t.size];
+    var t = T[cur], sz = SIZE[t.size];
     var stage = $('stage'), wrap = $('sheetWrap'), sheet = $('sheet');
     if(!stage || !wrap) return;
     var cs = window.getComputedStyle(stage);
@@ -747,36 +3114,109 @@ body[data-view="preview"] .editor{display:none}
     $('meta').textContent = sz.label.toUpperCase() + ' · ' + Math.round(z * 100) + '%';
   }
 
-  /* ── 편집 UI ──────────────────────────── */
-  function buildTabs(){
-    var tabs = $('tabs');
-    tabs.innerHTML = '';
-    for(var id in TPL){
-      if(!Object.prototype.hasOwnProperty.call(TPL,id)) continue;
-      var t = TPL[id];
+  /* ── 서식 찾기 ────────────────────────── */
+  function buildCats(){
+    var box = $('cats');
+    box.innerHTML = '';
+    var all = document.createElement('button');
+    all.type = 'button'; all.className = 'cat'; all.setAttribute('data-cat','all');
+    all.setAttribute('aria-pressed', cat === 'all' ? 'true' : 'false');
+    all.innerHTML = '전체<em>' + TPL.length + '</em>';
+    all.addEventListener('click', function(){ pickCat('all', box); });
+    box.appendChild(all);
+    for(var i=0;i<CATS.length;i++){
+      var c = CATS[i];
       var b = document.createElement('button');
       b.type = 'button';
-      b.className = 'tab';
-      b.setAttribute('role','tab');
-      b.setAttribute('data-id', id);
-      b.setAttribute('aria-selected', id === cur ? 'true' : 'false');
-      b.innerHTML = '<span class="tnum">' + t.num + '</span><span class="tname">' + esc(t.name) + '</span>';
-      b.addEventListener('click', function(){
-        var id2 = this.getAttribute('data-id');
-        if(id2 === cur) return;
-        cur = id2;
-        lsSet('tpl', cur);
-        buildTabs();
-        syncEditor();
-        render();
-        fit();
-        var tsel = document.querySelector('.tab[aria-selected="true"]');
-        if(tsel && tsel.scrollIntoView) tsel.scrollIntoView({block:'nearest', inline:'center'});
-      });
-      tabs.appendChild(b);
+      b.className = 'cat';
+      b.setAttribute('data-cat', c.k);
+      b.setAttribute('aria-pressed', c.k === cat ? 'true' : 'false');
+      b.innerHTML = esc(c.short) + '<em>' + catCount(c.k) + '</em>';
+      b.title = c.name;
+      b.addEventListener('click', function(){ pickCat(this.getAttribute('data-cat'), box); });
+      box.appendChild(b);
+    }
+  }
+  function pickCat(k, box){
+    cat = k;
+    var all = box.querySelectorAll('.cat');
+    for(var j=0;j<all.length;j++) all[j].setAttribute('aria-pressed', all[j].getAttribute('data-cat') === cat ? 'true' : 'false');
+    buildGrid();
+  }
+
+  function match(t, ql){
+    if(!ql) return true;
+    var hay = (t.name + ' ' + (t.desc||'') + ' ' + (t.kw||'') + ' ' + catName(t.cat)).toLowerCase();
+    return hay.indexOf(ql) >= 0;
+  }
+
+  function tplButton(t){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'tpl';
+    b.setAttribute('data-id', t.id);
+    b.setAttribute('aria-pressed', t.id === cur ? 'true' : 'false');
+    b.title = t.name + ' · ' + (t.desc||'');
+    b.innerHTML = '<span class="tn">' + t.num + '</span><span class="tt">' + esc(t.name) + '</span>';
+    b.addEventListener('click', function(){ select(this.getAttribute('data-id')); });
+    return b;
+  }
+
+  function buildGrid(){
+    var box = $('tplGrid');
+    box.innerHTML = '';
+    var ql = q.trim().toLowerCase();
+    var total = 0;
+
+    if(cat === 'all' && !ql){
+      for(var i=0;i<CATS.length;i++){
+        var group = [];
+        for(var j=0;j<TPL.length;j++) if(TPL[j].cat === CATS[i].k) group.push(TPL[j]);
+        if(!group.length) continue;
+        var h = document.createElement('div');
+        h.className = 'grid-h';
+        h.textContent = CATS[i].name + ' · ' + group.length;
+        box.appendChild(h);
+        for(var k=0;k<group.length;k++){ box.appendChild(tplButton(group[k])); total++; }
+      }
+    } else {
+      for(var m=0;m<TPL.length;m++){
+        var t = TPL[m];
+        if(cat !== 'all' && t.cat !== cat) continue;
+        if(!match(t, ql)) continue;
+        box.appendChild(tplButton(t));
+        total++;
+      }
+    }
+    if(!total){
+      box.innerHTML = '<div class="empty">찾는 서식이 없습니다.<br>다른 말로 검색해 보세요. (예: 차용증, 합의서, 사직서)</div>';
     }
   }
 
+  function select(id){
+    if(!T[id]) return;
+    cur = id;
+    lsSet('tpl', cur);
+    buildGrid();
+    syncEditor();
+    render();
+    if(window.innerWidth < 960){ setPicker(false); window.scrollTo(0,0); }
+    else {
+      var sel = document.querySelector('.tpl[aria-pressed="true"]');
+      if(sel && sel.scrollIntoView){ try{ sel.scrollIntoView({block:'nearest'}); }catch(e){} }
+    }
+  }
+
+  function setPicker(open){
+    $('picker').hidden = !open;
+    $('woOpen').setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(open){
+      var sel = document.querySelector('.tpl[aria-pressed="true"]');
+      if(sel && sel.scrollIntoView){ try{ sel.scrollIntoView({block:'nearest'}); }catch(e){} }
+    }
+  }
+
+  /* ── 편집 UI ──────────────────────────── */
   function buildInks(){
     var box = $('inks');
     box.innerHTML = '';
@@ -799,37 +3239,102 @@ body[data-view="preview"] .editor{display:none}
     }
   }
 
+  function rowsField(f, list){
+    var cols = f.cols;
+    var h = '<div class="rows" data-k="' + f.k + '"><table class="rtable"><colgroup>';
+    for(var c=0;c<cols.length;c++) h += '<col style="width:' + cols[c].w + '">';
+    h += '<col style="width:26px"></colgroup><thead><tr>';
+    for(var d=0;d<cols.length;d++) h += '<th>' + esc(cols[d].label) + '</th>';
+    h += '<th></th></tr></thead><tbody>';
+    for(var i=0;i<list.length;i++){
+      h += '<tr>';
+      for(var j=0;j<cols.length;j++){
+        h += '<td><input type="text" data-r="' + i + '" data-c="' + j + '" value="' + esc(list[i][j]||'') + '" aria-label="' + esc(cols[j].label) + ' ' + (i+1) + '"></td>';
+      }
+      h += '<td><button type="button" class="row-del" data-r="' + i + '" aria-label="' + (i+1) + '번째 줄 삭제">×</button></td>';
+      h += '</tr>';
+    }
+    h += '</tbody></table><div class="rows-foot"><button type="button" class="rows-add">+ 줄 추가</button></div></div>';
+    return h;
+  }
+
+  function buildFields(){
+    var t = T[cur], s = data[cur], box = $('fields');
+    var h = '';
+    for(var i=0;i<t.fields.length;i++){
+      var f = t.fields[i];
+      if(f.type === 'rows'){
+        h += '<div class="field"><label>' + esc(f.label) + '</label>' + rowsField(f, s[f.k] || []) +
+             '<div class="hint">표의 칸을 눌러 바로 고칠 수 있습니다.</div></div>';
+        continue;
+      }
+      var v = s[f.k] == null ? '' : s[f.k];
+      h += '<div class="field"><label for="f-' + f.k + '">' + esc(f.label) + '</label>';
+      if(f.type === 'area'){
+        h += '<textarea id="f-' + f.k + '" data-f="' + f.k + '" rows="' + (f.rows || 5) + '">' + esc(v) + '</textarea>';
+        if(f.hint) h += '<div class="hint">' + esc(f.hint) + '</div>';
+      } else {
+        h += '<input id="f-' + f.k + '" data-f="' + f.k + '" type="text" autocomplete="off" spellcheck="false" value="' + esc(v) + '">';
+        if(f.hint) h += '<div class="hint">' + esc(f.hint) + '</div>';
+      }
+      h += '</div>';
+    }
+    box.innerHTML = h;
+
+    var els = box.querySelectorAll('[data-f]');
+    for(var n=0;n<els.length;n++){
+      els[n].addEventListener('input', function(){
+        var k = this.getAttribute('data-f');
+        data[cur][k] = this.value;
+        lsSet('d.' + cur + '.' + k, this.value);
+        render();
+      });
+    }
+    var rowsBoxes = box.querySelectorAll('.rows');
+    for(var m=0;m<rowsBoxes.length;m++) bindRows(rowsBoxes[m]);
+  }
+
+  function bindRows(box){
+    var k = box.getAttribute('data-k');
+    box.addEventListener('input', function(e){
+      var i = e.target.getAttribute('data-r');
+      if(i === null) return;
+      var c = e.target.getAttribute('data-c');
+      data[cur][k][+i][+c] = e.target.value;
+      lsSet('d.' + cur + '.' + k, JSON.stringify(data[cur][k]));
+      render();
+    });
+    box.addEventListener('click', function(e){
+      var el = e.target;
+      if(el.classList.contains('rows-add')){
+        var fdef = null;
+        for(var i=0;i<T[cur].fields.length;i++) if(T[cur].fields[i].k === k) fdef = T[cur].fields[i];
+        var blank = [];
+        for(var j=0;j<fdef.cols.length;j++) blank.push('');
+        data[cur][k].push(blank);
+        lsSet('d.' + cur + '.' + k, JSON.stringify(data[cur][k]));
+        buildFields(); render(); return;
+      }
+      if(el.classList.contains('row-del')){
+        var idx = +el.getAttribute('data-r');
+        data[cur][k].splice(idx, 1);
+        lsSet('d.' + cur + '.' + k, JSON.stringify(data[cur][k]));
+        buildFields(); render();
+      }
+    });
+  }
+
   function syncEditor(){
-    var t = TPL[cur], s = data[cur];
+    var t = T[cur];
     $('woNum').textContent = t.num;
     $('woName').textContent = t.name;
-    $('woSub').textContent = (t.size === 'sq' ? '14 × 14 cm' : 'A4 · 세로') + ' · ' + (t.kind === 'form' ? '양식' : '안내문');
+    $('woSub').innerHTML = (t.size === 'sq' ? '14 × 14 cm' : 'A4 세로') + ' · ' + esc(catShort(t.cat)) + ' · <b>서식 ' + TPL.length + '종 ▾</b>';
     $('pvName').textContent = t.num + ' · ' + t.name;
-    $('lbl-date').textContent = t.dateLabel;
-    $('lbl-body').textContent = t.bodyLabel;
-    $('lbl-foot').textContent = t.footLabel;
-    for(var i=0;i<FIELDS.length;i++){
-      var f = FIELDS[i];
-      var el = document.querySelector('[data-f="' + f + '"]');
-      if(el) el.value = s[f] == null ? '' : s[f];
-    }
-    $('f-body').rows = t.kind === 'form' ? 4 : 6;
+    buildFields();
     var r = $('resetBtn');
     r.dataset.armed = '0';
     r.textContent = '기본값';
     clearTimeout(resetTimer);
-  }
-
-  function bindInputs(){
-    var els = document.querySelectorAll('[data-f]');
-    for(var i=0;i<els.length;i++){
-      els[i].addEventListener('input', function(){
-        var f = this.getAttribute('data-f');
-        data[cur][f] = this.value;
-        lsSet('d.' + cur + '.' + f, this.value);
-        render();
-      });
-    }
   }
 
   function bindReset(){
@@ -839,11 +3344,11 @@ body[data-view="preview"] .editor{display:none}
         b.dataset.armed = '0';
         b.textContent = '기본값';
         clearTimeout(resetTimer);
-        var t = TPL[cur];
-        for(var i=0;i<FIELDS.length;i++){
-          var f = FIELDS[i];
-          data[cur][f] = t.d[f];
-          lsSet('d.' + cur + '.' + f, t.d[f]);
+        var t = T[cur];
+        for(var i=0;i<t.fields.length;i++){
+          var f = t.fields[i];
+          data[cur][f.k] = cloneVal(f.d);
+          lsSet('d.' + cur + '.' + f.k, f.type === 'rows' ? JSON.stringify(f.d) : f.d);
         }
         syncEditor();
         render();
@@ -872,158 +3377,42 @@ body[data-view="preview"] .editor{display:none}
     $('toEdit').addEventListener('click', function(){ setView('edit'); });
   }
 
-  /* ── 출력 ─────────────────────────────── */
-  function plainText(){
-    var t = TPL[cur], s = data[cur];
-    if(t.kind === 'form'){
-      return [
-        s.title,
-        s.org,
-        '작성일: ' + s.date,
-        '',
-        '[품명]  [규격]  [수량]  [비고]',
-        '1.',
-        '2.',
-        '3.',
-        '4.',
-        '',
-        '[요청 사항]',
-        s.body,
-        '',
-        '신청인: ____________________  (서명)',
-        s.foot
-      ].join('\n').replace(/\n{3,}/g,'\n\n').trim();
-    }
-    var lines = [];
-    if(s.org.trim()) lines.push('[' + s.org.trim() + ']');
-    lines.push(s.title);
-    if(s.date.trim()) lines.push(s.date);
-    lines.push('');
-    lines.push(s.body);
-    if(s.foot.trim()){ lines.push(''); lines.push(s.foot); }
-    return lines.join('\n').replace(/\n{3,}/g,'\n\n').trim();
-  }
-
-  function copyText(){
-    var text = plainText();
-    var area = $('copyArea');
-    area.value = text;
-    $('copyBack').hidden = false;
-
-    var hint = $('copyHint');
-    hint.textContent = '문구를 길게 눌러 전체 선택한 뒤 복사해 주세요. 카톡·문자·게시글에 그대로 붙여넣을 수 있습니다.';
-    hint.classList.remove('ok');
-
-    function pick(){
-      area.focus();
-      try{ area.select(); area.setSelectionRange(0, area.value.length); }catch(e){}
-      area.scrollTop = 0;
-    }
-    pick();
-
-    function fail(){
-      hint.textContent = '문구를 길게 눌러 전체 선택한 뒤 복사해 주세요.';
-      hint.classList.remove('ok');
-    }
-    function ok(){
-      hint.textContent = '문구를 복사했습니다. 붙여넣기로 사용하세요.';
-      hint.classList.add('ok');
-      pick();
-    }
-    try{ document.execCommand('copy') ? ok() : fail(); }catch(e){ fail(); }
-  }
-
-  function bindCopyPanel(){
-    $('copyClose').addEventListener('click', function(){ $('copyBack').hidden = true; });
-    $('copyDone').addEventListener('click', function(){ $('copyBack').hidden = true; });
-    $('copyBack').addEventListener('click', function(e){ if(e.target === this) this.hidden = true; });
-    $('copyAgain').addEventListener('click', function(){
-      var area = $('copyArea');
-      area.focus();
-      try{ area.select(); area.setSelectionRange(0, area.value.length); }catch(e){}
-      area.scrollTop = 0;
-      var hint = $('copyHint');
-      hint.textContent = '전체 선택했습니다. 길게 눌러 "복사"를 눌러 주세요.';
-      hint.classList.remove('ok');
+  function bindPicker(){
+    $('woOpen').addEventListener('click', function(){ setPicker($('picker').hidden); });
+    $('q').addEventListener('input', function(){
+      q = this.value;
+      $('qClear').hidden = q === '';
+      buildGrid();
+    });
+    $('qClear').addEventListener('click', function(){
+      q = ''; $('q').value = ''; this.hidden = true; buildGrid(); $('q').focus();
     });
   }
 
-  function safeName(){
-    var t = data[cur].title || '안내문';
-    return t.replace(/[\\/:*?"<>|\n\r\t]+/g,' ').replace(/\s+/g,'_').replace(/^_+|_+$/g,'').slice(0,40) || '안내문';
-  }
-
-  function exportHTML(){
-    var t = TPL[cur];
-    var s = data[cur];
-    var clone = $('sheet').cloneNode(true);
-    clone.removeAttribute('id');
-    clone.style.transform = '';
-    clone.style.transformOrigin = '';
-
-    var sheetCss = document.getElementById('sheetCss').textContent;
-    var isSq = t.size === 'sq';
-    var head =
-      '<!doctype html>\n<html lang="ko">\n<head>\n<meta charset="utf-8">\n' +
-      '<meta name="viewport" content="width=device-width, initial-scale=1">\n' +
-      '<title>' + esc(s.title || '안내문') + '</title>\n' +
-      '<style>\n' +
-      '@page{size:' + (isSq ? '140mm 140mm' : '210mm 297mm') + ';margin:0}\n' +
-      'html,body{margin:0;background:#eeebe4}\n' +
-      'body{display:flex;justify-content:center;align-items:flex-start;min-height:100vh;padding:24px}\n' +
-      '.sheet{box-shadow:0 10px 30px rgba(0,0,0,.16)}\n' +
-      '@media screen and (max-width:840px){body{padding:10px}.sheet{zoom:.46}}\n' +
-      '@media print{body{padding:0;background:#fff;display:block}.sheet{box-shadow:none;zoom:1}}\n' +
-      sheetCss + '\n</style>\n</head>\n<body>\n' +
-      clone.outerHTML + '\n</body>\n</html>\n';
-
-    try{
-      var blob = new Blob([head], {type:'text/html;charset=utf-8'});
-      var url = URL.createObjectURL(blob);
-      var a = document.createElement('a');
-      a.href = url;
-      a.download = safeName() + '.html';
-      a.style.display = 'none';
-      document.body.appendChild(a);
-      a.click();
-      setTimeout(function(){
-        if(a.parentNode) a.parentNode.removeChild(a);
-        URL.revokeObjectURL(url);
-      }, 4000);
-      toast('HTML 파일로 저장했습니다');
-    }catch(e){
-      toast('저장하지 못했습니다. 인쇄 / PDF를 이용해 주세요');
+  /* 복사 차단 */
+  document.addEventListener('copy', function(e){
+    var n = e.target;
+    while(n && n !== document.body){
+      if(n.id === 'sheetWrap'){ e.preventDefault(); toast('복사는 막혀 있습니다 · 정식 원본은 크몽 의뢰'); return; }
+      n = n.parentNode;
     }
-  }
-
-  function bindActions(){
-    $('btnPrint').addEventListener('click', function(){
-      var opened = false;
-      try{ window.print(); opened = true; }catch(e){ opened = false; }
-      toast(opened ? '인쇄 창을 열었습니다 · 안 보이면 HTML 저장'
-                   : '이 화면에서는 인쇄를 열 수 없습니다 · HTML 저장을 쓰세요');
-    });
-    $('btnHtml').addEventListener('click', exportHTML);
-    $('btnCopy').addEventListener('click', copyText);
-  }
+  });
 
   /* ── 시작 ─────────────────────────────── */
   load();
-  buildTabs();
+  buildCats();
+  buildGrid();
   buildInks();
   syncEditor();
-  bindInputs();
   bindReset();
   bindView();
-  bindCopyPanel();
-  bindActions();
+  bindPicker();
   render();
+  setPicker(window.innerWidth >= 960);
 
   window.addEventListener('resize', fit);
   window.addEventListener('orientationchange', function(){ setTimeout(fit, 220); });
-  if(window.visualViewport){
-    window.visualViewport.addEventListener('resize', fit);
-  }
+  if(window.visualViewport) window.visualViewport.addEventListener('resize', fit);
 })();
 </script>
 </body>
